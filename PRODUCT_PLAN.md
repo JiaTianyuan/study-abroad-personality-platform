@@ -6,7 +6,7 @@ Study Abroad Personality Platform is a mobile-first responsive website that help
 
 The primary goal is to maximize the project's value for the creator's first University of Waterloo Co-op search. The product will therefore emphasize a focused user problem, thoughtful product decisions, production-quality engineering, clear documentation, and evidence from real beta-user feedback.
 
-Version 1 will be available in Simplified Chinese and English.
+Version 1 remains a bilingual responsive web MVP available in Simplified Chinese and English. A WeChat Mini Program is planned only after the web MVP has established the product flow and reusable domain rules.
 
 ## 2. Problem Statement
 
@@ -46,7 +46,7 @@ Version 1 will include:
 Version 1 will not include:
 
 - Real payment or paid subscriptions.
-- A WeChat Mini Program.
+- A WeChat Mini Program during the web MVP; it is planned as a later phase.
 - French-language support.
 - AI-generated advising or conversational AI guidance.
 - A large university database or comprehensive university-matching engine.
@@ -94,6 +94,10 @@ Profiles may overlap in real life. Version 1 will present a primary result while
 
 The implementation will prioritize responsive design, transparent scoring logic, automated tests, accessibility, privacy-conscious analytics, reliable deployment, and clear documentation.
 
+Vercel may be used to provide convenient international access for recruiters. It must not be described as guaranteeing reliable access from mainland China. Mainland-China access will be addressed as a later deployment phase and verified using real devices and networks. No deployment platform can guarantee access on every network.
+
+The later WeChat Mini Program should reuse shared TypeScript domain logic, question data, profile data, validation rules, scoring rules, analytics definitions, and documented backend APIs. Its user interface will remain separate from the web interface so that each platform can follow its own interaction and accessibility conventions.
+
 ## 9. Privacy, Legal, and Ethical Boundaries
 
 - All questionnaire scenarios and profile content will be original. The product must not copy official MBTI questions, terminology, reports, artwork, or branding.
@@ -110,6 +114,8 @@ The implementation will prioritize responsive design, transparent scoring logic,
 
 ## 10. Co-op Portfolio Goals
 
+The primary success criterion remains maximizing the project's value for the creator's first University of Waterloo Co-op search.
+
 The project should provide credible evidence for the creator's first University of Waterloo Co-op search by demonstrating:
 
 - Product thinking grounded in a specific audience and a controlled Version 1 scope.
@@ -122,6 +128,15 @@ The project should provide credible evidence for the creator's first University 
 - Continuous integration and a stable Vercel deployment.
 - Professional product, architecture, testing, and setup documentation.
 - Real beta-user feedback, documented themes, and justified product improvements.
+
+Recruiter-facing delivery is planned to include a publicly deployed website, a pinned GitHub repository, a recruiter-focused README, a short demo, and honest measurable beta-user results.
+
+AI tools may assist development, subject to the following standards:
+
+- Every important change must be reviewed.
+- The creator must understand and be able to explain the core implementation.
+- User metrics, engineering results, and business outcomes must never be invented.
+- Unnecessary AI-agent instruction files should not be published in the public repository.
 
 Portfolio materials must distinguish measured evidence from goals and must not invent user numbers, performance figures, or business results.
 
@@ -146,25 +161,39 @@ Numeric targets for beta participation, completion, performance, and other outco
 
 ## 12. Development Roadmap
 
+### Phase 1: Bilingual responsive web MVP
+
 - [x] Define the Version 1 audience, purpose, scope, non-goals, and ethical boundaries.
-- [ ] Validate the problem and proposed flow through interviews or lightweight research with eligible users.
-- [ ] Define the scoring dimensions and write transparent scoring documentation.
-- [ ] Draft and review original scenario-based questions in Simplified Chinese and English.
-- [ ] Draft all eight original profile reports and conduct a legal and ethical content review.
+- [x] Scaffold the Next.js, React, TypeScript, and Tailwind CSS application.
+- [ ] Validate the problem and proposed flow with eligible users.
+- [ ] Define and document the scoring dimensions.
+- [ ] Draft original bilingual questions and all eight profiles.
 - [ ] Create mobile-first wireframes and an accessible bilingual design system.
-- [ ] Scaffold the Next.js, React, TypeScript, and Tailwind CSS application.
-- [ ] Select PostgreSQL or Supabase based on documented Version 1 data requirements.
-- [ ] Implement bilingual routing, content management, and language switching.
-- [ ] Build the questionnaire, progress state, validation, and restart behavior.
-- [ ] Implement the documented scoring engine and profile results experience.
-- [ ] Add privacy disclosures, consent where required, and clear product limitations.
+- [ ] Implement bilingual navigation, questionnaire flow, scoring, results, and required privacy notices.
+
+### Phase 2: Automated tests, analytics, deployment, and beta feedback
+
+- [ ] Add Vitest and Playwright coverage for critical logic and flows.
+- [ ] Configure GitHub Actions quality checks.
 - [ ] Add privacy-conscious analytics and document the event schema.
-- [ ] Add Vitest unit and integration tests for scoring and critical UI logic.
-- [ ] Add Playwright tests for the core bilingual user flow.
-- [ ] Configure GitHub Actions to run formatting, type, test, and build checks.
-- [ ] Perform responsive, cross-browser, accessibility, and content quality assurance.
-- [ ] Deploy a production candidate to Vercel and verify the deployed core flow.
-- [ ] Conduct beta testing with real eligible users and document feedback themes.
-- [ ] Prioritize and implement justified improvements from beta feedback.
-- [ ] Complete portfolio-grade setup, architecture, scoring, testing, privacy, and deployment documentation.
-- [ ] Publish the Version 1 case study using only verified evidence and measured results.
+- [ ] Complete responsive, cross-browser, accessibility, and content QA.
+- [ ] Deploy an international production candidate and verify its core flow.
+- [ ] Collect real beta feedback and prepare honest recruiter-facing evidence.
+
+### Phase 3: Mainland-China-accessible deployment
+
+- [ ] Audit critical external dependencies for mainland-China reliability.
+- [ ] Select an appropriate deployment approach without claiming universal access.
+- [ ] Verify the core flow using real devices and networks in mainland China.
+
+### Phase 4: Shared-core extraction and WeChat Mini Program
+
+- [ ] Extract framework-independent TypeScript domain logic and shared content contracts.
+- [ ] Document shared backend APIs and analytics definitions.
+- [ ] Build a separate Mini Program interface that reuses shared logic, content, validation, scoring, analytics definitions, and APIs.
+
+### Phase 5: Compliance review and optional commercialization
+
+- [ ] Review privacy, platform, content, analytics, and mainland-China compliance requirements with qualified guidance where needed.
+- [ ] Evaluate optional commercialization only after compliance review and validated user value.
+- [ ] Keep real payment outside Version 1 and introduce it only through a separately reviewed future scope.
