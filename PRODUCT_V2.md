@@ -188,6 +188,11 @@ Both remain entertainment-oriented.
 
 ## 8. Questionnaire and Scoring Principles
 
+The deterministic V2 MVP scoring rules and their approved implementation status
+are maintained in [`SCORING_SYSTEM_V2.md`](SCORING_SYSTEM_V2.md). That document is
+the single scoring specification; this section retains only product-level
+principles.
+
 For both modes:
 
 - Use original questions only; copy no MBTI or SBTI questions
@@ -351,6 +356,7 @@ The final product remains a 256-result system. Internal development and beta may
 - `TYPE_SYSTEM_V2_CANDIDATES.md` preserves the candidate analyses and records the completed type-system review.
 - The repository homepage remains the initial `Hello world!` scaffold; no product page, questionnaire, result library, or avatar system has been implemented.
 - The framework-independent V2 type-system foundation is the first approved implementation layer.
+- The framework-independent scoring data contract, validator, and deterministic engine implement the rules documented in `SCORING_SYSTEM_V2.md`; no formal question bank has been authored.
 - Payment, deployment, and WeChat Mini Program proposals are not marked complete by this approval.
 
 ## 15. Open Decisions
@@ -358,7 +364,6 @@ The final product remains a 256-result system. Internal development and beta may
 Unresolved decisions include:
 
 - Bilingual style names and naming rules for all 256 results
-- Exact score weights and tie sequence for both modes
 - Stage-specific question allocation
 - Result-specific versus reviewed modular long-form content
 - Avatar-layer assignments, palette, and production workflow
