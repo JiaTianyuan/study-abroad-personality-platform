@@ -20,9 +20,18 @@ The model has exactly four result positions and exactly four possible values per
 
 `4 × 4 × 4 × 4 = 256`
 
-The future system must use exactly 16 globally unique letters, four per position. It must not reuse MBTI meanings or the letters E, I, S, N, T, F, J, or P. Ambiguous glyphs such as O/0 and I/1 must be avoided. There is no fifth badge. Final letters and dimensions require separate approval.
+The approved system uses exactly 16 globally unique letters, four per position. It does not reuse MBTI meanings or the letters E, I, S, N, T, F, J, or P. Ambiguous glyphs such as O/0 and I/1 are avoided. There is no fifth badge.
 
-The product uses exactly 256 fixed, pre-authored personality-result records. Each has a predetermined:
+The four positions and their permanent code order are:
+
+1. **Exploration Approach / 新环境探索方式** — `A` Anchor / 落锚者, `B` Browser / 试逛者, `C` Guide-Seeker / 借路者, `D` Diver / 先行者
+2. **Task and Planning Approach / 学习与任务推进方式** — `W` Pathmaker / 铺路者, `X` Streamliner / 简化者, `Y` Priority Keeper / 主次守门员, `Z` Rhythm Adapter / 节奏调配者
+3. **Social Connection Style / 社交连接与表达方式** — `G` Gatherer / 组局者, `H` Harmonizer / 调频者, `K` Kindler / 点火者, `L` Listener / 接球者
+4. **Uncertainty Response / 压力与变化应对方式** — `M` Mapper / 拆解者, `R` Rerouter / 换轨者, `U` Stabilizer / 稳场者, `V` Verifier / 核验者
+
+Type codes always use exploration + task/planning + social connection + uncertainty response, for example `AWGM`, `DXKR`, and `BZLV`. Candidate A's observable-behavior framework drives scoring. Candidate B contributes only pre-authored inner-monologue result copy, and Candidate C contributes only pre-authored share-card, result-page, and promotional packaging. Candidate B and Candidate C never participate in type-code calculation.
+
+The product uses exactly 256 fixed, pre-authored personality-result records. This is an original entertainment-oriented behavioral framework, not a psychological diagnosis, scientifically validated personality measure, or ability ranking. Each record has a predetermined:
 
 - Four-letter code
 - Chinese name and English name
@@ -337,20 +346,17 @@ The final product remains a 256-result system. Internal development and beta may
 
 ## 14. Existing-Project Status
 
-- `PRODUCT_PLAN.md` represents the obsolete eight-profile direction
-- `TYPE_SYSTEM.md` is an unapproved 16-type draft
-- `PATH-04`, `PLAN-01`, and `LINK-03` are temporary prototype codes
-- The current homepage is only a visual prototype
-- Existing code and documents must not be migrated in this task
-- Existing stashes must remain untouched
-
-Migration begins only after V2 review and approval and must be separately scoped and tested.
+- `PRODUCT_PLAN.md` preserves the deprecated eight-profile direction for historical context.
+- `UI_DESIGN_BRIEF.md` targets that former direction and is superseded as a V2 implementation brief.
+- `TYPE_SYSTEM_V2_CANDIDATES.md` preserves the candidate analyses and records the completed type-system review.
+- The repository homepage remains the initial `Hello world!` scaffold; no product page, questionnaire, result library, or avatar system has been implemented.
+- The framework-independent V2 type-system foundation is the first approved implementation layer.
+- Payment, deployment, and WeChat Mini Program proposals are not marked complete by this approval.
 
 ## 15. Open Decisions
 
 Unresolved decisions include:
 
-- Four final behavioral positions and 16 globally unique letters
 - Bilingual style names and naming rules for all 256 results
 - Exact score weights and tie sequence for both modes
 - Stage-specific question allocation

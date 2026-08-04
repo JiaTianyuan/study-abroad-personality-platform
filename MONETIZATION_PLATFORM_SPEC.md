@@ -4,7 +4,7 @@
 
 This document supplements `PRODUCT_V2.md`. It defines proposed pricing, paywall behavior, entitlements, payment architecture, web deployment, and WeChat Mini Program plans.
 
-The entertainment-first, fixed 256-result product direction remains unchanged. All prices in this document are initial test prices, not permanent promises. Payment implementation remains blocked until the legal, merchant-account, platform, privacy, tax, refund, security, and deployment requirements in this document have been verified. No payment code should be implemented before these compliance gates are satisfied.
+The entertainment-first, fixed 256-result product direction remains unchanged. The V2 type-system foundation is approved, but the monetization and platform proposals in this document are not final product approval. All prices in this document are initial test prices, not permanent promises. Payment implementation remains blocked until the legal, merchant-account, platform, privacy, tax, refund, security, and deployment requirements in this document have been verified. No payment code should be implemented before these compliance gates are satisfied.
 
 ## 2. Initial product packages
 
@@ -433,7 +433,7 @@ No specification guarantees zero legal risk. Laws, provider rules, and platform 
 
 ### Roadmap precedence
 
-`MONETIZATION_PLATFORM_SPEC.md` supersedes the older commercialization sequencing in `ARCHITECTURE.md`. Under the approved V2 roadmap, web monetization may occur before the WeChat Mini Program. This supersession applies only to the rollout and commercialization sequence. The framework-independent shared-domain architecture in `ARCHITECTURE.md` remains valid. `ARCHITECTURE.md` has not yet been migrated and must be updated in a later approved task.
+`MONETIZATION_PLATFORM_SPEC.md` proposes a commercialization sequence that differs from the older sequence in `ARCHITECTURE.md`. Web monetization may occur before the WeChat Mini Program, but that rollout decision is not yet approved. The framework-independent shared-domain architecture in `ARCHITECTURE.md` remains valid. `ARCHITECTURE.md` has not yet been migrated and must be updated in a later approved task.
 
 ### Phase 1 — Internal web prototype and limited free beta
 

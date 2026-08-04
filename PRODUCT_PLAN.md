@@ -1,5 +1,11 @@
 # Study Abroad Personality Platform
 
+> **Deprecated product direction:** This document preserves the original
+> eight-profile Version 1 plan for historical context. The approved V2 type-system
+> decisions are recorded in `PRODUCT_V2.md` and supersede its profile count,
+> assessment model, and positioning. Unapproved deployment, payment, and future
+> platform plans remain proposals.
+
 ## 1. Project Overview
 
 Study Abroad Personality Platform is a mobile-first responsive website that helps Chinese-speaking students reflect on how their preferences, habits, and decision-making styles may affect the experience of studying abroad. Through original scenario-based questions, users receive one of eight original personality profiles and practical, non-diagnostic guidance for preparing, choosing between offers, and adapting to their first year overseas.

@@ -1,5 +1,10 @@
 # UI Design Brief: Study Abroad Personality Platform
 
+> **Superseded design brief:** This brief targets the former eight-profile product
+> direction and must not be used as the current V2 implementation specification.
+> Its general accessibility and responsive-design principles remain reference
+> material; V2 page design requires a separately approved brief.
+
 This brief defines the intended redesign for 留学人格图鉴. It is a design specification, not a claim that the interface or assessment has already been implemented.
 
 ## 1. Design Objective
