@@ -6,63 +6,61 @@ import type {
 } from "../type-system";
 
 export type QuestionId = `question:${string}`;
-export type OptionId = `option:${string}`;
 export type ContentKey = `scoring.${string}`;
-export type ScoreValue = 0 | 1 | 2;
+export type ScenarioKey = `scenario.${string}`;
+export type BinaryAnswerValue = "yes" | "no";
 export type ScoringMode = TestMode;
+export type StylePair = readonly [StyleId, StyleId];
+export type StylePairKey = `${DimensionId}:${StyleId}-${StyleId}`;
+export type PairOrder = 1 | 2 | 3 | 4 | 5 | 6;
 
-type TieBreakMetadata =
-  | Readonly<{ isTieBreak: true; tieBreakOrder: number }>
-  | Readonly<{ isTieBreak: false; tieBreakOrder?: never }>;
-
-type ScoringQuestionBase = Readonly<{
+type BinaryScoringQuestionBase = Readonly<{
   id: QuestionId;
   contentKey: ContentKey;
+  scenarioKey: ScenarioKey;
   dimensionId: DimensionId;
+  pair: StylePair;
+  pairKey: StylePairKey;
+  pairOrder: PairOrder;
+  yesStyleId: StyleId;
+  noStyleId: StyleId;
   isHighDiscrimination: boolean;
-}> &
-  TieBreakMetadata;
-
-export type QuickScoringOption = Readonly<{
-  id: OptionId;
-  primaryStyleId: StyleId;
+  isDesignatedPairTieBreak: boolean;
 }>;
 
-export type DeepScoringOption = Readonly<{
-  id: OptionId;
-  primaryStyleId: StyleId;
-  secondaryStyleId?: StyleId;
+export type QuickBinaryScoringQuestion = BinaryScoringQuestionBase &
+  Readonly<{ mode: "quick" }>;
+
+export type DeepBinaryScoringQuestion = BinaryScoringQuestionBase &
+  Readonly<{ mode: "deep" }>;
+
+export type BinaryScoringQuestion =
+  | QuickBinaryScoringQuestion
+  | DeepBinaryScoringQuestion;
+
+type BinaryQuestionBankBase = Readonly<{
+  version: string;
 }>;
 
-export type QuickScoringQuestion = ScoringQuestionBase &
+export type QuickBinaryQuestionBank = BinaryQuestionBankBase &
   Readonly<{
     mode: "quick";
-    options: readonly QuickScoringOption[];
+    questions: readonly QuickBinaryScoringQuestion[];
   }>;
 
-export type DeepScoringQuestion = ScoringQuestionBase &
+export type DeepBinaryQuestionBank = BinaryQuestionBankBase &
   Readonly<{
     mode: "deep";
-    options: readonly DeepScoringOption[];
+    questions: readonly DeepBinaryScoringQuestion[];
   }>;
 
-export type ScoringQuestion = QuickScoringQuestion | DeepScoringQuestion;
-
-export type QuickQuestionBank = Readonly<{
-  mode: "quick";
-  questions: readonly QuickScoringQuestion[];
-}>;
-
-export type DeepQuestionBank = Readonly<{
-  mode: "deep";
-  questions: readonly DeepScoringQuestion[];
-}>;
-
-export type QuestionBank = QuickQuestionBank | DeepQuestionBank;
+export type BinaryQuestionBank =
+  | QuickBinaryQuestionBank
+  | DeepBinaryQuestionBank;
 
 export type AssessmentAnswer = Readonly<{
   questionId: QuestionId;
-  optionId: OptionId;
+  value: BinaryAnswerValue;
 }>;
 
 export type AssessmentResponse = Readonly<{
@@ -75,53 +73,96 @@ export type DimensionScoreTotals = Readonly<
   Record<DimensionId, StyleScoreTotals>
 >;
 
+export type HeadToHeadScore = Readonly<{
+  pairKey: StylePairKey;
+  pair: StylePair;
+  questionIds: readonly QuestionId[];
+  firstStyleScore: number;
+  secondStyleScore: number;
+  winningStyleId?: StyleId;
+}>;
+
 export type TieBreakLevel =
   | "total-score"
+  | "head-to-head"
   | "high-discrimination"
-  | "tie-break-question"
+  | "designated-pair-question"
   | "style-order";
+
+export type TieBreakTraceStep = Readonly<{
+  level: TieBreakLevel;
+  candidatesBefore: readonly StyleId[];
+  candidatesAfter: readonly StyleId[];
+  scores?: StyleScoreTotals;
+  pairKey?: StylePairKey;
+  questionId?: QuestionId;
+  eliminatedStyleId?: StyleId;
+}>;
 
 export type DimensionScoreResult = Readonly<{
   dimensionId: DimensionId;
   winningStyleId: StyleId;
   totals: StyleScoreTotals;
   highDiscriminationTotals: StyleScoreTotals;
+  headToHeadScores: readonly HeadToHeadScore[];
   tieBreakLevel: TieBreakLevel;
-  decidingTieBreakQuestionId?: QuestionId;
+  tieBreakTrace: readonly TieBreakTraceStep[];
+  cycleDetected: boolean;
+  decidingPairKey?: StylePairKey;
+  decidingQuestionId?: QuestionId;
 }>;
+
+export type ResponseQualityFlag =
+  | Readonly<{ code: "all-yes" }>
+  | Readonly<{ code: "all-no" }>
+  | Readonly<{
+      code: "long-same-answer-run";
+      value: BinaryAnswerValue;
+      runLength: number;
+      startQuestionId: QuestionId;
+      endQuestionId: QuestionId;
+    }>;
 
 export type AssessmentScoreResult = Readonly<{
   typeSystemVersion: string;
   scoringRulesVersion: string;
+  questionBankVersion: string;
   mode: ScoringMode;
   typeCode: PersonalityTypeCode;
   dimensions: Readonly<Record<DimensionId, DimensionScoreResult>>;
   scoredQuestionCount: number;
+  qualityFlags: readonly ResponseQualityFlag[];
 }>;
 
 export type QuestionBankValidationIssueCode =
+  | "invalid-bank-version"
   | "duplicate-question-id"
   | "invalid-question-count"
   | "invalid-dimension-count"
-  | "invalid-option-count"
-  | "duplicate-option-id"
   | "mode-mismatch"
   | "invalid-dimension"
   | "invalid-style"
+  | "same-style-pair"
   | "cross-dimension-style"
-  | "quick-secondary-style"
-  | "same-primary-secondary-style"
-  | "insufficient-high-discrimination"
-  | "invalid-tie-break-order"
-  | "duplicate-tie-break-order"
-  | "unexpected-tie-break-order";
+  | "invalid-pair"
+  | "invalid-pair-key"
+  | "invalid-pair-order"
+  | "invalid-pair-count"
+  | "invalid-style-exposure"
+  | "invalid-direction-balance"
+  | "invalid-high-discrimination-count"
+  | "invalid-high-discrimination-exposure"
+  | "invalid-designated-pair-tie-break-count"
+  | "duplicate-pair-scenario"
+  | "invalid-deep-direction-reversal";
 
 export type QuestionBankValidationIssue = Readonly<{
   code: QuestionBankValidationIssueCode;
   message: string;
   questionId?: string;
-  optionId?: string;
   dimensionId?: string;
+  styleId?: string;
+  pairKey?: string;
 }>;
 
 export type QuestionBankValidationResult =

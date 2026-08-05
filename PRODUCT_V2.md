@@ -65,9 +65,11 @@ Both modes use the same four-position model, deterministic scoring rules, docume
 
 ### Quick Test
 
-- Exactly 20 required questions
-- Approximately five primary questions per result position
-- Four answer choices per question
+- Exactly 24 required questions: six per result position
+- Each dimension compares all six unordered pairs of its four Styles once
+- Every question presents two behaviors and accepts only `Yes / 是` or `No / 否`
+- Yes selects the first behavior and No selects the second; every answer awards
+  exactly one point to one same-dimension Style
 - Intended completion time of approximately 3–5 minutes
 - Routes into the same fixed 256-result library
 - Produces a compact entertainment result
@@ -75,9 +77,11 @@ Both modes use the same four-position model, deterministic scoring rules, docume
 
 ### Deep Test
 
-- Exactly 50 required questions
-- Approximately 12–13 primary questions per result position
-- Four answer choices per question
+- Exactly 48 required questions: twelve per result position
+- Each dimension compares every Style Pair in two different scenarios with
+  reversed Yes/No direction
+- Every question accepts only `Yes / 是` or `No / 否`, with the same fixed
+  one-point rule as Quick
 - More indirect, situational, and emotionally revealing wording
 - Better separation of close-scoring styles
 - Routes into the same fixed 256-result library
@@ -196,9 +200,11 @@ principles.
 For both modes:
 
 - Use original questions only; copy no MBTI or SBTI questions
-- Use four answer choices per question
-- Give answers stable IDs independent of visible A/B/C/D order
-- Counterbalance visible answer order
+- Compare two reasonable observable behaviors from one dimension in every
+  question
+- Show only `Yes / 是` and `No / 否`; the question body states both behaviors
+- Yes means the first behavior and No means the second behavior
+- Use fixed, validated direction balance; never reverse meanings at runtime
 - Show no result letters in questions
 - Avoid obviously good or bad answers and easy code-forcing
 - Use deterministic, framework-independent TypeScript scoring
@@ -207,6 +213,11 @@ For both modes:
 - Return explicit typed errors for incomplete, invalid, or malformed input
 - Document score calculation and deterministic tie resolution
 - Test scoring without React, Next.js, browser APIs, or database SDKs
+
+The approved breaking scoring-rules version is `binary-scoring-v1`. Quick uses
+24 questions and Deep uses 48. Both award exactly one point per answer and use
+the deterministic Pair and tie rules in `SCORING_SYSTEM_V2.md`. No formal
+24-question or 48-question user-facing bank has been authored yet.
 
 Deep questions may be indirect, but not deceptive, coercive, or clinically framed. Do not present close scores as unsupported scientific percentages.
 
@@ -241,6 +252,31 @@ Anonymous use is default. Analytics use an explicit allowlist and exclude full a
 Domain modules may include `src/domain/questions`, `scoring`, `results`, `avatar`, and `share-card`, plus `src/content/locales`, `results`, and `accessories`. Domain logic has no React or Next.js dependency; scoring has no browser or database SDK dependency. Use strong TypeScript types and runtime validation.
 
 Tests cover scoring, ties, typed errors, reachability of all 256 codes, malformed codes, record completeness, translations, avatar layers, cosmetic separation, and reproducible share cards. CI runs linting, type checks, tests, and production builds. Deployment and privacy-safe analytics are documented.
+
+### Approved UI quality bar
+
+The final UI must be original rather than imitating official MBTI pages,
+polished, youthful, lightly entertaining, collectible in feel, and suitable for
+public release and a professional Co-op portfolio. Pixel art is a core brand
+element within a coherent visual system, not decoration added to unrelated
+components. Design is mobile-first while remaining strong on desktop;
+Chinese and English typography must both feel natural. Motion is restrained,
+smooth, purposeful, and compatible with reduced-motion preferences. Pages must
+load quickly, preserve adequate text contrast, support keyboard use and basic
+accessibility, keep the questionnaire flow easy to follow, and produce result
+views designed for screenshots and sharing.
+
+The implementation must not retain the default Create Next App appearance, use
+a generic SaaS dashboard treatment, rely on cheap large AI-style gradients, or
+pile up glass effects, glowing borders, and purposeless animation. Pixel styling
+must never reduce readability, and an off-the-shelf template with copy swapped
+in is not acceptable.
+
+UI work is a separate staged effort: visual-direction exploration, design
+tokens, core components, high-fidelity landing-page prototype, high-fidelity
+questionnaire prototype, high-fidelity result-page prototype, mobile review,
+and real browser interaction testing. This approval records the quality bar; it
+does not mark any UI implementation complete.
 
 ## 11. Legal and Compliance Gates
 
@@ -310,7 +346,7 @@ The MVP includes:
 
 - Simplified Chinese and English with functional switching
 - Stage selection
-- 20-question quick test and 50-question deep test
+- 24-question binary quick test and 48-question binary deep test
 - Deterministic scoring and a fixed library of 256 records
 - Reachability validation for every code
 - One approved base pixel avatar per type
@@ -356,7 +392,7 @@ The final product remains a 256-result system. Internal development and beta may
 - `TYPE_SYSTEM_V2_CANDIDATES.md` preserves the candidate analyses and records the completed type-system review.
 - The repository homepage remains the initial `Hello world!` scaffold; no product page, questionnaire, result library, or avatar system has been implemented.
 - The framework-independent V2 type-system foundation is the first approved implementation layer.
-- The framework-independent scoring data contract, validator, and deterministic engine implement the rules documented in `SCORING_SYSTEM_V2.md`; no formal question bank has been authored.
+- The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-v1` as documented in `SCORING_SYSTEM_V2.md`; no formal 24-question Quick or 48-question Deep bank has been authored.
 - Payment, deployment, and WeChat Mini Program proposals are not marked complete by this approval.
 
 ## 15. Open Decisions

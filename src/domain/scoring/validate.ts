@@ -6,15 +6,22 @@ import {
   type StyleId,
 } from "../type-system";
 import {
-  MIN_HIGH_DISCRIMINATION_BY_MODE,
+  canonicalStylePair,
+  createStylePairKey,
+  HIGH_DISCRIMINATION_COUNTS_BY_MODE,
+  HIGH_DISCRIMINATION_STYLE_EXPOSURES_BY_MODE,
+  PAIR_OCCURRENCES_BY_MODE,
+  pairOrderFor,
   QUESTION_COUNTS_BY_MODE,
+  STYLE_EXPOSURES_BY_MODE,
+  STYLE_PAIRS_BY_DIMENSION,
   TOTAL_QUESTION_COUNT_BY_MODE,
 } from "./constants";
 import type {
-  QuestionBank,
+  BinaryQuestionBank,
+  BinaryScoringQuestion,
   QuestionBankValidationIssue,
   QuestionBankValidationResult,
-  ScoringQuestion,
 } from "./types";
 
 function isDimensionId(value: string): value is DimensionId {
@@ -25,38 +32,62 @@ function isStyleId(value: string): value is StyleId {
   return Object.hasOwn(STYLE_DEFINITIONS_BY_ID, value);
 }
 
-function addIssue(
+function issue(
   issues: QuestionBankValidationIssue[],
-  issue: QuestionBankValidationIssue,
+  value: QuestionBankValidationIssue,
 ): void {
-  issues.push(issue);
+  issues.push(value);
+}
+
+function emptyStyleCounts(): Partial<Record<StyleId, number>> {
+  return {};
+}
+
+function increment(
+  counts: Partial<Record<StyleId, number>>,
+  styleId: StyleId,
+): void {
+  counts[styleId] = (counts[styleId] ?? 0) + 1;
+}
+
+function questionsForDimension(
+  questionBank: BinaryQuestionBank,
+  dimensionId: DimensionId,
+): readonly BinaryScoringQuestion[] {
+  return questionBank.questions.filter(
+    (question) => question.dimensionId === dimensionId,
+  );
 }
 
 export function validateQuestionBank(
-  questionBank: QuestionBank,
+  questionBank: BinaryQuestionBank,
 ): QuestionBankValidationResult {
   const issues: QuestionBankValidationIssue[] = [];
   const seenQuestionIds = new Set<string>();
-  const dimensionCounts = Object.fromEntries(
-    DIMENSION_ORDER.map((dimensionId) => [dimensionId, 0]),
-  ) as Record<DimensionId, number>;
-  const highDiscriminationCounts = Object.fromEntries(
-    DIMENSION_ORDER.map((dimensionId) => [dimensionId, 0]),
-  ) as Record<DimensionId, number>;
-  const tieBreakOrders = new Map<DimensionId, Set<number>>(
-    DIMENSION_ORDER.map((dimensionId) => [dimensionId, new Set<number>()]),
-  );
 
-  if (questionBank.questions.length !== TOTAL_QUESTION_COUNT_BY_MODE[questionBank.mode]) {
-    addIssue(issues, {
+  if (
+    typeof questionBank.version !== "string" ||
+    questionBank.version.trim() === ""
+  ) {
+    issue(issues, {
+      code: "invalid-bank-version",
+      message: "Binary question bank version must be non-empty.",
+    });
+  }
+
+  if (
+    questionBank.questions.length !==
+    TOTAL_QUESTION_COUNT_BY_MODE[questionBank.mode]
+  ) {
+    issue(issues, {
       code: "invalid-question-count",
       message: `${questionBank.mode} question bank must contain exactly ${TOTAL_QUESTION_COUNT_BY_MODE[questionBank.mode]} questions.`,
     });
   }
 
-  for (const question of questionBank.questions as readonly ScoringQuestion[]) {
+  for (const question of questionBank.questions as readonly BinaryScoringQuestion[]) {
     if (seenQuestionIds.has(question.id)) {
-      addIssue(issues, {
+      issue(issues, {
         code: "duplicate-question-id",
         message: `Question ID "${question.id}" is duplicated.`,
         questionId: question.id,
@@ -65,7 +96,7 @@ export function validateQuestionBank(
     seenQuestionIds.add(question.id);
 
     if (question.mode !== questionBank.mode) {
-      addIssue(issues, {
+      issue(issues, {
         code: "mode-mismatch",
         message: `Question "${question.id}" uses mode "${question.mode}" in a "${questionBank.mode}" bank.`,
         questionId: question.id,
@@ -73,162 +104,292 @@ export function validateQuestionBank(
     }
 
     const rawDimensionId: string = question.dimensionId;
-    const dimensionIsValid = isDimensionId(rawDimensionId);
-    if (!dimensionIsValid) {
-      addIssue(issues, {
+    if (!isDimensionId(rawDimensionId)) {
+      issue(issues, {
         code: "invalid-dimension",
         message: `Question "${question.id}" has invalid dimension "${rawDimensionId}".`,
         questionId: question.id,
         dimensionId: rawDimensionId,
       });
-    } else {
-      dimensionCounts[rawDimensionId] += 1;
-      if (question.isHighDiscrimination) {
-        highDiscriminationCounts[rawDimensionId] += 1;
+      continue;
+    }
+
+    const rawYesStyleId: string = question.yesStyleId;
+    const rawNoStyleId: string = question.noStyleId;
+    const yesIsValid = isStyleId(rawYesStyleId);
+    const noIsValid = isStyleId(rawNoStyleId);
+
+    for (const [direction, rawStyleId, valid] of [
+      ["Yes", rawYesStyleId, yesIsValid],
+      ["No", rawNoStyleId, noIsValid],
+    ] as const) {
+      if (!valid) {
+        issue(issues, {
+          code: "invalid-style",
+          message: `${direction} mapping on question "${question.id}" uses invalid style "${rawStyleId}".`,
+          questionId: question.id,
+          dimensionId: rawDimensionId,
+          styleId: rawStyleId,
+        });
+      } else if (
+        !STYLE_IDS_BY_DIMENSION[rawDimensionId].some(
+          (styleId) => styleId === rawStyleId,
+        )
+      ) {
+        issue(issues, {
+          code: "cross-dimension-style",
+          message: `${direction} style "${rawStyleId}" does not belong to dimension "${rawDimensionId}".`,
+          questionId: question.id,
+          dimensionId: rawDimensionId,
+          styleId: rawStyleId,
+        });
       }
     }
 
-    if (question.options.length !== 4) {
-      addIssue(issues, {
-        code: "invalid-option-count",
-        message: `Question "${question.id}" must contain exactly four options.`,
+    if (rawYesStyleId === rawNoStyleId) {
+      issue(issues, {
+        code: "same-style-pair",
+        message: `Question "${question.id}" must compare two different styles.`,
         questionId: question.id,
+        dimensionId: rawDimensionId,
+        styleId: rawYesStyleId,
       });
     }
 
-    const seenOptionIds = new Set<string>();
-    for (const option of question.options) {
-      if (seenOptionIds.has(option.id)) {
-        addIssue(issues, {
-          code: "duplicate-option-id",
-          message: `Option ID "${option.id}" is duplicated within question "${question.id}".`,
-          questionId: question.id,
-          optionId: option.id,
-        });
-      }
-      seenOptionIds.add(option.id);
-
-      const rawPrimaryStyleId: string = option.primaryStyleId;
-      if (!isStyleId(rawPrimaryStyleId)) {
-        addIssue(issues, {
-          code: "invalid-style",
-          message: `Option "${option.id}" has invalid primary style "${rawPrimaryStyleId}".`,
-          questionId: question.id,
-          optionId: option.id,
-        });
-      } else if (
-        dimensionIsValid &&
-        !STYLE_IDS_BY_DIMENSION[rawDimensionId].some(
-          (styleId) => styleId === rawPrimaryStyleId,
-        )
-      ) {
-        addIssue(issues, {
-          code: "cross-dimension-style",
-          message: `Primary style "${rawPrimaryStyleId}" does not belong to dimension "${rawDimensionId}".`,
-          questionId: question.id,
-          optionId: option.id,
-          dimensionId: rawDimensionId,
-        });
-      }
-
-      const secondaryStyleId = (option as { secondaryStyleId?: string })
-        .secondaryStyleId;
-      if (questionBank.mode === "quick" && secondaryStyleId !== undefined) {
-        addIssue(issues, {
-          code: "quick-secondary-style",
-          message: `Quick option "${option.id}" cannot define a secondary style.`,
-          questionId: question.id,
-          optionId: option.id,
-        });
-      }
-
-      if (secondaryStyleId !== undefined) {
-        if (!isStyleId(secondaryStyleId)) {
-          addIssue(issues, {
-            code: "invalid-style",
-            message: `Option "${option.id}" has invalid secondary style "${secondaryStyleId}".`,
-            questionId: question.id,
-            optionId: option.id,
-          });
-        } else {
-          if (secondaryStyleId === rawPrimaryStyleId) {
-            addIssue(issues, {
-              code: "same-primary-secondary-style",
-              message: `Option "${option.id}" cannot use the same primary and secondary style.`,
-              questionId: question.id,
-              optionId: option.id,
-            });
-          }
-          if (
-            dimensionIsValid &&
-            !STYLE_IDS_BY_DIMENSION[rawDimensionId].some(
-              (styleId) => styleId === secondaryStyleId,
-            )
-          ) {
-            addIssue(issues, {
-              code: "cross-dimension-style",
-              message: `Secondary style "${secondaryStyleId}" does not belong to dimension "${rawDimensionId}".`,
-              questionId: question.id,
-              optionId: option.id,
-              dimensionId: rawDimensionId,
-            });
-          }
-        }
-      }
+    if (!yesIsValid || !noIsValid || rawYesStyleId === rawNoStyleId) {
+      continue;
     }
 
-    const tieBreakOrder = (question as { tieBreakOrder?: number }).tieBreakOrder;
-    if (question.isTieBreak) {
-      if (
-        tieBreakOrder === undefined ||
-        !Number.isInteger(tieBreakOrder) ||
-        tieBreakOrder <= 0
-      ) {
-        addIssue(issues, {
-          code: "invalid-tie-break-order",
-          message: `Tie-break question "${question.id}" must have a positive integer order.`,
-          questionId: question.id,
-        });
-      } else if (dimensionIsValid) {
-        const usedOrders = tieBreakOrders.get(rawDimensionId)!;
-        if (usedOrders.has(tieBreakOrder)) {
-          addIssue(issues, {
-            code: "duplicate-tie-break-order",
-            message: `Tie-break order ${tieBreakOrder} is duplicated in dimension "${rawDimensionId}".`,
-            questionId: question.id,
-            dimensionId: rawDimensionId,
-          });
-        }
-        usedOrders.add(tieBreakOrder);
-      }
-    } else if (tieBreakOrder !== undefined) {
-      addIssue(issues, {
-        code: "unexpected-tie-break-order",
-        message: `Non-tie-break question "${question.id}" cannot define a tie-break order.`,
+    const canonicalPair = canonicalStylePair(
+      rawDimensionId,
+      rawYesStyleId,
+      rawNoStyleId,
+    );
+    if (!canonicalPair) {
+      issue(issues, {
+        code: "invalid-pair",
+        message: `Question "${question.id}" does not define a valid same-dimension style pair.`,
         questionId: question.id,
+        dimensionId: rawDimensionId,
+      });
+      continue;
+    }
+
+    const rawPair: unknown = question.pair;
+    if (
+      !Array.isArray(rawPair) ||
+      rawPair.length !== 2 ||
+      rawPair[0] !== canonicalPair[0] ||
+      rawPair[1] !== canonicalPair[1]
+    ) {
+      issue(issues, {
+        code: "invalid-pair",
+        message: `Question "${question.id}" pair must use canonical approved style order.`,
+        questionId: question.id,
+        dimensionId: rawDimensionId,
+      });
+    }
+
+    const expectedPairKey = createStylePairKey(rawDimensionId, canonicalPair);
+    if (question.pairKey !== expectedPairKey) {
+      issue(issues, {
+        code: "invalid-pair-key",
+        message: `Question "${question.id}" must use pair key "${expectedPairKey}".`,
+        questionId: question.id,
+        dimensionId: rawDimensionId,
+        pairKey: question.pairKey,
+      });
+    }
+
+    const expectedPairOrder = pairOrderFor(rawDimensionId, canonicalPair);
+    if (question.pairOrder !== expectedPairOrder) {
+      issue(issues, {
+        code: "invalid-pair-order",
+        message: `Question "${question.id}" must use pair order ${expectedPairOrder}.`,
+        questionId: question.id,
+        dimensionId: rawDimensionId,
+        pairKey: expectedPairKey,
       });
     }
   }
 
+  const quickHeavyPositions = [0, 0, 0, 0];
+
   for (const dimensionId of DIMENSION_ORDER) {
-    const expectedCount = QUESTION_COUNTS_BY_MODE[questionBank.mode][dimensionId];
-    if (dimensionCounts[dimensionId] !== expectedCount) {
-      addIssue(issues, {
+    const questions = questionsForDimension(questionBank, dimensionId);
+    const expectedQuestionCount =
+      QUESTION_COUNTS_BY_MODE[questionBank.mode][dimensionId];
+    if (questions.length !== expectedQuestionCount) {
+      issue(issues, {
         code: "invalid-dimension-count",
-        message: `Dimension "${dimensionId}" must contain exactly ${expectedCount} ${questionBank.mode} questions.`,
+        message: `Dimension "${dimensionId}" must contain exactly ${expectedQuestionCount} ${questionBank.mode} questions.`,
         dimensionId,
       });
     }
 
-    const minimumHighDiscrimination =
-      MIN_HIGH_DISCRIMINATION_BY_MODE[questionBank.mode];
-    if (highDiscriminationCounts[dimensionId] < minimumHighDiscrimination) {
-      addIssue(issues, {
-        code: "insufficient-high-discrimination",
-        message: `Dimension "${dimensionId}" requires at least ${minimumHighDiscrimination} high-discrimination questions.`,
+    const exposureCounts = emptyStyleCounts();
+    const yesCounts = emptyStyleCounts();
+    const noCounts = emptyStyleCounts();
+    const highExposureCounts = emptyStyleCounts();
+    const validQuestions = questions.filter((question) =>
+      STYLE_IDS_BY_DIMENSION[dimensionId].some(
+        (styleId) => styleId === question.yesStyleId,
+      ) &&
+      STYLE_IDS_BY_DIMENSION[dimensionId].some(
+        (styleId) => styleId === question.noStyleId,
+      ),
+    );
+
+    for (const question of validQuestions) {
+      increment(exposureCounts, question.yesStyleId);
+      increment(exposureCounts, question.noStyleId);
+      increment(yesCounts, question.yesStyleId);
+      increment(noCounts, question.noStyleId);
+      if (question.isHighDiscrimination) {
+        increment(highExposureCounts, question.yesStyleId);
+        increment(highExposureCounts, question.noStyleId);
+      }
+    }
+
+    for (const [styleIndex, styleId] of STYLE_IDS_BY_DIMENSION[
+      dimensionId
+    ].entries()) {
+      const expectedExposure = STYLE_EXPOSURES_BY_MODE[questionBank.mode];
+      if ((exposureCounts[styleId] ?? 0) !== expectedExposure) {
+        issue(issues, {
+          code: "invalid-style-exposure",
+          message: `Style "${styleId}" in dimension "${dimensionId}" must participate in exactly ${expectedExposure} ${questionBank.mode} questions.`,
+          dimensionId,
+          styleId,
+        });
+      }
+
+      const yesCount = yesCounts[styleId] ?? 0;
+      const noCount = noCounts[styleId] ?? 0;
+      if (
+        questionBank.mode === "quick" &&
+        (Math.abs(yesCount - noCount) > 1 ||
+          ![1, 2].includes(yesCount) ||
+          ![1, 2].includes(noCount))
+      ) {
+        issue(issues, {
+          code: "invalid-direction-balance",
+          message: `Quick style "${styleId}" must map to Yes and No with a 2/1 or 1/2 split.`,
+          dimensionId,
+          styleId,
+        });
+      }
+      if (questionBank.mode === "quick" && yesCount === 2) {
+        quickHeavyPositions[styleIndex] += 1;
+      }
+      if (
+        questionBank.mode === "deep" &&
+        (yesCount !== 3 || noCount !== 3)
+      ) {
+        issue(issues, {
+          code: "invalid-direction-balance",
+          message: `Deep style "${styleId}" must map to Yes exactly three times and No exactly three times.`,
+          dimensionId,
+          styleId,
+        });
+      }
+
+      const expectedHighExposure =
+        HIGH_DISCRIMINATION_STYLE_EXPOSURES_BY_MODE[questionBank.mode];
+      if ((highExposureCounts[styleId] ?? 0) !== expectedHighExposure) {
+        issue(issues, {
+          code: "invalid-high-discrimination-exposure",
+          message: `Style "${styleId}" in dimension "${dimensionId}" must participate in exactly ${expectedHighExposure} high-discrimination questions.`,
+          dimensionId,
+          styleId,
+        });
+      }
+    }
+
+    const highCount = questions.filter(
+      (question) => question.isHighDiscrimination,
+    ).length;
+    const expectedHighCount =
+      HIGH_DISCRIMINATION_COUNTS_BY_MODE[questionBank.mode];
+    if (highCount !== expectedHighCount) {
+      issue(issues, {
+        code: "invalid-high-discrimination-count",
+        message: `Dimension "${dimensionId}" must contain exactly ${expectedHighCount} high-discrimination ${questionBank.mode} questions.`,
         dimensionId,
       });
     }
+
+    for (const pair of STYLE_PAIRS_BY_DIMENSION[dimensionId]) {
+      const pairKey = createStylePairKey(dimensionId, pair);
+      const pairQuestions = questions.filter(
+        (question) => question.pairKey === pairKey,
+      );
+      const expectedPairCount = PAIR_OCCURRENCES_BY_MODE[questionBank.mode];
+      if (pairQuestions.length !== expectedPairCount) {
+        issue(issues, {
+          code: "invalid-pair-count",
+          message: `Pair "${pairKey}" must appear exactly ${expectedPairCount} time(s) in ${questionBank.mode} mode.`,
+          dimensionId,
+          pairKey,
+        });
+      }
+
+      const designatedCount = pairQuestions.filter(
+        (question) => question.isDesignatedPairTieBreak,
+      ).length;
+      if (designatedCount !== 1) {
+        issue(issues, {
+          code: "invalid-designated-pair-tie-break-count",
+          message: `Pair "${pairKey}" must designate exactly one tie-break question.`,
+          dimensionId,
+          pairKey,
+        });
+      }
+
+      if (questionBank.mode === "deep" && pairQuestions.length === 2) {
+        if (pairQuestions[0].scenarioKey === pairQuestions[1].scenarioKey) {
+          issue(issues, {
+            code: "duplicate-pair-scenario",
+            message: `Deep pair "${pairKey}" must use two different scenarios.`,
+            dimensionId,
+            pairKey,
+          });
+        }
+        if (
+          pairQuestions[0].yesStyleId !== pairQuestions[1].noStyleId ||
+          pairQuestions[0].noStyleId !== pairQuestions[1].yesStyleId
+        ) {
+          issue(issues, {
+            code: "invalid-deep-direction-reversal",
+            message: `Deep pair "${pairKey}" must reverse Yes/No mapping between its two questions.`,
+            dimensionId,
+            pairKey,
+          });
+        }
+        if (
+          pairQuestions.filter((question) => question.isHighDiscrimination)
+            .length !== 1
+        ) {
+          issue(issues, {
+            code: "invalid-high-discrimination-count",
+            message: `Deep pair "${pairKey}" must contain exactly one high-discrimination question.`,
+            dimensionId,
+            pairKey,
+          });
+        }
+      }
+    }
+  }
+
+  if (
+    questionBank.mode === "quick" &&
+    quickHeavyPositions.some((count) => count !== 2)
+  ) {
+    issue(issues, {
+      code: "invalid-direction-balance",
+      message:
+        "Quick extra-Yes exposure must rotate so every ordinal style position receives it in exactly two dimensions.",
+    });
   }
 
   return issues.length === 0

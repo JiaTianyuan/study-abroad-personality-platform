@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { isPersonalityTypeCode } from "../type-system";
+import {
+  generateAllPersonalityTypeCodes,
+  isPersonalityTypeCode,
+  parsePersonalityTypeCode,
+  type DimensionId,
+  type StyleId,
+} from "../type-system";
+import { LONG_SAME_ANSWER_RUN_THRESHOLD } from "./constants";
 import { ScoringError } from "./errors";
 import { scoreAssessment } from "./score";
 import {
@@ -7,8 +14,20 @@ import {
   createDeepQuestionBankFixture,
   createQuickQuestionBankFixture,
   createResponseFixture,
+  createResponseForWinningStyles,
 } from "./test-fixtures";
-import type { QuestionBank } from "./types";
+import type {
+  AssessmentResponse,
+  BinaryQuestionBank,
+  TieBreakLevel,
+} from "./types";
+
+const FIRST_STYLES: Readonly<Record<DimensionId, StyleId>> = {
+  exploration: "A",
+  taskPlanning: "W",
+  socialConnection: "G",
+  uncertaintyResponse: "M",
+};
 
 function errorCode(run: () => unknown): string | undefined {
   try {
@@ -19,7 +38,88 @@ function errorCode(run: () => unknown): string | undefined {
   return undefined;
 }
 
-describe("scoreAssessment", () => {
+function totalPoints(result: ReturnType<typeof scoreAssessment>): number {
+  return Object.values(result.dimensions).reduce(
+    (assessmentTotal, dimension) =>
+      assessmentTotal +
+      Object.values(dimension.totals).reduce(
+        (dimensionTotal, value) => dimensionTotal + (value ?? 0),
+        0,
+      ),
+    0,
+  );
+}
+
+function findQuickResponse(
+  level: TieBreakLevel,
+  requireCycle = false,
+): AssessmentResponse | undefined {
+  const bank = createQuickQuestionBankFixture();
+  const explorationIndexes = bank.questions
+    .map((question, index) => ({ question, index }))
+    .filter(({ question }) => question.dimensionId === "exploration");
+  const base = createResponseForWinningStyles(bank, FIRST_STYLES);
+  for (let mask = 0; mask < 2 ** explorationIndexes.length; mask += 1) {
+    const response = cloneFixture(base);
+    explorationIndexes.forEach(({ index }, bit) => {
+      response.answers[index].value = mask & (1 << bit) ? "yes" : "no";
+    });
+    const result = scoreAssessment(bank, response).dimensions.exploration;
+    if (result.tieBreakLevel === level && (!requireCycle || result.cycleDetected)) {
+      return response;
+    }
+  }
+  return undefined;
+}
+
+function findDeepResponse(level: TieBreakLevel): AssessmentResponse | undefined {
+  const bank = createDeepQuestionBankFixture();
+  const explorationQuestions = bank.questions.filter(
+    ({ dimensionId }) => dimensionId === "exploration",
+  );
+  const base = createResponseForWinningStyles(bank, FIRST_STYLES);
+  for (let mask = 0; mask < 2 ** 6; mask += 1) {
+    const response = cloneFixture(base);
+    for (let pairIndex = 0; pairIndex < 6; pairIndex += 1) {
+      const value = mask & (1 << pairIndex) ? "yes" : "no";
+      for (const question of explorationQuestions.filter(
+        ({ pairOrder }) => pairOrder === pairIndex + 1,
+      )) {
+        const answer = response.answers.find(
+          ({ questionId }) => questionId === question.id,
+        )!;
+        answer.value = value;
+      }
+    }
+    if (
+      scoreAssessment(bank, response).dimensions.exploration.tieBreakLevel ===
+      level
+    ) {
+      return response;
+    }
+  }
+  return undefined;
+}
+
+function findQuickCycleResponse(): AssessmentResponse | undefined {
+  const bank = createQuickQuestionBankFixture();
+  const explorationIndexes = bank.questions
+    .map((question, index) => ({ question, index }))
+    .filter(({ question }) => question.dimensionId === "exploration");
+  const base = createResponseForWinningStyles(bank, FIRST_STYLES);
+  for (let mask = 0; mask < 2 ** explorationIndexes.length; mask += 1) {
+    const response = cloneFixture(base);
+    explorationIndexes.forEach(({ index }, bit) => {
+      response.answers[index].value = mask & (1 << bit) ? "yes" : "no";
+    });
+    if (scoreAssessment(bank, response).dimensions.exploration.cycleDetected) {
+      return response;
+    }
+  }
+  return undefined;
+}
+
+describe("scoreAssessment binary paired comparison", () => {
   it("returns identical results for identical input", () => {
     const bank = createQuickQuestionBankFixture();
     const response = createResponseFixture(bank);
@@ -28,44 +128,69 @@ describe("scoreAssessment", () => {
     );
   });
 
-  it("awards one point per selected Quick primary style", () => {
-    const bank = createQuickQuestionBankFixture();
+  it.each([
+    ["quick", createQuickQuestionBankFixture],
+    ["deep", createDeepQuestionBankFixture],
+  ] as const)("awards exactly one point for every %s answer", (_, createBank) => {
+    const bank = createBank();
     const result = scoreAssessment(bank, createResponseFixture(bank));
-    expect(result.dimensions.exploration.totals).toEqual({
-      A: 5,
-      B: 0,
-      C: 0,
-      D: 0,
-    });
+    expect(totalPoints(result)).toBe(bank.questions.length);
   });
 
-  it("awards two primary and one secondary point in Deep mode", () => {
+  it("maps Yes to yesStyleId and No to noStyleId", () => {
+    const bank = createQuickQuestionBankFixture();
+    const yesQuestion = bank.questions[0];
+    const noQuestion = bank.questions[1];
+    const response = createResponseFixture(bank, (question) =>
+      question.id === noQuestion.id ? "no" : "yes",
+    );
+    const result = scoreAssessment(bank, response);
+    expect(result.dimensions.exploration.totals[yesQuestion.yesStyleId]).toBeGreaterThan(0);
+    expect(result.dimensions.exploration.totals[noQuestion.noStyleId]).toBeGreaterThan(0);
+  });
+
+  it("uses the same one-point rule in Deep mode", () => {
     const bank = createDeepQuestionBankFixture();
     const result = scoreAssessment(bank, createResponseFixture(bank));
-    expect(result.dimensions.exploration.totals).toEqual({
-      A: 26,
-      B: 13,
-      C: 0,
-      D: 0,
-    });
+    expect(totalPoints(result)).toBe(48);
+    expect(
+      Object.values(result.dimensions.exploration.totals).reduce(
+        (sum, value) => sum + (value ?? 0),
+        0,
+      ),
+    ).toBe(12);
   });
 
   it("scores all four dimensions independently in approved code order", () => {
     const bank = createQuickQuestionBankFixture();
-    const response = createResponseFixture(bank, (dimensionId) => ({
-      exploration: 0,
-      taskPlanning: 1,
-      socialConnection: 2,
-      uncertaintyResponse: 3,
-    })[dimensionId]);
+    const response = createResponseForWinningStyles(bank, {
+      exploration: "B",
+      taskPlanning: "Y",
+      socialConnection: "L",
+      uncertaintyResponse: "V",
+    });
     const result = scoreAssessment(bank, response);
-
-    expect(result.typeCode).toBe("AXKV");
-    expect(result.dimensions.exploration.winningStyleId).toBe("A");
-    expect(result.dimensions.taskPlanning.winningStyleId).toBe("X");
-    expect(result.dimensions.socialConnection.winningStyleId).toBe("K");
+    expect(result.typeCode).toBe("BYLV");
+    expect(result.dimensions.exploration.winningStyleId).toBe("B");
+    expect(result.dimensions.taskPlanning.winningStyleId).toBe("Y");
+    expect(result.dimensions.socialConnection.winningStyleId).toBe("L");
     expect(result.dimensions.uncertaintyResponse.winningStyleId).toBe("V");
     expect(isPersonalityTypeCode(result.typeCode)).toBe(true);
+  });
+
+  it("keeps all 256 fixed type codes reachable", () => {
+    const bank = createQuickQuestionBankFixture();
+    for (const code of generateAllPersonalityTypeCodes()) {
+      const [exploration, taskPlanning, socialConnection, uncertaintyResponse] =
+        parsePersonalityTypeCode(code);
+      const response = createResponseForWinningStyles(bank, {
+        exploration,
+        taskPlanning,
+        socialConnection,
+        uncertaintyResponse,
+      });
+      expect(scoreAssessment(bank, response).typeCode).toBe(code);
+    }
   });
 
   it("rejects an invalid question bank before scoring", () => {
@@ -74,8 +199,8 @@ describe("scoreAssessment", () => {
     expect(
       errorCode(() =>
         scoreAssessment(
-          bank as unknown as QuestionBank,
-          createResponseFixture(bank as unknown as QuestionBank),
+          bank as unknown as BinaryQuestionBank,
+          createResponseFixture(bank as unknown as BinaryQuestionBank),
         ),
       ),
     ).toBe("invalid-question-bank");
@@ -99,12 +224,12 @@ describe("scoreAssessment", () => {
     );
   });
 
-  it("rejects an invalid option", () => {
+  it("rejects an invalid binary answer value", () => {
     const bank = createQuickQuestionBankFixture();
     const response = cloneFixture(createResponseFixture(bank));
-    response.answers[0].optionId = "option:fixture:unknown";
+    Object.assign(response.answers[0], { value: "maybe" });
     expect(errorCode(() => scoreAssessment(bank, response))).toBe(
-      "invalid-option",
+      "invalid-answer-value",
     );
   });
 
@@ -128,57 +253,95 @@ describe("scoreAssessment", () => {
 
   it("uses total score when there is a unique leader", () => {
     const bank = createQuickQuestionBankFixture();
-    const result = scoreAssessment(bank, createResponseFixture(bank));
+    const result = scoreAssessment(
+      bank,
+      createResponseForWinningStyles(bank, FIRST_STYLES),
+    );
     expect(result.dimensions.exploration.tieBreakLevel).toBe("total-score");
   });
 
-  it("uses high-discrimination totals when overall totals tie", () => {
+  it("uses the direct Quick pair result for a two-style total tie", () => {
     const bank = createQuickQuestionBankFixture();
-    const choices = [0, 1, 1, 0, 2];
-    const response = createResponseFixture(bank, (dimensionId, index) =>
-      dimensionId === "exploration" ? choices[index] : 0,
-    );
-    const result = scoreAssessment(bank, response);
-    expect(result.dimensions.exploration.winningStyleId).toBe("A");
-    expect(result.dimensions.exploration.tieBreakLevel).toBe(
-      "high-discrimination",
-    );
+    const result = scoreAssessment(bank, createResponseFixture(bank));
+    expect(result.dimensions.exploration.tieBreakLevel).toBe("head-to-head");
+    expect(result.dimensions.exploration.decidingPairKey).toBeDefined();
   });
 
-  it("uses ordered tie-break questions when high-discrimination totals tie", () => {
-    const bank = cloneFixture(createQuickQuestionBankFixture());
-    bank.questions[1].isHighDiscrimination = true;
-    const choices = [0, 1, 1, 0, 2];
-    const response = createResponseFixture(bank, (dimensionId, index) =>
-      dimensionId === "exploration" ? choices[index] : 0,
-    );
+  it("records Deep head-to-head scores without resolving a 1-1 split", () => {
+    const bank = createDeepQuestionBankFixture();
+    const response = createResponseFixture(bank);
     const result = scoreAssessment(bank, response);
-    expect(result.dimensions.exploration.winningStyleId).toBe("A");
-    expect(result.dimensions.exploration.tieBreakLevel).toBe(
-      "tie-break-question",
-    );
-    expect(
-      result.dimensions.exploration.decidingTieBreakQuestionId,
-    ).toBe(bank.questions[0].id);
+    const pair = result.dimensions.exploration.headToHeadScores[0];
+    expect(pair.firstStyleScore).toBe(1);
+    expect(pair.secondStyleScore).toBe(1);
+    expect(pair.winningStyleId).toBeUndefined();
   });
 
-  it("uses stable style order after all earlier tie levels remain tied", () => {
-    const bank = cloneFixture(createQuickQuestionBankFixture());
-    bank.questions[1].isHighDiscrimination = true;
-    for (const question of bank.questions) {
-      question.isTieBreak = false;
-      delete question.tieBreakOrder;
-    }
-    const choices = [0, 1, 1, 0, 2];
-    const response = createResponseFixture(bank, (dimensionId, index) =>
-      dimensionId === "exploration" ? choices[index] : 0,
-    );
-    const result = scoreAssessment(bank, response);
-    expect(result.dimensions.exploration.winningStyleId).toBe("A");
-    expect(result.dimensions.exploration.tieBreakLevel).toBe("style-order");
+  it("uses high-discrimination scores after unresolved head-to-head evidence", () => {
+    const bank = createQuickQuestionBankFixture();
+    const response = findQuickResponse("high-discrimination");
+    expect(response).toBeDefined();
     expect(
-      result.dimensions.exploration.decidingTieBreakQuestionId,
-    ).toBeUndefined();
+      scoreAssessment(bank, response!).dimensions.exploration.tieBreakLevel,
+    ).toBe("high-discrimination");
+  });
+
+  it("uses designated pair questions after earlier tie levels remain tied", () => {
+    const bank = createDeepQuestionBankFixture();
+    const response = findDeepResponse("designated-pair-question");
+    expect(response).toBeDefined();
+    const result = scoreAssessment(bank, response!).dimensions.exploration;
+    expect(result.tieBreakLevel).toBe("designated-pair-question");
+    expect(result.decidingPairKey).toBeDefined();
+    expect(result.decidingQuestionId).toBeDefined();
+  });
+
+  it("accepts and records a non-transitive preference cycle", () => {
+    const bank = createQuickQuestionBankFixture();
+    const response = findQuickCycleResponse();
+    expect(response).toBeDefined();
+    const result = scoreAssessment(bank, response!).dimensions.exploration;
+    expect(result.cycleDetected).toBe(true);
+    expect(result.winningStyleId).toBeDefined();
+  });
+
+  it("emits all-Yes and long-run quality hints without invalidating scoring", () => {
+    const bank = createQuickQuestionBankFixture();
+    const result = scoreAssessment(bank, createResponseFixture(bank));
+    expect(result.qualityFlags.map(({ code }) => code)).toContain("all-yes");
+    expect(result.qualityFlags.map(({ code }) => code)).toContain(
+      "long-same-answer-run",
+    );
+    expect(totalPoints(result)).toBe(24);
+  });
+
+  it("emits an all-No quality hint", () => {
+    const bank = createQuickQuestionBankFixture();
+    const result = scoreAssessment(
+      bank,
+      createResponseFixture(bank, () => "no"),
+    );
+    expect(result.qualityFlags.map(({ code }) => code)).toContain("all-no");
+    expect(totalPoints(result)).toBe(24);
+  });
+
+  it("detects a fixed-threshold long same-answer run in bank order", () => {
+    const bank = createQuickQuestionBankFixture();
+    const response = createResponseFixture(bank, (_, index) =>
+      index < LONG_SAME_ANSWER_RUN_THRESHOLD
+        ? "yes"
+        : index % 2 === 0
+          ? "yes"
+          : "no",
+    );
+    const flag = scoreAssessment(bank, response).qualityFlags.find(
+      ({ code }) => code === "long-same-answer-run",
+    );
+    expect(flag).toMatchObject({
+      code: "long-same-answer-run",
+      value: "yes",
+      runLength: LONG_SAME_ANSWER_RUN_THRESHOLD + 1,
+    });
   });
 
   it("does not mutate the question bank or response", () => {
@@ -191,14 +354,15 @@ describe("scoreAssessment", () => {
     expect(JSON.stringify(response)).toBe(responseBefore);
   });
 
-  it("reports versions, mode, and scored question count", () => {
+  it("reports scoring, bank, mode, and question-count versions", () => {
     const bank = createQuickQuestionBankFixture();
     const result = scoreAssessment(bank, createResponseFixture(bank));
     expect(result).toMatchObject({
       typeSystemVersion: "v2.0.0",
-      scoringRulesVersion: "v2.0.0",
+      scoringRulesVersion: "binary-scoring-v1",
+      questionBankVersion: "fixture-quick-binary-v1",
       mode: "quick",
-      scoredQuestionCount: 20,
+      scoredQuestionCount: 24,
     });
   });
 });

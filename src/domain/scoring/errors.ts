@@ -4,14 +4,14 @@ export type ScoringErrorCode =
   | "invalid-question-bank"
   | "missing-answer"
   | "unknown-question"
-  | "invalid-option"
+  | "invalid-answer-value"
   | "mode-mismatch"
   | "duplicate-answer";
 
 export class ScoringError extends Error {
   readonly code: ScoringErrorCode;
   readonly questionId?: string;
-  readonly optionId?: string;
+  readonly answerValue?: string;
   readonly validationIssues?: readonly QuestionBankValidationIssue[];
 
   constructor(
@@ -19,7 +19,7 @@ export class ScoringError extends Error {
     message: string,
     details: Readonly<{
       questionId?: string;
-      optionId?: string;
+      answerValue?: string;
       validationIssues?: readonly QuestionBankValidationIssue[];
     }> = {},
   ) {
@@ -27,7 +27,7 @@ export class ScoringError extends Error {
     this.name = "ScoringError";
     this.code = code;
     this.questionId = details.questionId;
-    this.optionId = details.optionId;
+    this.answerValue = details.answerValue;
     this.validationIssues = details.validationIssues;
   }
 }

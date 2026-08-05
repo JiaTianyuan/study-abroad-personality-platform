@@ -5,19 +5,21 @@ import {
   type StyleId,
 } from "../type-system";
 import {
-  MIN_HIGH_DISCRIMINATION_BY_MODE,
-  QUESTION_COUNTS_BY_MODE,
+  createStylePairKey,
+  STYLE_PAIRS_BY_DIMENSION,
 } from "./constants";
 import type {
   AssessmentResponse,
-  DeepQuestionBank,
-  DeepScoringQuestion,
-  OptionId,
-  QuestionBank,
+  BinaryAnswerValue,
+  BinaryQuestionBank,
+  BinaryScoringQuestion,
+  DeepBinaryQuestionBank,
+  PairOrder,
   QuestionId,
-  QuickQuestionBank,
-  QuickScoringQuestion,
+  QuickBinaryQuestionBank,
+  ScenarioKey,
   ScoringMode,
+  StylePair,
 } from "./types";
 
 export type Mutable<T> = T extends readonly (infer TItem)[]
@@ -26,101 +28,178 @@ export type Mutable<T> = T extends readonly (infer TItem)[]
     ? { -readonly [TKey in keyof T]: Mutable<T[TKey]> }
     : T;
 
-function questionId(mode: ScoringMode, dimensionId: DimensionId, index: number): QuestionId {
-  return `question:fixture:${mode}:${dimensionId}:${index}`;
+const QUICK_YES_HEAVY_STYLE_INDEXES: Readonly<
+  Record<DimensionId, readonly [number, number]>
+> = {
+  exploration: [0, 1],
+  taskPlanning: [1, 2],
+  socialConnection: [2, 3],
+  uncertaintyResponse: [3, 0],
+};
+
+const QUICK_HIGH_PAIR_INDEXES = new Set([0, 2, 3, 5]);
+
+function questionId(
+  mode: ScoringMode,
+  dimensionId: DimensionId,
+  pairOrder: number,
+  occurrence: number,
+): QuestionId {
+  return `question:fixture:${mode}:${dimensionId}:pair-${pairOrder}:scene-${occurrence}`;
 }
 
-function optionId(question: QuestionId, index: number): OptionId {
-  return `option:${question}:${index}`;
+function scenarioKey(
+  mode: ScoringMode,
+  dimensionId: DimensionId,
+  pairOrder: number,
+  occurrence: number,
+): ScenarioKey {
+  return `scenario.fixture.${mode}.${dimensionId}.pair-${pairOrder}.scene-${occurrence}`;
 }
 
-function secondaryStyleFor(
-  styles: readonly StyleId[],
-  index: number,
-): StyleId {
-  return styles[(index + 1) % styles.length];
-}
+function findQuickYesStyles(
+  dimensionId: DimensionId,
+  pairs: readonly StylePair[],
+): StyleId[] {
+  const styles = STYLE_IDS_BY_DIMENSION[dimensionId];
+  const heavyIndexes = QUICK_YES_HEAVY_STYLE_INDEXES[dimensionId];
+  const targetCounts = styles.map((_, index) =>
+    heavyIndexes.includes(index) ? 2 : 1,
+  );
 
-export function createQuickQuestionBankFixture(): QuickQuestionBank {
-  const questions: QuickScoringQuestion[] = [];
-
-  for (const dimensionId of DIMENSION_ORDER) {
-    const styles = STYLE_IDS_BY_DIMENSION[dimensionId];
-    const count = QUESTION_COUNTS_BY_MODE.quick[dimensionId];
-    for (let index = 0; index < count; index += 1) {
-      const id = questionId("quick", dimensionId, index);
-      questions.push({
-        id,
-        contentKey: `scoring.fixture.quick.${dimensionId}.${index}`,
-        mode: "quick",
-        dimensionId,
-        isHighDiscrimination:
-          index < MIN_HIGH_DISCRIMINATION_BY_MODE.quick,
-        isTieBreak: index < 2,
-        tieBreakOrder: index < 2 ? index + 1 : undefined,
-        options: styles.map((styleId, optionIndex) => ({
-          id: optionId(id, optionIndex),
-          primaryStyleId: styleId,
-        })),
-      } as QuickScoringQuestion);
+  for (let mask = 0; mask < 2 ** pairs.length; mask += 1) {
+    const yesStyles = pairs.map((pair, pairIndex) =>
+      mask & (1 << pairIndex) ? pair[0] : pair[1],
+    );
+    const counts = styles.map(
+      (styleId) => yesStyles.filter((candidate) => candidate === styleId).length,
+    );
+    if (counts.every((count, index) => count === targetCounts[index])) {
+      return yesStyles;
     }
   }
-
-  return { mode: "quick", questions };
+  throw new Error(`Unable to balance Quick directions for ${dimensionId}.`);
 }
 
-export function createDeepQuestionBankFixture(): DeepQuestionBank {
-  const questions: DeepScoringQuestion[] = [];
+function createQuestion(
+  mode: ScoringMode,
+  dimensionId: DimensionId,
+  pair: StylePair,
+  pairIndex: number,
+  occurrence: number,
+  yesStyleId: StyleId,
+  isHighDiscrimination: boolean,
+  isDesignatedPairTieBreak: boolean,
+): BinaryScoringQuestion {
+  const id = questionId(mode, dimensionId, pairIndex + 1, occurrence);
+  const noStyleId = pair.find((styleId) => styleId !== yesStyleId)!;
+  return {
+    id,
+    contentKey: `scoring.fixture.${mode}.${dimensionId}.pair-${pairIndex + 1}.scene-${occurrence}`,
+    scenarioKey: scenarioKey(
+      mode,
+      dimensionId,
+      pairIndex + 1,
+      occurrence,
+    ),
+    mode,
+    dimensionId,
+    pair,
+    pairKey: createStylePairKey(dimensionId, pair),
+    pairOrder: (pairIndex + 1) as PairOrder,
+    yesStyleId,
+    noStyleId,
+    isHighDiscrimination,
+    isDesignatedPairTieBreak,
+  } as BinaryScoringQuestion;
+}
 
+export function createQuickQuestionBankFixture(): QuickBinaryQuestionBank {
+  const questions: BinaryScoringQuestion[] = [];
   for (const dimensionId of DIMENSION_ORDER) {
-    const styles = STYLE_IDS_BY_DIMENSION[dimensionId];
-    const count = QUESTION_COUNTS_BY_MODE.deep[dimensionId];
-    for (let index = 0; index < count; index += 1) {
-      const id = questionId("deep", dimensionId, index);
-      questions.push({
-        id,
-        contentKey: `scoring.fixture.deep.${dimensionId}.${index}`,
-        mode: "deep",
-        dimensionId,
-        isHighDiscrimination:
-          index < MIN_HIGH_DISCRIMINATION_BY_MODE.deep,
-        isTieBreak: index < 2,
-        tieBreakOrder: index < 2 ? index + 1 : undefined,
-        options: styles.map((styleId, optionIndex) => ({
-          id: optionId(id, optionIndex),
-          primaryStyleId: styleId,
-          secondaryStyleId: secondaryStyleFor(styles, optionIndex),
-        })),
-      } as DeepScoringQuestion);
-    }
+    const pairs = STYLE_PAIRS_BY_DIMENSION[dimensionId];
+    const yesStyles = findQuickYesStyles(dimensionId, pairs);
+    pairs.forEach((pair, pairIndex) => {
+      questions.push(
+        createQuestion(
+          "quick",
+          dimensionId,
+          pair,
+          pairIndex,
+          1,
+          yesStyles[pairIndex],
+          QUICK_HIGH_PAIR_INDEXES.has(pairIndex),
+          true,
+        ),
+      );
+    });
   }
+  return {
+    version: "fixture-quick-binary-v1",
+    mode: "quick",
+    questions: questions as QuickBinaryQuestionBank["questions"],
+  };
+}
 
-  return { mode: "deep", questions };
+export function createDeepQuestionBankFixture(): DeepBinaryQuestionBank {
+  const questions: BinaryScoringQuestion[] = [];
+  for (const dimensionId of DIMENSION_ORDER) {
+    const pairs = STYLE_PAIRS_BY_DIMENSION[dimensionId];
+    pairs.forEach((pair, pairIndex) => {
+      questions.push(
+        createQuestion(
+          "deep",
+          dimensionId,
+          pair,
+          pairIndex,
+          1,
+          pair[0],
+          true,
+          false,
+        ),
+        createQuestion(
+          "deep",
+          dimensionId,
+          pair,
+          pairIndex,
+          2,
+          pair[1],
+          false,
+          true,
+        ),
+      );
+    });
+  }
+  return {
+    version: "fixture-deep-binary-v1",
+    mode: "deep",
+    questions: questions as DeepBinaryQuestionBank["questions"],
+  };
 }
 
 export function createResponseFixture(
-  questionBank: QuestionBank,
-  selectOptionIndex: (
-    dimensionId: DimensionId,
-    dimensionQuestionIndex: number,
-  ) => number = () => 0,
+  questionBank: BinaryQuestionBank,
+  selectValue: (
+    question: BinaryScoringQuestion,
+    questionIndex: number,
+  ) => BinaryAnswerValue = () => "yes",
 ): AssessmentResponse {
-  const questionIndexes = Object.fromEntries(
-    DIMENSION_ORDER.map((dimensionId) => [dimensionId, 0]),
-  ) as Record<DimensionId, number>;
-
   return {
     mode: questionBank.mode,
-    answers: questionBank.questions.map((question) => {
-      const index = questionIndexes[question.dimensionId];
-      questionIndexes[question.dimensionId] += 1;
-      const selectedOptionIndex = selectOptionIndex(question.dimensionId, index);
-      return {
-        questionId: question.id,
-        optionId: question.options[selectedOptionIndex].id,
-      };
-    }),
+    answers: questionBank.questions.map((question, questionIndex) => ({
+      questionId: question.id,
+      value: selectValue(question, questionIndex),
+    })),
   };
+}
+
+export function createResponseForWinningStyles(
+  questionBank: BinaryQuestionBank,
+  winners: Readonly<Record<DimensionId, StyleId>>,
+): AssessmentResponse {
+  return createResponseFixture(questionBank, (question) =>
+    question.yesStyleId === winners[question.dimensionId] ? "yes" : "no",
+  );
 }
 
 export function cloneFixture<T>(value: T): Mutable<T> {
