@@ -13,8 +13,12 @@ instrument, ability measure, or estimate of a "true" personality. Observable
 behavior drives scoring; entertainment copy and sharing treatments never
 participate in type-code calculation.
 
-No formal 24-question Quick or 36-question Deep bank has been authored yet.
-Automated tests use programmatic fixtures without user-facing question copy.
+The fixed bilingual Quick Release Candidate is version `quick-81-v1-rc.1`. It
+contains 24 questions that passed structural validation and controlled
+editorial review, but it is not the final production release. Questions are
+fixed versioned content and are never generated at runtime. No formal
+36-question Deep bank has been authored. Scoring tests continue to use
+programmatic fixtures where user-facing content is not under test.
 
 ## Type-code contract
 

@@ -1,0 +1,431 @@
+import {
+  createStylePairKey,
+  SCORING_RULES_VERSION,
+  type PairOrder,
+  type QuickBinaryScoringQuestion,
+  type StylePair,
+} from "../../../domain/scoring";
+import {
+  TYPE_SYSTEM_VERSION,
+  type DimensionId,
+  type LocalizedText,
+  type StyleId,
+} from "../../../domain/type-system";
+import type {
+  BilingualQuickQuestion,
+  BilingualQuickQuestionBank,
+  QuickQuestionContextKey,
+} from "../types";
+
+export const QUICK_24_BANK_VERSION = "quick-81-v1-rc.1" as const;
+export const QUICK_24_BANK_STATUS = "release-candidate" as const;
+
+type QuickQuestionInput = Readonly<{
+  sequence: number;
+  contextKey: QuickQuestionContextKey;
+  dimensionId: DimensionId;
+  pair: StylePair;
+  pairOrder: PairOrder;
+  yesStyleId: StyleId;
+  noStyleId: StyleId;
+  isHighDiscrimination: boolean;
+  isDesignatedPairTieBreak: boolean;
+  prompt: LocalizedText;
+}>;
+
+function defineQuestion(input: QuickQuestionInput): BilingualQuickQuestion {
+  const position = String(input.sequence).padStart(2, "0");
+  const scoringQuestion: QuickBinaryScoringQuestion = {
+    id: `question:quick-81-v1:${position}`,
+    contentKey: `scoring.quick-81-v1.question-${position}`,
+    scenarioKey: `scenario.quick-81-v1.${input.contextKey.slice("quick-context:".length)}`,
+    mode: "quick",
+    dimensionId: input.dimensionId,
+    pair: input.pair,
+    pairKey: createStylePairKey(input.dimensionId, input.pair),
+    pairOrder: input.pairOrder,
+    yesStyleId: input.yesStyleId,
+    noStyleId: input.noStyleId,
+    isHighDiscrimination: input.isHighDiscrimination,
+    isDesignatedPairTieBreak: input.isDesignatedPairTieBreak,
+  };
+
+  return Object.freeze({
+    ...scoringQuestion,
+    sequence: input.sequence,
+    contextKey: input.contextKey,
+    prompt: Object.freeze(input.prompt),
+  });
+}
+
+const QUESTIONS = [
+  defineQuestion({
+    sequence: 1,
+    contextKey: "quick-context:new-city",
+    dimensionId: "exploration",
+    pair: ["N", "B"],
+    pairOrder: 1,
+    yesStyleId: "N",
+    noStyleId: "B",
+    isHighDiscrimination: true,
+    isDesignatedPairTieBreak: false,
+    prompt: {
+      en: "With a free hour in a new neighbourhood, would you explore from one chosen landmark rather than sample several streets?",
+      zhCN: "在陌生街区有一小时空闲时，你会围绕一个选定地标探索，而不是先逛几条街吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 2,
+    contextKey: "quick-context:busy-study-week",
+    dimensionId: "taskPlanning",
+    pair: ["W", "Z"],
+    pairOrder: 2,
+    yesStyleId: "Z",
+    noStyleId: "W",
+    isHighDiscrimination: true,
+    isDesignatedPairTieBreak: false,
+    prompt: {
+      en: "On an open study afternoon, would you choose tasks by your current energy rather than follow an order decided beforehand?",
+      zhCN: "自由安排学习下午时，你会按当下精力选择任务，而不是照预先排好的顺序进行吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 3,
+    contextKey: "quick-context:group-chat",
+    dimensionId: "socialConnection",
+    pair: ["K", "L"],
+    pairOrder: 3,
+    yesStyleId: "K",
+    noStyleId: "L",
+    isHighDiscrimination: true,
+    isDesignatedPairTieBreak: false,
+    prompt: {
+      en: "When a group chat slows down, would you introduce a fresh prompt rather than respond to the last message?",
+      zhCN: "群聊慢下来时，你会抛出一个新话题，而不是回应上一条消息吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 4,
+    contextKey: "quick-context:transit-disruption",
+    dimensionId: "uncertaintyResponse",
+    pair: ["C", "R"],
+    pairOrder: 1,
+    yesStyleId: "R",
+    noStyleId: "C",
+    isHighDiscrimination: false,
+    isDesignatedPairTieBreak: true,
+    prompt: {
+      en: "When an optional event description feels vague, would you choose a different activity rather than look more closely at this one?",
+      zhCN: "可选活动的介绍有些模糊时，你会改选另一个活动，而不是进一步了解这个活动吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 5,
+    contextKey: "quick-context:unfamiliar-transit",
+    dimensionId: "exploration",
+    pair: ["N", "D"],
+    pairOrder: 2,
+    yesStyleId: "N",
+    noStyleId: "D",
+    isHighDiscrimination: false,
+    isDesignatedPairTieBreak: true,
+    prompt: {
+      en: "At a casual craft workshop, would you start from the example card rather than begin making something and learn through it?",
+      zhCN: "参加轻松手作活动时，你会先参考示例卡，而不是直接动手边做边了解吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 6,
+    contextKey: "quick-context:long-study-session",
+    dimensionId: "taskPlanning",
+    pair: ["X", "Z"],
+    pairOrder: 3,
+    yesStyleId: "Z",
+    noStyleId: "X",
+    isHighDiscrimination: false,
+    isDesignatedPairTieBreak: true,
+    prompt: {
+      en: "For a flexible study session, would you organize tasks around current energy rather than around a reusable process?",
+      zhCN: "自由安排学习时，你会围绕当下精力组织任务，而不是围绕一套可复用流程来安排吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 7,
+    contextKey: "quick-context:before-class",
+    dimensionId: "socialConnection",
+    pair: ["G", "K"],
+    pairOrder: 1,
+    yesStyleId: "K",
+    noStyleId: "G",
+    isHighDiscrimination: false,
+    isDesignatedPairTieBreak: true,
+    prompt: {
+      en: "In an optional online discussion, would you post a playful question rather than invite everyone to share one recent discovery in turn?",
+      zhCN: "轻松的线上讨论中，你会抛出一个有趣问题，而不是请大家轮流分享一个新发现吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 8,
+    contextKey: "quick-context:late-night-email",
+    dimensionId: "uncertaintyResponse",
+    pair: ["C", "U"],
+    pairOrder: 2,
+    yesStyleId: "U",
+    noStyleId: "C",
+    isHighDiscrimination: true,
+    isDesignatedPairTieBreak: false,
+    prompt: {
+      en: "When a non-urgent group chat becomes busy, would you first silence notifications briefly rather than organize the messages into a clear outline?",
+      zhCN: "无需马上回应的群聊很热闹时，你会先短暂静音，而不是先把消息整理出清晰脉络吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 9,
+    contextKey: "quick-context:club-fair",
+    dimensionId: "exploration",
+    pair: ["B", "D"],
+    pairOrder: 3,
+    yesStyleId: "B",
+    noStyleId: "D",
+    isHighDiscrimination: true,
+    isDesignatedPairTieBreak: false,
+    prompt: {
+      en: "At a club fair, would you browse several groups first rather than join the first activity that catches you?",
+      zhCN: "逛社团招新活动时，你会先看看几个社团，而不是直接加入第一个吸引你的活动吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 10,
+    contextKey: "quick-context:group-project",
+    dimensionId: "taskPlanning",
+    pair: ["W", "X"],
+    pairOrder: 1,
+    yesStyleId: "W",
+    noStyleId: "X",
+    isHighDiscrimination: true,
+    isDesignatedPairTieBreak: false,
+    prompt: {
+      en: "Setting up a personal study project, would you organize it around milestones rather than around reusable templates and routines?",
+      zhCN: "建立个人学习项目时，你会围绕阶段节点来组织，而不是围绕可复用模板和流程吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 11,
+    contextKey: "quick-context:shared-house-discussion",
+    dimensionId: "socialConnection",
+    pair: ["G", "L"],
+    pairOrder: 2,
+    yesStyleId: "L",
+    noStyleId: "G",
+    isHighDiscrimination: true,
+    isDesignatedPairTieBreak: false,
+    prompt: {
+      en: "In a casual group discussion, would you build on a point already raised rather than suggest a quick round of everyone's views?",
+      zhCN: "轻松的小组讨论中，你会接着已有观点回应，而不是提议大家轮流表达看法吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 12,
+    contextKey: "quick-context:residence-conflict",
+    dimensionId: "uncertaintyResponse",
+    pair: ["R", "U"],
+    pairOrder: 3,
+    yesStyleId: "U",
+    noStyleId: "R",
+    isHighDiscrimination: false,
+    isDesignatedPairTieBreak: true,
+    prompt: {
+      en: "When a casual study session feels scattered, would you narrow your attention to one part rather than switch study approaches?",
+      zhCN: "轻松学习时思路有些散乱，你会把注意力收回一个部分，而不是换一种学习方式吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 13,
+    contextKey: "quick-context:grocery-shopping",
+    dimensionId: "exploration",
+    pair: ["N", "B"],
+    pairOrder: 1,
+    yesStyleId: "B",
+    noStyleId: "N",
+    isHighDiscrimination: false,
+    isDesignatedPairTieBreak: true,
+    prompt: {
+      en: "Choosing a place to study on a free afternoon, would you try several spots rather than start from one recommended place?",
+      zhCN: "空闲下午挑学习地点时，你会先试几个地方，而不是从一个推荐地点开始吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 14,
+    contextKey: "quick-context:overlapping-deadlines",
+    dimensionId: "taskPlanning",
+    pair: ["W", "Z"],
+    pairOrder: 2,
+    yesStyleId: "W",
+    noStyleId: "Z",
+    isHighDiscrimination: false,
+    isDesignatedPairTieBreak: true,
+    prompt: {
+      en: "With several optional errands for the weekend, would you choose their order beforehand rather than decide according to your energy that day?",
+      zhCN: "周末有几件可选小事时，你会提前排好顺序，而不是当天根据精力再决定吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 15,
+    contextKey: "quick-context:awkward-story",
+    dimensionId: "socialConnection",
+    pair: ["K", "L"],
+    pairOrder: 3,
+    yesStyleId: "L",
+    noStyleId: "K",
+    isHighDiscrimination: false,
+    isDesignatedPairTieBreak: true,
+    prompt: {
+      en: "When someone shares an everyday mishap, would you respond to the point they made rather than keep the exchange moving with humor?",
+      zhCN: "别人说起一件日常小插曲时，你会回应对方说到的重点，而不是用幽默让交流继续吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 16,
+    contextKey: "quick-context:campus-app",
+    dimensionId: "uncertaintyResponse",
+    pair: ["C", "R"],
+    pairOrder: 1,
+    yesStyleId: "C",
+    noStyleId: "R",
+    isHighDiscrimination: true,
+    isDesignatedPairTieBreak: false,
+    prompt: {
+      en: "When a casual plan has two forms, would you compare their details rather than choose one to shape the plan around?",
+      zhCN: "一项轻松安排可以有两种形式时，你会比较两边细节，而不是选一种并按它继续安排吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 17,
+    contextKey: "quick-context:orientation",
+    dimensionId: "exploration",
+    pair: ["N", "D"],
+    pairOrder: 2,
+    yesStyleId: "D",
+    noStyleId: "N",
+    isHighDiscrimination: true,
+    isDesignatedPairTieBreak: false,
+    prompt: {
+      en: "At orientation, would you join the first activity to learn as you go rather than study the schedule beforehand?",
+      zhCN: "参加迎新活动时，你会先加入一个现场活动边做边了解，而不是提前研究流程吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 18,
+    contextKey: "quick-context:household-chores",
+    dimensionId: "taskPlanning",
+    pair: ["X", "Z"],
+    pairOrder: 3,
+    yesStyleId: "X",
+    noStyleId: "Z",
+    isHighDiscrimination: true,
+    isDesignatedPairTieBreak: false,
+    prompt: {
+      en: "When practising a new hobby over several days, would you reuse one session format rather than vary each day with your energy?",
+      zhCN: "连续几天练习一项新爱好时，你会沿用同一套流程，而不是根据每天状态改变安排吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 19,
+    contextKey: "quick-context:new-classmates",
+    dimensionId: "socialConnection",
+    pair: ["G", "K"],
+    pairOrder: 1,
+    yesStyleId: "G",
+    noStyleId: "K",
+    isHighDiscrimination: true,
+    isDesignatedPairTieBreak: false,
+    prompt: {
+      en: "At a casual welcome gathering, would you suggest a quick round of introductions rather than open with a playful question?",
+      zhCN: "轻松的欢迎活动中，你会提议大家简单轮流介绍，而不是先抛出一个有趣问题吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 20,
+    contextKey: "quick-context:unexplained-change",
+    dimensionId: "uncertaintyResponse",
+    pair: ["C", "U"],
+    pairOrder: 2,
+    yesStyleId: "C",
+    noStyleId: "U",
+    isHighDiscrimination: false,
+    isDesignatedPairTieBreak: true,
+    prompt: {
+      en: "When a low-stakes choice feels mentally crowded, would you first map the known details rather than create a quieter moment before engaging?",
+      zhCN: "面对让思绪变乱的小选择时，你会先整理已知细节，而不是先留出安静片刻再处理吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 21,
+    contextKey: "quick-context:first-free-afternoon",
+    dimensionId: "exploration",
+    pair: ["B", "D"],
+    pairOrder: 3,
+    yesStyleId: "D",
+    noStyleId: "B",
+    isHighDiscrimination: false,
+    isDesignatedPairTieBreak: true,
+    prompt: {
+      en: "On your first free afternoon, would you choose one nearby place and explore it rather than compare several possible destinations?",
+      zhCN: "第一个空闲下午，你会选一个附近的地方去探索，而不是先比较几个目的地吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 22,
+    contextKey: "quick-context:weekly-assignment",
+    dimensionId: "taskPlanning",
+    pair: ["W", "X"],
+    pairOrder: 1,
+    yesStyleId: "X",
+    noStyleId: "W",
+    isHighDiscrimination: false,
+    isDesignatedPairTieBreak: true,
+    prompt: {
+      en: "When organizing a month of optional reading, would you use a repeatable tracking system rather than map the reading into stages?",
+      zhCN: "安排一个月的自选阅读时，你会使用可复用的记录系统，而不是把阅读内容分成阶段吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 23,
+    contextKey: "quick-context:disconnected-classmates",
+    dimensionId: "socialConnection",
+    pair: ["G", "L"],
+    pairOrder: 2,
+    yesStyleId: "G",
+    noStyleId: "L",
+    isHighDiscrimination: false,
+    isDesignatedPairTieBreak: true,
+    prompt: {
+      en: "In a new club chat, would you invite everyone to share on one topic rather than develop a theme already emerging?",
+      zhCN: "新的社团群聊中，你会邀请大家围绕一个话题分享，而不是继续展开已经出现的主题吗？",
+    },
+  }),
+  defineQuestion({
+    sequence: 24,
+    contextKey: "quick-context:failed-group-plan",
+    dimensionId: "uncertaintyResponse",
+    pair: ["R", "U"],
+    pairOrder: 3,
+    yesStyleId: "R",
+    noStyleId: "U",
+    isHighDiscrimination: true,
+    isDesignatedPairTieBreak: false,
+    prompt: {
+      en: "When a free-afternoon plan feels scattered, would you switch approaches rather than narrow the current plan to one focus?",
+      zhCN: "空闲下午的安排有些散乱时，你会换一种方式，而不是把当前安排收拢到一个重点吗？",
+    },
+  }),
+] as const;
+
+export const QUICK_24_QUESTION_BANK = Object.freeze({
+  version: QUICK_24_BANK_VERSION,
+  status: QUICK_24_BANK_STATUS,
+  typeSystemVersion: TYPE_SYSTEM_VERSION,
+  scoringRulesVersion: SCORING_RULES_VERSION,
+  mode: "quick",
+  questions: Object.freeze(QUESTIONS),
+}) satisfies BilingualQuickQuestionBank;

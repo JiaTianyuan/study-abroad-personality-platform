@@ -234,8 +234,10 @@ For both modes:
 
 The approved breaking scoring-rules version is `binary-scoring-81-v1`. Quick uses
 24 questions and Deep uses 36. Both award exactly one point per answer and use
-the deterministic Pair and tie rules in `SCORING_SYSTEM_V2.md`. No formal
-24-question or 36-question user-facing bank has been authored yet. Every formal
+the deterministic Pair and tie rules in `SCORING_SYSTEM_V2.md`. The fixed
+bilingual Quick bank `quick-81-v1-rc.1` has passed structural validation and
+controlled editorial review. Its status is Release Candidate, not final
+production. No formal 36-question Deep bank has been authored. Every formal
 question must be fixed, pre-authored, versioned, concise, and never generated or
 paraphrased at runtime. English targets 14–22 words with a hard maximum of 28;
 independently edited Simplified Chinese targets 22–36 characters with a hard
@@ -535,7 +537,7 @@ The final product remains an 81-result system. Internal development and beta may
 - `TYPE_SYSTEM_V2_CANDIDATES.md` preserves the candidate analyses and records the completed type-system review.
 - The repository homepage remains the initial `Hello world!` scaffold; no product page, questionnaire, result library, or avatar system has been implemented.
 - The framework-independent V2 type-system foundation is the first approved implementation layer.
-- The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-81-v1` as documented in `SCORING_SYSTEM_V2.md`; no formal 24-question Quick or 36-question Deep bank has been authored.
+- The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-81-v1` as documented in `SCORING_SYSTEM_V2.md`; fixed bilingual Quick bank `quick-81-v1-rc.1` is a validated Release Candidate rather than a final production bank, and no formal 36-question Deep bank has been authored.
 - Direction A — Field Guide Editorial is the active visual direction; page and component implementation have not begun.
 - The website and WeChat Mini Program now share an approved simultaneous August 12 Beta target, but neither platform shell or deployment has been implemented.
 - `DATA_PRIVACY_ANALYTICS_V1.md` records the approved anonymous consent, per-answer persistence, partial-session, owner-access, analytics, sharing, referral, retention, and deletion contract; no database or API has been implemented and no database vendor is selected.
