@@ -11,7 +11,7 @@ import type {
   StylePairKey,
 } from "./types";
 
-export const SCORING_RULES_VERSION = "binary-scoring-v1" as const;
+export const SCORING_RULES_VERSION = "binary-scoring-81-v1" as const;
 export const BINARY_ANSWER_SCORE = 1 as const;
 export const LONG_SAME_ANSWER_RUN_THRESHOLD = 8 as const;
 
@@ -23,10 +23,10 @@ export const QUESTION_COUNTS_BY_MODE = Object.freeze({
     uncertaintyResponse: 6,
   }),
   deep: Object.freeze({
-    exploration: 12,
-    taskPlanning: 12,
-    socialConnection: 12,
-    uncertaintyResponse: 12,
+    exploration: 9,
+    taskPlanning: 9,
+    socialConnection: 9,
+    uncertaintyResponse: 9,
   }),
 }) satisfies Readonly<
   Record<ScoringMode, Readonly<Record<DimensionId, number>>>
@@ -34,27 +34,27 @@ export const QUESTION_COUNTS_BY_MODE = Object.freeze({
 
 export const TOTAL_QUESTION_COUNT_BY_MODE = Object.freeze({
   quick: 24,
-  deep: 48,
+  deep: 36,
 }) satisfies Readonly<Record<ScoringMode, number>>;
 
 export const PAIR_OCCURRENCES_BY_MODE = Object.freeze({
-  quick: 1,
-  deep: 2,
+  quick: 2,
+  deep: 3,
 }) satisfies Readonly<Record<ScoringMode, number>>;
 
 export const STYLE_EXPOSURES_BY_MODE = Object.freeze({
-  quick: 3,
-  deep: 6,
-}) satisfies Readonly<Record<ScoringMode, number>>;
-
-export const HIGH_DISCRIMINATION_COUNTS_BY_MODE = Object.freeze({
   quick: 4,
   deep: 6,
 }) satisfies Readonly<Record<ScoringMode, number>>;
 
+export const HIGH_DISCRIMINATION_COUNTS_BY_MODE = Object.freeze({
+  quick: 3,
+  deep: 3,
+}) satisfies Readonly<Record<ScoringMode, number>>;
+
 export const HIGH_DISCRIMINATION_STYLE_EXPOSURES_BY_MODE = Object.freeze({
   quick: 2,
-  deep: 3,
+  deep: 2,
 }) satisfies Readonly<Record<ScoringMode, number>>;
 
 export function createStylePairKey(

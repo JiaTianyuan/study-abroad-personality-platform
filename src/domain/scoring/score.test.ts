@@ -23,10 +23,10 @@ import type {
 } from "./types";
 
 const FIRST_STYLES: Readonly<Record<DimensionId, StyleId>> = {
-  exploration: "A",
+  exploration: "N",
   taskPlanning: "W",
   socialConnection: "G",
-  uncertaintyResponse: "M",
+  uncertaintyResponse: "C",
 };
 
 function errorCode(run: () => unknown): string | undefined {
@@ -74,23 +74,15 @@ function findQuickResponse(
 
 function findDeepResponse(level: TieBreakLevel): AssessmentResponse | undefined {
   const bank = createDeepQuestionBankFixture();
-  const explorationQuestions = bank.questions.filter(
-    ({ dimensionId }) => dimensionId === "exploration",
-  );
+  const explorationIndexes = bank.questions
+    .map((question, index) => ({ question, index }))
+    .filter(({ question }) => question.dimensionId === "exploration");
   const base = createResponseForWinningStyles(bank, FIRST_STYLES);
-  for (let mask = 0; mask < 2 ** 6; mask += 1) {
+  for (let mask = 0; mask < 2 ** explorationIndexes.length; mask += 1) {
     const response = cloneFixture(base);
-    for (let pairIndex = 0; pairIndex < 6; pairIndex += 1) {
-      const value = mask & (1 << pairIndex) ? "yes" : "no";
-      for (const question of explorationQuestions.filter(
-        ({ pairOrder }) => pairOrder === pairIndex + 1,
-      )) {
-        const answer = response.answers.find(
-          ({ questionId }) => questionId === question.id,
-        )!;
-        answer.value = value;
-      }
-    }
+    explorationIndexes.forEach(({ index }, bit) => {
+      response.answers[index].value = mask & (1 << bit) ? "yes" : "no";
+    });
     if (
       scoreAssessment(bank, response).dimensions.exploration.tieBreakLevel ===
       level
@@ -152,33 +144,33 @@ describe("scoreAssessment binary paired comparison", () => {
   it("uses the same one-point rule in Deep mode", () => {
     const bank = createDeepQuestionBankFixture();
     const result = scoreAssessment(bank, createResponseFixture(bank));
-    expect(totalPoints(result)).toBe(48);
+    expect(totalPoints(result)).toBe(36);
     expect(
       Object.values(result.dimensions.exploration.totals).reduce(
         (sum, value) => sum + (value ?? 0),
         0,
       ),
-    ).toBe(12);
+    ).toBe(9);
   });
 
   it("scores all four dimensions independently in approved code order", () => {
     const bank = createQuickQuestionBankFixture();
     const response = createResponseForWinningStyles(bank, {
       exploration: "B",
-      taskPlanning: "Y",
+      taskPlanning: "Z",
       socialConnection: "L",
-      uncertaintyResponse: "V",
+      uncertaintyResponse: "U",
     });
     const result = scoreAssessment(bank, response);
-    expect(result.typeCode).toBe("BYLV");
+    expect(result.typeCode).toBe("BZLU");
     expect(result.dimensions.exploration.winningStyleId).toBe("B");
-    expect(result.dimensions.taskPlanning.winningStyleId).toBe("Y");
+    expect(result.dimensions.taskPlanning.winningStyleId).toBe("Z");
     expect(result.dimensions.socialConnection.winningStyleId).toBe("L");
-    expect(result.dimensions.uncertaintyResponse.winningStyleId).toBe("V");
+    expect(result.dimensions.uncertaintyResponse.winningStyleId).toBe("U");
     expect(isPersonalityTypeCode(result.typeCode)).toBe(true);
   });
 
-  it("keeps all 256 fixed type codes reachable", () => {
+  it("keeps all 81 fixed type codes reachable", () => {
     const bank = createQuickQuestionBankFixture();
     for (const code of generateAllPersonalityTypeCodes()) {
       const [exploration, taskPlanning, socialConnection, uncertaintyResponse] =
@@ -260,21 +252,29 @@ describe("scoreAssessment binary paired comparison", () => {
     expect(result.dimensions.exploration.tieBreakLevel).toBe("total-score");
   });
 
-  it("uses the direct Quick pair result for a two-style total tie", () => {
+  it("records unresolved Quick head-to-head evidence before later tie levels", () => {
     const bank = createQuickQuestionBankFixture();
     const result = scoreAssessment(bank, createResponseFixture(bank));
-    expect(result.dimensions.exploration.tieBreakLevel).toBe("head-to-head");
-    expect(result.dimensions.exploration.decidingPairKey).toBeDefined();
+    const exploration = result.dimensions.exploration;
+    expect(
+      exploration.tieBreakTrace.some(({ level }) => level === "head-to-head"),
+    ).toBe(true);
+    expect(
+      exploration.headToHeadScores.some(
+        ({ firstStyleScore, secondStyleScore }) =>
+          firstStyleScore === 1 && secondStyleScore === 1,
+      ),
+    ).toBe(true);
   });
 
-  it("records Deep head-to-head scores without resolving a 1-1 split", () => {
+  it("records a stable Deep head-to-head majority", () => {
     const bank = createDeepQuestionBankFixture();
     const response = createResponseFixture(bank);
     const result = scoreAssessment(bank, response);
     const pair = result.dimensions.exploration.headToHeadScores[0];
-    expect(pair.firstStyleScore).toBe(1);
+    expect(pair.firstStyleScore).toBe(2);
     expect(pair.secondStyleScore).toBe(1);
-    expect(pair.winningStyleId).toBeUndefined();
+    expect(pair.winningStyleId).toBe(pair.pair[0]);
   });
 
   it("uses high-discrimination scores after unresolved head-to-head evidence", () => {
@@ -358,9 +358,9 @@ describe("scoreAssessment binary paired comparison", () => {
     const bank = createQuickQuestionBankFixture();
     const result = scoreAssessment(bank, createResponseFixture(bank));
     expect(result).toMatchObject({
-      typeSystemVersion: "v2.0.0",
-      scoringRulesVersion: "binary-scoring-v1",
-      questionBankVersion: "fixture-quick-binary-v1",
+      typeSystemVersion: "v3.0.0",
+      scoringRulesVersion: "binary-scoring-81-v1",
+      questionBankVersion: "fixture-quick-binary-81-v1",
       mode: "quick",
       scoredQuestionCount: 24,
     });

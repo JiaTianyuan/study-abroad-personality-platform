@@ -1,6 +1,5 @@
 import {
   DIMENSION_ORDER,
-  STYLE_IDS_BY_DIMENSION,
   type DimensionId,
   type StyleId,
 } from "../type-system";
@@ -28,16 +27,13 @@ export type Mutable<T> = T extends readonly (infer TItem)[]
     ? { -readonly [TKey in keyof T]: Mutable<T[TKey]> }
     : T;
 
-const QUICK_YES_HEAVY_STYLE_INDEXES: Readonly<
-  Record<DimensionId, readonly [number, number]>
-> = {
-  exploration: [0, 1],
-  taskPlanning: [1, 2],
-  socialConnection: [2, 3],
-  uncertaintyResponse: [3, 0],
-};
-
-const QUICK_HIGH_PAIR_INDEXES = new Set([0, 2, 3, 5]);
+// The extra Yes direction forms a cycle across the three canonical pairs:
+// style 1 over style 2, style 3 over style 1, and style 2 over style 3.
+// Every ordinal Style therefore receives one extra Yes and one extra No.
+const EXTRA_YES_INDEX_BY_PAIR = [0, 1, 0] as const satisfies readonly (
+  | 0
+  | 1
+)[];
 
 function questionId(
   mode: ScoringMode,
@@ -55,30 +51,6 @@ function scenarioKey(
   occurrence: number,
 ): ScenarioKey {
   return `scenario.fixture.${mode}.${dimensionId}.pair-${pairOrder}.scene-${occurrence}`;
-}
-
-function findQuickYesStyles(
-  dimensionId: DimensionId,
-  pairs: readonly StylePair[],
-): StyleId[] {
-  const styles = STYLE_IDS_BY_DIMENSION[dimensionId];
-  const heavyIndexes = QUICK_YES_HEAVY_STYLE_INDEXES[dimensionId];
-  const targetCounts = styles.map((_, index) =>
-    heavyIndexes.includes(index) ? 2 : 1,
-  );
-
-  for (let mask = 0; mask < 2 ** pairs.length; mask += 1) {
-    const yesStyles = pairs.map((pair, pairIndex) =>
-      mask & (1 << pairIndex) ? pair[0] : pair[1],
-    );
-    const counts = styles.map(
-      (styleId) => yesStyles.filter((candidate) => candidate === styleId).length,
-    );
-    if (counts.every((count, index) => count === targetCounts[index])) {
-      return yesStyles;
-    }
-  }
-  throw new Error(`Unable to balance Quick directions for ${dimensionId}.`);
 }
 
 function createQuestion(
@@ -117,9 +89,11 @@ function createQuestion(
 export function createQuickQuestionBankFixture(): QuickBinaryQuestionBank {
   const questions: BinaryScoringQuestion[] = [];
   for (const dimensionId of DIMENSION_ORDER) {
-    const pairs = STYLE_PAIRS_BY_DIMENSION[dimensionId];
-    const yesStyles = findQuickYesStyles(dimensionId, pairs);
-    pairs.forEach((pair, pairIndex) => {
+    STYLE_PAIRS_BY_DIMENSION[dimensionId].forEach((pair, pairIndex) => {
+      const extraYesStyle = pair[EXTRA_YES_INDEX_BY_PAIR[pairIndex]];
+      const reversedStyle = pair.find(
+        (styleId) => styleId !== extraYesStyle,
+      )!;
       questions.push(
         createQuestion(
           "quick",
@@ -127,15 +101,25 @@ export function createQuickQuestionBankFixture(): QuickBinaryQuestionBank {
           pair,
           pairIndex,
           1,
-          yesStyles[pairIndex],
-          QUICK_HIGH_PAIR_INDEXES.has(pairIndex),
+          extraYesStyle,
+          true,
+          false,
+        ),
+        createQuestion(
+          "quick",
+          dimensionId,
+          pair,
+          pairIndex,
+          2,
+          reversedStyle,
+          false,
           true,
         ),
       );
     });
   }
   return {
-    version: "fixture-quick-binary-v1",
+    version: "fixture-quick-binary-81-v1",
     mode: "quick",
     questions: questions as QuickBinaryQuestionBank["questions"],
   };
@@ -144,8 +128,11 @@ export function createQuickQuestionBankFixture(): QuickBinaryQuestionBank {
 export function createDeepQuestionBankFixture(): DeepBinaryQuestionBank {
   const questions: BinaryScoringQuestion[] = [];
   for (const dimensionId of DIMENSION_ORDER) {
-    const pairs = STYLE_PAIRS_BY_DIMENSION[dimensionId];
-    pairs.forEach((pair, pairIndex) => {
+    STYLE_PAIRS_BY_DIMENSION[dimensionId].forEach((pair, pairIndex) => {
+      const extraYesStyle = pair[EXTRA_YES_INDEX_BY_PAIR[pairIndex]];
+      const reversedStyle = pair.find(
+        (styleId) => styleId !== extraYesStyle,
+      )!;
       questions.push(
         createQuestion(
           "deep",
@@ -153,7 +140,7 @@ export function createDeepQuestionBankFixture(): DeepBinaryQuestionBank {
           pair,
           pairIndex,
           1,
-          pair[0],
+          extraYesStyle,
           true,
           false,
         ),
@@ -163,15 +150,25 @@ export function createDeepQuestionBankFixture(): DeepBinaryQuestionBank {
           pair,
           pairIndex,
           2,
-          pair[1],
+          reversedStyle,
           false,
           true,
+        ),
+        createQuestion(
+          "deep",
+          dimensionId,
+          pair,
+          pairIndex,
+          3,
+          extraYesStyle,
+          false,
+          false,
         ),
       );
     });
   }
   return {
-    version: "fixture-deep-binary-v1",
+    version: "fixture-deep-binary-81-v1",
     mode: "deep",
     questions: questions as DeepBinaryQuestionBank["questions"],
   };

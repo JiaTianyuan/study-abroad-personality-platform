@@ -12,12 +12,12 @@ import {
   TypeCodeError,
 } from "./index";
 
-describe("V2 personality type codes", () => {
-  it("generates exactly 256 unique, four-character codes", () => {
+describe("V3 personality type codes", () => {
+  it("generates exactly 81 unique, four-character codes", () => {
     const codes = generateAllPersonalityTypeCodes();
 
-    expect(codes).toHaveLength(256);
-    expect(new Set(codes)).toHaveLength(256);
+    expect(codes).toHaveLength(81);
+    expect(new Set(codes)).toHaveLength(81);
     expect(codes.every((code) => code.length === 4)).toBe(true);
   });
 
@@ -30,11 +30,11 @@ describe("V2 personality type codes", () => {
     }
   });
 
-  it.each(["AWGM", "DXKR", "BZLV"])("accepts approved example %s", (code) => {
+  it.each(["NWGC", "BXLR", "DZKU"])("accepts approved example %s", (code) => {
     expect(isPersonalityTypeCode(code)).toBe(true);
   });
 
-  it.each(["AGMW", "WAGM", "AMGW", "AWMG"])(
+  it.each(["NGCW", "WNGC", "NCGW", "NWCG"])(
     "rejects style IDs in the wrong order: %s",
     (code) => {
       expect(isPersonalityTypeCode(code)).toBe(false);
@@ -42,7 +42,7 @@ describe("V2 personality type codes", () => {
     },
   );
 
-  it.each(["AWGQ", "1WGM", "awgm", "AWG", "AWGMM", ""])(
+  it.each(["NWGQ", "1WGC", "nwgc", "NWG", "NWGCC", ""])(
     "rejects malformed code %j",
     (code) => {
       expect(isPersonalityTypeCode(code)).toBe(false);
@@ -54,10 +54,10 @@ describe("V2 personality type codes", () => {
     expect(() => parsePersonalityTypeCode("")).toThrowError(
       expect.objectContaining({ reason: "invalid-length", input: "" }),
     );
-    expect(() => parsePersonalityTypeCode("AWGQ")).toThrowError(
+    expect(() => parsePersonalityTypeCode("NWGQ")).toThrowError(
       expect.objectContaining({
         reason: "invalid-character-order",
-        input: "AWGQ",
+        input: "NWGQ",
       }),
     );
   });
@@ -84,16 +84,16 @@ describe("V2 personality type codes", () => {
     ]);
   });
 
-  it("defines 16 globally unique styles, each in exactly one dimension", () => {
+  it("defines 12 globally unique styles, each in exactly one dimension", () => {
     const styleIds = STYLES.map((style) => style.id);
     const dimensionStyleIds = DIMENSIONS.flatMap((dimension) => [
       ...dimension.styleIds,
     ]);
 
-    expect(styleIds).toHaveLength(16);
-    expect(new Set(styleIds)).toHaveLength(16);
-    expect(dimensionStyleIds).toHaveLength(16);
-    expect(new Set(dimensionStyleIds)).toHaveLength(16);
+    expect(styleIds).toHaveLength(12);
+    expect(new Set(styleIds)).toHaveLength(12);
+    expect(dimensionStyleIds).toHaveLength(12);
+    expect(new Set(dimensionStyleIds)).toHaveLength(12);
     expect(new Set(dimensionStyleIds)).toEqual(new Set(styleIds));
 
     for (const style of STYLES) {
@@ -124,7 +124,15 @@ describe("V2 personality type codes", () => {
     const secondRun = generateAllPersonalityTypeCodes();
 
     expect(secondRun).toEqual(firstRun);
-    expect(firstRun[0]).toBe("AWGM");
-    expect(firstRun.at(-1)).toBe("DZLV");
+    expect(firstRun[0]).toBe("NWGC");
+    expect(firstRun.at(-1)).toBe("DZLU");
   });
+
+  it.each(["AWGM", "CYHV", "DYLV"])(
+    "rejects superseded 256-type code %s",
+    (code) => {
+      expect(isPersonalityTypeCode(code)).toBe(false);
+      expect(() => parsePersonalityTypeCode(code)).toThrow(TypeCodeError);
+    },
+  );
 });

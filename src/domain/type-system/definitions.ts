@@ -9,7 +9,7 @@ import type {
   UncertaintyResponseStyleId,
 } from "./types";
 
-export const TYPE_SYSTEM_VERSION = "v2.0.0" as const;
+export const TYPE_SYSTEM_VERSION = "v3.0.0" as const;
 
 export const DIMENSION_ORDER = [
   "exploration",
@@ -18,10 +18,10 @@ export const DIMENSION_ORDER = [
   "uncertaintyResponse",
 ] as const satisfies readonly DimensionId[];
 
-export const EXPLORATION_STYLE_IDS = ["A", "B", "C", "D"] as const;
-export const TASK_PLANNING_STYLE_IDS = ["W", "X", "Y", "Z"] as const;
-export const SOCIAL_CONNECTION_STYLE_IDS = ["G", "H", "K", "L"] as const;
-export const UNCERTAINTY_RESPONSE_STYLE_IDS = ["M", "R", "U", "V"] as const;
+export const EXPLORATION_STYLE_IDS = ["N", "B", "D"] as const;
+export const TASK_PLANNING_STYLE_IDS = ["W", "X", "Z"] as const;
+export const SOCIAL_CONNECTION_STYLE_IDS = ["G", "K", "L"] as const;
+export const UNCERTAINTY_RESPONSE_STYLE_IDS = ["C", "R", "U"] as const;
 
 export const DIMENSIONS = [
   {
@@ -52,12 +52,12 @@ export const DIMENSIONS = [
 
 export const STYLES = [
   {
-    id: "A",
+    id: "N",
     dimensionId: "exploration",
-    name: { en: "Anchor", zhCN: "落锚者" },
+    name: { en: "Navigator", zhCN: "定向者" },
     definition: {
-      en: "Establish a dependable reference first, then explore outward.",
-      zhCN: "先确认一个可靠的落脚点、规则或参照，再向外探索。",
+      en: "Establish bearings through reliable references, instructions, or experienced people before exploring.",
+      zhCN: "先借助可靠参照、说明或有经验的人确认方向，再开始探索。",
     },
   },
   {
@@ -70,18 +70,9 @@ export const STYLES = [
     },
   },
   {
-    id: "C",
-    dimensionId: "exploration",
-    name: { en: "Guide-Seeker", zhCN: "借路者" },
-    definition: {
-      en: "Use available people or guidance to gain traction in unfamiliar settings.",
-      zhCN: "借助他人经验、说明或现成指引，快速理解陌生环境。",
-    },
-  },
-  {
     id: "D",
     dimensionId: "exploration",
-    name: { en: "Diver", zhCN: "先行者" },
+    name: { en: "Diver", zhCN: "入场者" },
     definition: {
       en: "Learn by entering the real activity quickly.",
       zhCN: "尽快开始真实行动，在过程中理解环境和规则。",
@@ -90,10 +81,10 @@ export const STYLES = [
   {
     id: "W",
     dimensionId: "taskPlanning",
-    name: { en: "Pathmaker", zhCN: "铺路者" },
+    name: { en: "Coordinator", zhCN: "统筹者" },
     definition: {
-      en: "Turn work into an ordered route with milestones.",
-      zhCN: "先拆出顺序、时间点和里程碑，再沿计划推进。",
+      en: "Create an ordered route while protecting the most consequential task or deadline.",
+      zhCN: "安排清晰的推进顺序，同时守住最关键的任务或截止时间。",
     },
   },
   {
@@ -106,18 +97,9 @@ export const STYLES = [
     },
   },
   {
-    id: "Y",
-    dimensionId: "taskPlanning",
-    name: { en: "Priority Keeper", zhCN: "主次守门员" },
-    definition: {
-      en: "Protect the most consequential task or constraint first.",
-      zhCN: "先识别最重要的任务、截止时间或限制条件，并优先守住它。",
-    },
-  },
-  {
     id: "Z",
     dimensionId: "taskPlanning",
-    name: { en: "Rhythm Adapter", zhCN: "节奏调配者" },
+    name: { en: "Pacer", zhCN: "节奏调配者" },
     definition: {
       en: "Adjust timing and intensity to current energy and urgency.",
       zhCN: "根据精力、难度和紧急度灵活安排冲刺、暂停和重启。",
@@ -133,15 +115,6 @@ export const STYLES = [
     },
   },
   {
-    id: "H",
-    dimensionId: "socialConnection",
-    name: { en: "Harmonizer", zhCN: "调频者" },
-    definition: {
-      en: "Make room for different voices and interaction speeds.",
-      zhCN: "留意不同人的节奏，帮助互动容纳更多表达方式。",
-    },
-  },
-  {
     id: "K",
     dimensionId: "socialConnection",
     name: { en: "Kindler", zhCN: "点火者" },
@@ -153,19 +126,19 @@ export const STYLES = [
   {
     id: "L",
     dimensionId: "socialConnection",
-    name: { en: "Listener", zhCN: "接球者" },
+    name: { en: "Responder", zhCN: "回应者" },
     definition: {
-      en: "Build connection through attention and well-timed responses.",
-      zhCN: "通过观察、追问和适时回应建立理解与关系。",
+      en: "Build connection by noticing different voices, making room, and responding thoughtfully.",
+      zhCN: "留意不同人的声音和节奏，通过留出空间与适时回应建立连接。",
     },
   },
   {
-    id: "M",
+    id: "C",
     dimensionId: "uncertaintyResponse",
-    name: { en: "Mapper", zhCN: "拆解者" },
+    name: { en: "Clarifier", zhCN: "理清者" },
     definition: {
-      en: "Make uncertainty visible as facts, options, and next steps.",
-      zhCN: "把混乱整理成事实、选项和下一步。",
+      en: "Organize what is known and verify what is reliable before choosing a response.",
+      zhCN: "先整理已知信息并核实可靠性，再决定如何回应。",
     },
   },
   {
@@ -180,19 +153,10 @@ export const STYLES = [
   {
     id: "U",
     dimensionId: "uncertaintyResponse",
-    name: { en: "Stabilizer", zhCN: "稳场者" },
+    name: { en: "Stabilizer", zhCN: "缓冲者" },
     definition: {
       en: "Lower immediate noise before choosing a response.",
       zhCN: "先降低现场噪音和冲动，在局面可判断后行动。",
-    },
-  },
-  {
-    id: "V",
-    dimensionId: "uncertaintyResponse",
-    name: { en: "Verifier", zhCN: "核验者" },
-    definition: {
-      en: "Confirm uncertain claims before committing.",
-      zhCN: "先用可靠来源或直接检查确认关键信息，再作决定。",
     },
   },
 ] as const satisfies readonly StyleDefinition[];

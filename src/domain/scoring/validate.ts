@@ -213,8 +213,6 @@ export function validateQuestionBank(
     }
   }
 
-  const quickHeavyPositions = [0, 0, 0, 0];
-
   for (const dimensionId of DIMENSION_ORDER) {
     const questions = questionsForDimension(questionBank, dimensionId);
     const expectedQuestionCount =
@@ -231,6 +229,8 @@ export function validateQuestionBank(
     const yesCounts = emptyStyleCounts();
     const noCounts = emptyStyleCounts();
     const highExposureCounts = emptyStyleCounts();
+    const highYesCounts = emptyStyleCounts();
+    const highNoCounts = emptyStyleCounts();
     const validQuestions = questions.filter((question) =>
       STYLE_IDS_BY_DIMENSION[dimensionId].some(
         (styleId) => styleId === question.yesStyleId,
@@ -248,12 +248,12 @@ export function validateQuestionBank(
       if (question.isHighDiscrimination) {
         increment(highExposureCounts, question.yesStyleId);
         increment(highExposureCounts, question.noStyleId);
+        increment(highYesCounts, question.yesStyleId);
+        increment(highNoCounts, question.noStyleId);
       }
     }
 
-    for (const [styleIndex, styleId] of STYLE_IDS_BY_DIMENSION[
-      dimensionId
-    ].entries()) {
+    for (const styleId of STYLE_IDS_BY_DIMENSION[dimensionId]) {
       const expectedExposure = STYLE_EXPOSURES_BY_MODE[questionBank.mode];
       if ((exposureCounts[styleId] ?? 0) !== expectedExposure) {
         issue(issues, {
@@ -268,19 +268,14 @@ export function validateQuestionBank(
       const noCount = noCounts[styleId] ?? 0;
       if (
         questionBank.mode === "quick" &&
-        (Math.abs(yesCount - noCount) > 1 ||
-          ![1, 2].includes(yesCount) ||
-          ![1, 2].includes(noCount))
+        (yesCount !== 2 || noCount !== 2)
       ) {
         issue(issues, {
           code: "invalid-direction-balance",
-          message: `Quick style "${styleId}" must map to Yes and No with a 2/1 or 1/2 split.`,
+          message: `Quick style "${styleId}" must map to Yes exactly twice and No exactly twice.`,
           dimensionId,
           styleId,
         });
-      }
-      if (questionBank.mode === "quick" && yesCount === 2) {
-        quickHeavyPositions[styleIndex] += 1;
       }
       if (
         questionBank.mode === "deep" &&
@@ -300,6 +295,17 @@ export function validateQuestionBank(
         issue(issues, {
           code: "invalid-high-discrimination-exposure",
           message: `Style "${styleId}" in dimension "${dimensionId}" must participate in exactly ${expectedHighExposure} high-discrimination questions.`,
+          dimensionId,
+          styleId,
+        });
+      }
+      if (
+        (highYesCounts[styleId] ?? 0) !== 1 ||
+        (highNoCounts[styleId] ?? 0) !== 1
+      ) {
+        issue(issues, {
+          code: "invalid-high-discrimination-direction-balance",
+          message: `Style "${styleId}" in dimension "${dimensionId}" must map to Yes once and No once in high-discrimination questions.`,
           dimensionId,
           styleId,
         });
@@ -346,50 +352,74 @@ export function validateQuestionBank(
         });
       }
 
-      if (questionBank.mode === "deep" && pairQuestions.length === 2) {
-        if (pairQuestions[0].scenarioKey === pairQuestions[1].scenarioKey) {
-          issue(issues, {
-            code: "duplicate-pair-scenario",
-            message: `Deep pair "${pairKey}" must use two different scenarios.`,
-            dimensionId,
-            pairKey,
-          });
-        }
+      if (
+        new Set(pairQuestions.map((question) => question.scenarioKey)).size !==
+        pairQuestions.length
+      ) {
+        issue(issues, {
+          code: "duplicate-pair-scenario",
+          message: `Pair "${pairKey}" must use a different scenario for every question.`,
+          dimensionId,
+          pairKey,
+        });
+      }
+
+      const highDiscriminationQuestions = pairQuestions.filter(
+        (question) => question.isHighDiscrimination,
+      );
+      if (highDiscriminationQuestions.length !== 1) {
+        issue(issues, {
+          code: "invalid-high-discrimination-count",
+          message: `Pair "${pairKey}" must contain exactly one high-discrimination question.`,
+          dimensionId,
+          pairKey,
+        });
+      }
+
+      const designatedQuestion = pairQuestions.find(
+        (question) => question.isDesignatedPairTieBreak,
+      );
+      if (
+        highDiscriminationQuestions.length === 1 &&
+        designatedQuestion !== undefined &&
+        highDiscriminationQuestions[0].id === designatedQuestion.id
+      ) {
+        issue(issues, {
+          code: "overlapping-tie-break-evidence",
+          message: `Pair "${pairKey}" must use different questions for high-discrimination and designated-pair evidence.`,
+          dimensionId,
+          pairKey,
+        });
+      }
+
+      if (questionBank.mode === "quick" && pairQuestions.length === 2) {
         if (
           pairQuestions[0].yesStyleId !== pairQuestions[1].noStyleId ||
           pairQuestions[0].noStyleId !== pairQuestions[1].yesStyleId
         ) {
           issue(issues, {
-            code: "invalid-deep-direction-reversal",
-            message: `Deep pair "${pairKey}" must reverse Yes/No mapping between its two questions.`,
+            code: "invalid-quick-direction-reversal",
+            message: `Quick pair "${pairKey}" must reverse Yes/No mapping between its two questions.`,
             dimensionId,
             pairKey,
           });
         }
-        if (
-          pairQuestions.filter((question) => question.isHighDiscrimination)
-            .length !== 1
-        ) {
+      }
+
+      if (questionBank.mode === "deep" && pairQuestions.length === 3) {
+        const firstStyleYesCount = pairQuestions.filter(
+          (question) => question.yesStyleId === pair[0],
+        ).length;
+        if (firstStyleYesCount !== 1 && firstStyleYesCount !== 2) {
           issue(issues, {
-            code: "invalid-high-discrimination-count",
-            message: `Deep pair "${pairKey}" must contain exactly one high-discrimination question.`,
+            code: "invalid-deep-direction-orientation",
+            message: `Deep pair "${pairKey}" must use a stable 2/1 Yes/No direction split.`,
             dimensionId,
             pairKey,
           });
         }
       }
     }
-  }
-
-  if (
-    questionBank.mode === "quick" &&
-    quickHeavyPositions.some((count) => count !== 2)
-  ) {
-    issue(issues, {
-      code: "invalid-direction-balance",
-      message:
-        "Quick extra-Yes exposure must rotate so every ordinal style position receives it in exactly two dimensions.",
-    });
   }
 
   return issues.length === 0

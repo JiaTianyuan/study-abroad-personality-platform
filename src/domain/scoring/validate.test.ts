@@ -95,7 +95,7 @@ describe("validateQuestionBank", () => {
 
   it("rejects a pair key that disagrees with its styles", () => {
     const bank = cloneFixture(createQuickQuestionBankFixture());
-    bank.questions[0].pairKey = bank.questions[1].pairKey;
+    bank.questions[0].pairKey = bank.questions[2].pairKey;
     expect(issueCodes(invalidBank(bank))).toContain("invalid-pair-key");
   });
 
@@ -116,8 +116,8 @@ describe("validateQuestionBank", () => {
 
   it("rejects incorrect per-style exposure", () => {
     const bank = cloneFixture(createQuickQuestionBankFixture());
-    bank.questions[0].yesStyleId = "A";
-    bank.questions[0].noStyleId = "C";
+    bank.questions[0].yesStyleId = "N";
+    bank.questions[0].noStyleId = "D";
     expect(issueCodes(invalidBank(bank))).toContain("invalid-style-exposure");
   });
 
@@ -134,23 +134,13 @@ describe("validateQuestionBank", () => {
     expect(issueCodes(invalidBank(bank))).toContain("invalid-direction-balance");
   });
 
-  it("rejects systematic Quick extra-Yes direction across dimensions", () => {
+  it("requires reversed Quick Yes/No direction within each pair", () => {
     const bank = cloneFixture(createQuickQuestionBankFixture());
-    const exploration = bank.questions.filter(
-      ({ dimensionId }) => dimensionId === "exploration",
+    bank.questions[1].yesStyleId = bank.questions[0].yesStyleId;
+    bank.questions[1].noStyleId = bank.questions[0].noStyleId;
+    expect(issueCodes(invalidBank(bank))).toContain(
+      "invalid-quick-direction-reversal",
     );
-    const uncertainty = bank.questions.filter(
-      ({ dimensionId }) => dimensionId === "uncertaintyResponse",
-    );
-    for (const question of uncertainty) {
-      const source = exploration.find(
-        ({ pairOrder }) => pairOrder === question.pairOrder,
-      )!;
-      const sourceYesIndex = source.pair.indexOf(source.yesStyleId);
-      question.yesStyleId = question.pair[sourceYesIndex];
-      question.noStyleId = question.pair[sourceYesIndex === 0 ? 1 : 0];
-    }
-    expect(issueCodes(invalidBank(bank))).toContain("invalid-direction-balance");
   });
 
   it("rejects an incorrect high-discrimination question count", () => {
@@ -171,9 +161,24 @@ describe("validateQuestionBank", () => {
       ({ dimensionId }) => dimensionId === "exploration",
     );
     exploration[0].isHighDiscrimination = false;
-    exploration[1].isHighDiscrimination = true;
+    exploration[3].isHighDiscrimination = true;
     expect(issueCodes(invalidBank(bank))).toContain(
       "invalid-high-discrimination-exposure",
+    );
+  });
+
+  it("rejects unbalanced high-discrimination Yes/No direction", () => {
+    const bank = cloneFixture(createQuickQuestionBankFixture());
+    const highQuestion = bank.questions.find(
+      ({ dimensionId, isHighDiscrimination }) =>
+        dimensionId === "exploration" && isHighDiscrimination,
+    )!;
+    [highQuestion.yesStyleId, highQuestion.noStyleId] = [
+      highQuestion.noStyleId,
+      highQuestion.yesStyleId,
+    ];
+    expect(issueCodes(invalidBank(bank))).toContain(
+      "invalid-high-discrimination-direction-balance",
     );
   });
 
@@ -191,18 +196,23 @@ describe("validateQuestionBank", () => {
     );
   });
 
-  it("requires two different Deep scenarios per pair", () => {
-    const bank = cloneFixture(createDeepQuestionBankFixture());
+  it.each([
+    ["quick", createQuickQuestionBankFixture],
+    ["deep", createDeepQuestionBankFixture],
+  ] as const)("requires distinct %s scenarios within each pair", (_, createBank) => {
+    const bank = cloneFixture(createBank());
     bank.questions[1].scenarioKey = bank.questions[0].scenarioKey;
     expect(issueCodes(invalidBank(bank))).toContain("duplicate-pair-scenario");
   });
 
-  it("requires reversed Deep Yes/No direction within each pair", () => {
+  it("requires a stable 2/1 Deep direction orientation per pair", () => {
     const bank = cloneFixture(createDeepQuestionBankFixture());
     bank.questions[1].yesStyleId = bank.questions[0].yesStyleId;
     bank.questions[1].noStyleId = bank.questions[0].noStyleId;
+    bank.questions[2].yesStyleId = bank.questions[0].yesStyleId;
+    bank.questions[2].noStyleId = bank.questions[0].noStyleId;
     expect(issueCodes(invalidBank(bank))).toContain(
-      "invalid-deep-direction-reversal",
+      "invalid-deep-direction-orientation",
     );
   });
 
@@ -211,6 +221,15 @@ describe("validateQuestionBank", () => {
     bank.questions[1].isHighDiscrimination = true;
     expect(issueCodes(invalidBank(bank))).toContain(
       "invalid-high-discrimination-count",
+    );
+  });
+
+  it("keeps high-discrimination and designated-pair evidence separate", () => {
+    const bank = cloneFixture(createQuickQuestionBankFixture());
+    bank.questions[0].isDesignatedPairTieBreak = true;
+    bank.questions[1].isDesignatedPairTieBreak = false;
+    expect(issueCodes(invalidBank(bank))).toContain(
+      "overlapping-tie-break-evidence",
     );
   });
 

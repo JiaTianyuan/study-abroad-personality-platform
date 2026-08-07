@@ -4,10 +4,10 @@ export type DimensionId =
   | "socialConnection"
   | "uncertaintyResponse";
 
-export type ExplorationStyleId = "A" | "B" | "C" | "D";
-export type TaskPlanningStyleId = "W" | "X" | "Y" | "Z";
-export type SocialConnectionStyleId = "G" | "H" | "K" | "L";
-export type UncertaintyResponseStyleId = "M" | "R" | "U" | "V";
+export type ExplorationStyleId = "N" | "B" | "D";
+export type TaskPlanningStyleId = "W" | "X" | "Z";
+export type SocialConnectionStyleId = "G" | "K" | "L";
+export type UncertaintyResponseStyleId = "C" | "R" | "U";
 
 export type StyleId =
   | ExplorationStyleId

@@ -12,7 +12,7 @@ export type BinaryAnswerValue = "yes" | "no";
 export type ScoringMode = TestMode;
 export type StylePair = readonly [StyleId, StyleId];
 export type StylePairKey = `${DimensionId}:${StyleId}-${StyleId}`;
-export type PairOrder = 1 | 2 | 3 | 4 | 5 | 6;
+export type PairOrder = 1 | 2 | 3;
 
 type BinaryScoringQuestionBase = Readonly<{
   id: QuestionId;
@@ -152,9 +152,12 @@ export type QuestionBankValidationIssueCode =
   | "invalid-direction-balance"
   | "invalid-high-discrimination-count"
   | "invalid-high-discrimination-exposure"
+  | "invalid-high-discrimination-direction-balance"
   | "invalid-designated-pair-tie-break-count"
   | "duplicate-pair-scenario"
-  | "invalid-deep-direction-reversal";
+  | "invalid-quick-direction-reversal"
+  | "invalid-deep-direction-orientation"
+  | "overlapping-tie-break-evidence";
 
 export type QuestionBankValidationIssue = Readonly<{
   code: QuestionBankValidationIssueCode;

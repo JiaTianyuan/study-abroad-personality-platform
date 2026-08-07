@@ -449,10 +449,10 @@ export function scoreAssessment(
   ) as Record<DimensionId, DimensionScoreResult>;
 
   const typeCode = createPersonalityTypeCode(
-    dimensions.exploration.winningStyleId as "A" | "B" | "C" | "D",
-    dimensions.taskPlanning.winningStyleId as "W" | "X" | "Y" | "Z",
-    dimensions.socialConnection.winningStyleId as "G" | "H" | "K" | "L",
-    dimensions.uncertaintyResponse.winningStyleId as "M" | "R" | "U" | "V",
+    dimensions.exploration.winningStyleId as "N" | "B" | "D",
+    dimensions.taskPlanning.winningStyleId as "W" | "X" | "Z",
+    dimensions.socialConnection.winningStyleId as "G" | "K" | "L",
+    dimensions.uncertaintyResponse.winningStyleId as "C" | "R" | "U",
   );
 
   return {

@@ -313,7 +313,7 @@ For an assessment-storage-consented session:
 
 1. Create the session at assessment start.
 2. Save Question 1 immediately after the user answers.
-3. Repeat after every answer through Question 24 or 48.
+3. Repeat after every answer through Question 24 or 36.
 4. Keep all successfully saved answers when the user closes early.
 5. Upsert a Back-edited answer into the existing current-answer row.
 6. Update session progress atomically with each accepted answer.
@@ -394,7 +394,7 @@ not completed, expired, withdrawn, or been deleted.
 
 ### `active`
 
-At least one answer is successfully saved, fewer than 24 or 48 answers are
+At least one answer is successfully saved, fewer than 24 or 36 answers are
 saved, and less than 24 hours have passed since `last_activity_at`.
 
 ### `completed`
@@ -482,7 +482,7 @@ without a documented, honest handoff signal.
 Raw-answer funnel metrics default to the assessment-storage-consented cohort and
 must never be labelled as the complete participant population.
 
-Let `Q` be 24 or 48.
+Let `Q` be 24 or 36.
 
 ### Started
 
@@ -665,7 +665,7 @@ metric-definition version, filters, accessible tables, and minimal decoration.
 
 ### Question funnel
 
-Provide a 24-step Quick or 48-step Deep view. Every step shows reached, answered,
+Provide a 24-step Quick or 36-step Deep view. Every step shows reached, answered,
 continued, dropped, and drop-off rate, plus an accessible table using the exact
 definitions in this document.
 

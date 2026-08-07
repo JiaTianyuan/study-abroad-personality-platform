@@ -14,24 +14,24 @@ Recommended tone balance:
 
 Do not use SBTI as the product name or copy any SBTI questions, wording, result names, report structure, artwork, interface, code, or branding. The same originality boundary applies to MBTI and every other personality-test product.
 
-## 2. Fixed Library of 256 Results
+## 2. Fixed Library of 81 Results
 
-The model has exactly four result positions and exactly four possible values per position:
+The model has exactly four result positions and exactly three possible values per position:
 
-`4 × 4 × 4 × 4 = 256`
+`3 × 3 × 3 × 3 = 81`
 
-The approved system uses exactly 16 globally unique letters, four per position. It does not reuse MBTI meanings or the letters E, I, S, N, T, F, J, or P. Ambiguous glyphs such as O/0 and I/1 are avoided. There is no fifth badge.
+The approved system uses exactly 12 globally unique letters, three per position. It does not reuse MBTI meanings. Ambiguous glyphs such as O/0, I/l, and S/5 are avoided. There is no fifth badge.
 
 The four positions and their permanent code order are:
 
-1. **Exploration Approach / 新环境探索方式** — `A` Anchor / 落锚者, `B` Browser / 试逛者, `C` Guide-Seeker / 借路者, `D` Diver / 先行者
-2. **Task and Planning Approach / 学习与任务推进方式** — `W` Pathmaker / 铺路者, `X` Streamliner / 简化者, `Y` Priority Keeper / 主次守门员, `Z` Rhythm Adapter / 节奏调配者
-3. **Social Connection Style / 社交连接与表达方式** — `G` Gatherer / 组局者, `H` Harmonizer / 调频者, `K` Kindler / 点火者, `L` Listener / 接球者
-4. **Uncertainty Response / 压力与变化应对方式** — `M` Mapper / 拆解者, `R` Rerouter / 换轨者, `U` Stabilizer / 稳场者, `V` Verifier / 核验者
+1. **Exploration Approach / 新环境探索方式** — `N` Navigator / 定向者, `B` Browser / 试逛者, `D` Diver / 入场者
+2. **Task and Planning Approach / 学习与任务推进方式** — `W` Coordinator / 统筹者, `X` Streamliner / 简化者, `Z` Pacer / 节奏调配者
+3. **Social Connection Style / 社交连接与表达方式** — `G` Gatherer / 组局者, `K` Kindler / 点火者, `L` Responder / 回应者
+4. **Uncertainty Response / 压力与变化应对方式** — `C` Clarifier / 理清者, `R` Rerouter / 换轨者, `U` Stabilizer / 缓冲者
 
-Type codes always use exploration + task/planning + social connection + uncertainty response, for example `AWGM`, `DXKR`, and `BZLV`. Candidate A's observable-behavior framework drives scoring. Candidate B contributes only pre-authored inner-monologue result copy, and Candidate C contributes only pre-authored share-card, result-page, and promotional packaging. Candidate B and Candidate C never participate in type-code calculation.
+Type codes always use exploration + task/planning + social connection + uncertainty response and match `[NBD][WXZ][GKL][CRU]`, for example `NWGC`, `BXLR`, and `DZKU`. The type-system version is `v3.0.0`. Old 256-type codes are invalid under this version and are never converted at runtime; any historical record preserves its original type-system and scoring versions. Observable behavior drives scoring. Entertainment writing and sharing treatments never participate in type-code calculation.
 
-The product uses exactly 256 fixed, pre-authored personality-result records. This is an original entertainment-oriented behavioral framework, not a psychological diagnosis, scientifically validated personality measure, or ability ranking. Each record has a predetermined:
+The product uses exactly 81 fixed, pre-authored personality-result records. This is an original entertainment-oriented behavioral framework, not a psychological diagnosis, scientifically validated personality measure, or ability ranking. Each record has a predetermined:
 
 - Four-letter code
 - Chinese name and English name
@@ -42,6 +42,22 @@ The product uses exactly 256 fixed, pre-authored personality-result records. Thi
 - Stage-specific content
 - Quick-result content
 - Deep-result content
+
+### Result naming and editorial voice
+
+The 12 Style names remain neutral behavioral labels. The 81 fixed result
+identities use an English-first hybrid archetype system designed for result
+pages and share cards, with independently edited Simplified Chinese versions.
+Names may use light, affectionate study-abroad humor, but must never insult the
+user or imply intelligence, maturity, courage, weakness, status, or social
+value. Occupational or role-based language is permitted only when it does not
+suggest superiority. Prefer concise names without a leading “The,” maintain
+lexical variety across the library, and avoid formulaic combinations of the
+four Style names.
+
+Any example identity names are editorial references, not approved production
+content. Every English name, Chinese name, tagline, analysis, and share-card
+line requires manual bilingual editorial review before release.
 
 Runtime behavior is:
 
@@ -57,34 +73,36 @@ Requirements:
 - The same code always loads the same approved core identity and base avatar
 - Cosmetics remain separate and never change type, scoring, or interpretation
 
-Avatars may be assembled from validated modular layers during development, but all 256 final combinations require fixed, reviewed appearances.
+Avatars may be assembled from validated modular layers during development, but all 81 final combinations require fixed, reviewed appearances.
 
 ## 3. Two Assessment Modes
 
-Both modes use the same four-position model, deterministic scoring rules, documented tie rules, and fixed 256-result library.
+Both modes use the same four-position model, deterministic scoring rules, documented tie rules, and fixed 81-result library.
 
 ### Quick Test
 
 - Exactly 24 required questions: six per result position
-- Each dimension compares all six unordered pairs of its four Styles once
+- Each dimension compares all three unordered pairs of its three Styles twice in distinct scenarios with reversed direction
+- Every Style participates four times, mapping to Yes twice and No twice
 - Every question presents two behaviors and accepts only `Yes / 是` or `No / 否`
 - Yes selects the first behavior and No selects the second; every answer awards
   exactly one point to one same-dimension Style
 - Intended completion time of approximately 3–5 minutes
-- Routes into the same fixed 256-result library
+- Routes into the same fixed 81-result library
 - Produces a compact entertainment result
 - Public wording calls it a “quick match” and never calls it inaccurate
 
 ### Deep Test
 
-- Exactly 48 required questions: twelve per result position
-- Each dimension compares every Style Pair in two different scenarios with
-  reversed Yes/No direction
+- Exactly 36 required questions: nine per result position
+- Each dimension compares every Style Pair in three distinct scenarios with a
+  fixed, globally balanced 2/1 direction orientation
+- Every Style participates six times, mapping to Yes three times and No three times
 - Every question accepts only `Yes / 是` or `No / 否`, with the same fixed
   one-point rule as Quick
 - More indirect, situational, and emotionally revealing wording
 - Better separation of close-scoring styles
-- Routes into the same fixed 256-result library
+- Routes into the same fixed 81-result library
 - Produces the complete entertainment report
 
 Public wording may say: “More carefully captures your tendencies at your current stage.” It must not claim scientific precision, clinical accuracy, psychological validity, or guaranteed truth.
@@ -103,7 +121,7 @@ Possible later sub-stages are:
 - During: newly arrived, adaptation period, stable study period, approaching graduation
 - After: overseas job search, further study, staying abroad, returning home
 
-Stage is a content and scenario branch, not a personality-code position, and does not add a fifth letter. All stages use the same 256 types. Questions use stage-relevant scenarios, and results load approved stage-specific content for the selected fixed result. Stage selection is not professional evaluation.
+Stage is a content and scenario branch, not a personality-code position, and does not add a fifth letter. All stages use the same 81 types. Questions use stage-relevant scenarios, and results load approved stage-specific content for the selected fixed result. Stage selection is not professional evaluation.
 
 ## 5. Emotionally Resonant Entertainment Writing
 
@@ -214,10 +232,15 @@ For both modes:
 - Document score calculation and deterministic tie resolution
 - Test scoring without React, Next.js, browser APIs, or database SDKs
 
-The approved breaking scoring-rules version is `binary-scoring-v1`. Quick uses
-24 questions and Deep uses 48. Both award exactly one point per answer and use
+The approved breaking scoring-rules version is `binary-scoring-81-v1`. Quick uses
+24 questions and Deep uses 36. Both award exactly one point per answer and use
 the deterministic Pair and tie rules in `SCORING_SYSTEM_V2.md`. No formal
-24-question or 48-question user-facing bank has been authored yet.
+24-question or 36-question user-facing bank has been authored yet. Every formal
+question must be fixed, pre-authored, versioned, concise, and never generated or
+paraphrased at runtime. English targets 14–22 words with a hard maximum of 28;
+independently edited Simplified Chinese targets 22–36 characters with a hard
+maximum of 44. At 390px, copy targets two to three lines and has a hard maximum
+of four at the approved default typography.
 
 Deep questions may be indirect, but not deceptive, coercive, or clinically framed. Do not present close scores as unsupported scientific percentages.
 
@@ -227,7 +250,7 @@ Deep questions may be indirect, but not deceptive, coercive, or clinically frame
 
 Use original data-driven pixel art on a logical 64×64 grid. Standard export is 256×256; optional large export is 512×512. Use nearest-neighbor scaling, no source antialiasing, transparent backgrounds, a controlled indexed palette, shared anchors, and explicit z-order.
 
-The four result positions control four separate personality layers. Result and cosmetic layers are separate. All 256 base combinations must be automatically generated and validated, then manually reviewed in a contact sheet. CSS motifs are secondary decoration only.
+The four result positions control four separate personality layers. Result and cosmetic layers are separate. All 81 base combinations must be automatically generated and validated, then manually reviewed in a contact sheet. CSS motifs are secondary decoration only.
 
 ### Free MVP customization
 
@@ -273,8 +296,8 @@ review as complete.
 
 Both platforms must use the same versioned:
 
-- Four-dimension type system and 256 fixed result codes
-- Deterministic `binary-scoring-v1` implementation
+- Four-dimension type system and 81 fixed result codes
+- Deterministic `binary-scoring-81-v1` implementation
 - Question-bank data and question-bank versions
 - Result records and result-content versions
 - Analytics event vocabulary and metric definitions
@@ -362,7 +385,7 @@ choice and the canonical privacy contract.
 
 Domain modules may include `src/domain/questions`, `scoring`, `results`, `avatar`, and `share-card`, plus `src/content/locales`, `results`, and `accessories`. Domain logic has no React or Next.js dependency; scoring has no browser or database SDK dependency. Use strong TypeScript types and runtime validation.
 
-Tests cover scoring, ties, typed errors, reachability of all 256 codes, malformed codes, record completeness, translations, avatar layers, cosmetic separation, and reproducible share cards. CI runs linting, type checks, tests, and production builds. Deployment and privacy-safe analytics are documented.
+Tests cover scoring, ties, typed errors, reachability of all 81 codes, malformed codes, record completeness, translations, avatar layers, cosmetic separation, and reproducible share cards. CI runs linting, type checks, tests, and production builds. Deployment and privacy-safe analytics are documented.
 
 ### Approved UI quality bar
 
@@ -460,8 +483,8 @@ The MVP includes:
 - Chinese-first, English-supported Mini Program presentation
 - Functional locale switching with only one language visible at a time
 - Stage selection
-- 24-question binary quick test and 48-question binary deep test
-- Deterministic scoring and a fixed library of 256 records
+- 24-question binary quick test and 36-question binary deep test
+- Deterministic scoring and a fixed library of 81 records
 - Reachability validation for every code
 - One approved base pixel avatar per type
 - Quick and deep templates with stage-specific content
@@ -491,19 +514,19 @@ Engineering depth and review quality take priority over feature quantity.
 
 ## 13. Content-Production Risk and Staged Delivery
 
-Producing and reviewing 256 fixed results, two languages, three stages, quick and deep variants, and 256 avatars is the largest schedule risk.
+Producing and reviewing 81 fixed results, two languages, three stages, quick and deep variants, and 81 avatars is the largest schedule risk.
 
 Required stages:
 
 1. Finalize the four positions and 16 letters
 2. Validate scoring with a small result subset
-3. Complete 16 representative result records
+3. Complete 12 representative result records
 4. Review tone and sharing performance
-5. Expand to 64 results
-6. Expand to all 256 results
+5. Expand to 27 results
+6. Expand to all 81 results
 7. Perform complete bilingual, legal, cultural, and visual review
 
-The final product remains a 256-result system. Internal development and beta may use smaller reviewed batches clearly marked incomplete. Public launch requires the complete library and applicable launch gates.
+The final product remains an 81-result system. Internal development and beta may use smaller reviewed batches clearly marked incomplete. Public launch requires the complete library and applicable launch gates.
 
 ## 14. Existing-Project Status
 
@@ -512,7 +535,7 @@ The final product remains a 256-result system. Internal development and beta may
 - `TYPE_SYSTEM_V2_CANDIDATES.md` preserves the candidate analyses and records the completed type-system review.
 - The repository homepage remains the initial `Hello world!` scaffold; no product page, questionnaire, result library, or avatar system has been implemented.
 - The framework-independent V2 type-system foundation is the first approved implementation layer.
-- The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-v1` as documented in `SCORING_SYSTEM_V2.md`; no formal 24-question Quick or 48-question Deep bank has been authored.
+- The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-81-v1` as documented in `SCORING_SYSTEM_V2.md`; no formal 24-question Quick or 36-question Deep bank has been authored.
 - Direction A — Field Guide Editorial is the active visual direction; page and component implementation have not begun.
 - The website and WeChat Mini Program now share an approved simultaneous August 12 Beta target, but neither platform shell or deployment has been implemented.
 - `DATA_PRIVACY_ANALYTICS_V1.md` records the approved anonymous consent, per-answer persistence, partial-session, owner-access, analytics, sharing, referral, retention, and deletion contract; no database or API has been implemented and no database vendor is selected.
@@ -522,7 +545,7 @@ The final product remains a 256-result system. Internal development and beta may
 
 Unresolved decisions include:
 
-- Bilingual style names and naming rules for all 256 results
+- Final bilingual entertainment identities and manually reviewed copy for all 81 results
 - Stage-specific question allocation
 - Result-specific versus reviewed modular long-form content
 - Avatar-layer assignments, palette, and production workflow

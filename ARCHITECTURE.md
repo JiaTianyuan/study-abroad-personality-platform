@@ -46,7 +46,7 @@ Both public clients use the same versioned backend contracts. They must never co
 
 The Website and WeChat Mini Program must share the following authoritative TypeScript contracts and logic:
 
-- the four-dimension, 256-type type system;
+- the four-dimension, 81-type `v3.0.0` type system;
 - the deterministic binary scoring engine;
 - question-bank contracts and version identifiers;
 - result-content contracts and version identifiers;
