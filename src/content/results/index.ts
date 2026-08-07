@@ -21,6 +21,7 @@ export type {
   PublicAvatarAssetReference,
   ResultContentLibrary,
   ResultIdentity,
+  AssessmentResultCompositionInput,
 } from "./types";
 export {
   assertValidResultContentLibrary,

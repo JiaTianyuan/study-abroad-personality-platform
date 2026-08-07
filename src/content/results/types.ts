@@ -5,6 +5,8 @@ import type {
 } from "../../domain/type-system";
 import type { VersionIdentifier } from "../../domain/platform-contracts";
 import type { RESULT_CONTENT_CONTRACT_VERSION } from "./versions";
+import type { AssessmentScoreResult } from "../../domain/scoring";
+import type { StudyAbroadStateSnapshot } from "../../domain/study-abroad-state";
 
 export type PublicAvatarAssetReference = `result-avatars/${string}`;
 export type EntertainmentDisclaimerContentKey = `results.disclaimer.${string}`;
@@ -30,4 +32,10 @@ export type ResultContentLibrary = Readonly<{
   contentVersion: VersionIdentifier;
   typeSystemVersion: typeof TYPE_SYSTEM_VERSION;
   results: readonly ResultIdentity[];
+}>;
+
+/** Sibling assessment outputs for future result composition. Access is separate. */
+export type AssessmentResultCompositionInput = Readonly<{
+  personalityResult: AssessmentScoreResult;
+  studyAbroadState: StudyAbroadStateSnapshot;
 }>;

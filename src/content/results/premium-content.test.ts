@@ -2,8 +2,8 @@ import { describe, expect, expectTypeOf, it } from "vitest";
 import type { AssessmentResponse } from "../../domain/scoring";
 import {
   isPersonalityTypeCode,
-  type StudyStage,
 } from "../../domain/type-system";
+import type { StudyAbroadStage } from "../../domain/study-abroad-state";
 import {
   APPROVED_PREMIUM_ENTERTAINMENT_CONTENT_VERSION,
   ENTERTAINMENT_DISCLAIMER_CANDIDATE,
@@ -167,10 +167,10 @@ describe("premium entertainment content contract", () => {
       keyof PremiumEntertainmentResultContent,
       "studyStage"
     >;
-    const supportedAudienceStages: readonly StudyStage[] = [
-      "before",
-      "during",
-      "after",
+    const supportedAudienceStages: readonly StudyAbroadStage[] = [
+      "pre-abroad",
+      "in-abroad",
+      "post-abroad",
     ];
 
     expectTypeOf<ScoringStageKey>().toEqualTypeOf<never>();

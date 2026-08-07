@@ -28,7 +28,6 @@ export type {
   PersonalityStyleSelection,
   PersonalityTypeCode,
   SocialConnectionStyleId,
-  StudyStage,
   StyleDefinition,
   StyleId,
   TaskPlanningStyleId,

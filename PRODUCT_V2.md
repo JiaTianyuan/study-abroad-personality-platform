@@ -216,6 +216,18 @@ independently edited Simplified Chinese targets 22–36 characters with a hard
 maximum of 44. At 390px, copy targets two to three lines and has a hard maximum
 of four at the approved default typography.
 
+For the Beta, `quick-81-v2-candidate.1` composes the unchanged 24-question
+`quick-81-v1-rc.1` personality bank with four non-scoring current-state screens.
+Those screens record one of three journey stages, primary and optional distinct
+secondary focuses from six fixed categories, and one of four generic activity
+phases. This coarse snapshot personalizes future result content only; it never
+changes Style scores, tie-breaks, or the four-letter personality code.
+
+Personality and State result content may later require entitlement to reveal.
+Payment controls access only and cannot affect personality scoring or State
+classification. Pricing, unlock tiers, and exact monetization rules remain
+deferred to the payment milestone.
+
 Deep questions may be indirect, but not deceptive, coercive, or clinically framed. Do not present close scores as unsupported scientific percentages.
 
 ## 9. Pixel Avatars, Customization, and Share Cards
@@ -516,6 +528,9 @@ The final product remains an 81-result system. Internal development and beta may
 - `src/content/results/` defines the platform-neutral public identity,
   disclaimer, and future premium entertainment contracts; no production
   81-result or premium-content library has been authored.
+- The platform-neutral Study Abroad State foundation defines three stages, six
+  focuses, four activity phases, and the `quick-81-v2-candidate.1` composition;
+  no State-specific result copy or persistence has been implemented.
 - Payment and monetization proposals are not marked complete by this approval.
 
 ## 15. Open Decisions

@@ -20,7 +20,6 @@ export type PersonalityTypeCode =
 
 export type Locale = "zh-CN" | "en";
 export type TestMode = "quick" | "deep";
-export type StudyStage = "before" | "during" | "after";
 
 export type LocalizedText = Readonly<{
   en: string;

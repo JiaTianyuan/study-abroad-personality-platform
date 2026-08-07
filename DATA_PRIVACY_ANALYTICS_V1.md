@@ -26,6 +26,12 @@ platform identity, or any other action.
 Analytics consent is separate from raw-answer-storage consent. Either choice may
 be declined without blocking the assessment or fixed result.
 
+The coarse Study Abroad State snapshot follows the same assessment-storage
+consent boundary. Without that consent it may be used transiently to compose a
+result but must not be persistently stored. It contains no identity, school,
+employer, visa, exact destination, or exact-location fields, and is not public
+by default. Analytics consent remains separate.
+
 The anonymous Beta requires no login and does not collect or retain:
 
 - Names

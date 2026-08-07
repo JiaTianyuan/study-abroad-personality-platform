@@ -7,6 +7,11 @@ import {
   TYPE_SYSTEM_VERSION,
   type LocalizedText,
 } from "../../domain/type-system";
+import type {
+  StudyAbroadActivityPhase,
+  StudyAbroadFocus,
+  StudyAbroadStage,
+} from "../../domain/study-abroad-state";
 
 export type AssessmentContentStatus =
   | "production-candidate"
@@ -27,3 +32,43 @@ export type BilingualQuickQuestionBank = QuickBinaryQuestionBank &
     scoringRulesVersion: typeof SCORING_RULES_VERSION;
     questions: readonly BilingualQuickQuestion[];
   }>;
+
+export type StateQuestionKind =
+  | "stage"
+  | "primary-focus"
+  | "secondary-focus"
+  | "activity-phase";
+
+export type StateQuestionValue =
+  | StudyAbroadStage
+  | StudyAbroadFocus
+  | StudyAbroadActivityPhase
+  | null;
+
+export type BilingualStateQuestionOption = Readonly<{
+  value: StateQuestionValue;
+  label: LocalizedText;
+  description?: LocalizedText;
+}>;
+
+export type BilingualStateQuestion = Readonly<{
+  id: `question:study-abroad-state:${string}`;
+  sequence: 25 | 26 | 27 | 28;
+  kind: StateQuestionKind;
+  prompt: LocalizedText;
+  required: boolean;
+  selection: "single";
+  scoring: "none";
+  options: readonly BilingualStateQuestionOption[];
+}>;
+
+export type QuickV2AssessmentScreen =
+  | Readonly<{ kind: "personality"; sequence: number; question: BilingualQuickQuestion }>
+  | Readonly<{ kind: "state"; sequence: 25 | 26 | 27 | 28; question: BilingualStateQuestion }>;
+
+export type QuickV2AssessmentComposition = Readonly<{
+  version: "quick-81-v2-candidate.1";
+  personalityQuestionBank: BilingualQuickQuestionBank;
+  stateTaxonomyVersion: "study-abroad-state-v1";
+  screens: readonly QuickV2AssessmentScreen[];
+}>;

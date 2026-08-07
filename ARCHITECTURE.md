@@ -142,6 +142,12 @@ Raw Yes/No answers may be persistently stored only when anonymous assessment-sto
 
 The scoring engine consumes validated question-bank and answer data and must produce the same result regardless of platform or persistence state. See `SCORING_SYSTEM_V2.md` for scoring rules and `DATA_PRIVACY_ANALYTICS_V1.md` for lifecycle and persistence contracts.
 
+Quick V2 keeps personality and current Study Abroad State as sibling outputs.
+The first 24 screens reuse the frozen Quick RC personality bank; four factual,
+non-scoring State screens follow. State is never passed into personality
+scoring. Future result rendering may consume both outputs, while entitlement
+affects access to content only.
+
 ## 10. Private administration boundary
 
 Private administration capabilities must be separated from all public product routes and credentials. The architecture must support:
