@@ -10,7 +10,7 @@ Recommended tone balance:
 
 - Approximately 70% entertainment and jokes
 - Approximately 20% relatable emotional resonance
-- Approximately 10% light, non-professional suggestions
+- Approximately 10% affectionate teasing and shareable surprise
 
 Do not use SBTI as the product name or copy any SBTI questions, wording, result names, report structure, artwork, interface, code, or branding. The same originality boundary applies to MBTI and every other personality-test product.
 
@@ -37,11 +37,14 @@ The product uses exactly 81 fixed, pre-authored personality-result records. This
 - Chinese name and English name
 - Chinese and English taglines
 - Pixel-art avatar
-- Core humorous analysis and inner-monologue content
+- Short bilingual public summary
 - Share-card lines
-- Stage-specific content
-- Quick-result content
-- Deep-result content
+- A reference to the shared entertainment disclaimer
+
+Future paid or unlocked entertainment copy is versioned separately from this
+minimal public identity. It may add a state reveal, day-in-the-life timeline,
+inner-OS lines, relatable moments, and a playful closing observation. Access or
+payment state is not stored in either personality-content record.
 
 ### Result naming and editorial voice
 
@@ -105,108 +108,77 @@ Both modes use the same four-position model, deterministic scoring rules, docume
 - Routes into the same fixed 81-result library
 - Produces the complete entertainment report
 
-Public wording may say: “More carefully captures your tendencies at your current stage.” It must not claim scientific precision, clinical accuracy, psychological validity, or guaranteed truth.
+Public wording may say: “More carefully captures your tendencies in situations
+like these.” It must not claim scientific precision, clinical accuracy,
+psychological validity, or guaranteed truth.
 
-## 4. Study-Abroad Stage Selection
+## 4. Study-Abroad Stage Compatibility
 
-Before either assessment, the user selects:
-
-1. Before studying abroad
-2. During studying abroad
-3. After studying abroad
-
-Possible later sub-stages are:
-
-- Before: application preparation, choosing schools or programs, waiting to depart
-- During: newly arrived, adaptation period, stable study period, approaching graduation
-- After: overseas job search, further study, staying abroad, returning home
-
-Stage is a content and scenario branch, not a personality-code position, and does not add a fifth letter. All stages use the same 81 types. Questions use stage-relevant scenarios, and results load approved stage-specific content for the selected fixed result. Stage selection is not professional evaluation.
+The audience includes people before, during, and after studying abroad. The
+personality system and all 81 core identities remain stage-independent: stage
+does not change question scoring, the four-letter code, or result selection.
+Core and premium entertainment copy must remain understandable across all three
+stages and must not assume that the reader currently lives abroad. Content may
+use stage-aware scenarios where useful, but Beta does not require a stage field
+or user profile solely to select personality content.
 
 ## 5. Emotionally Resonant Entertainment Writing
 
-Deep results may contain:
+Future paid or unlocked result content is entertainment-first and may contain:
 
-- How you appear to other people
-- Your actual inner monologue
-- What you say you are doing
-- What you are really worried about
-- The need you rarely admit
-- Your classic study-abroad disaster
-- Your response under pressure
-- Your overseas survival skill
-- Your emotional weak point
-- Your likely role in a group project
-- The kind of person who can save you
-- What you are avoiding at your current stage
-- What you secretly want to prove
-- One final affectionate roast
-- One light, non-professional suggestion
+- An affectionate, recognizable state reveal
+- A playful day-in-the-life timeline
+- Short inner-monologue or inner-OS lines
+- Relatable scenes from study, campus, moving, cities, housing, work, social
+  life, and everyday routines
+- Mild observational teasing and a playful closing line
 
-Use humor, exaggeration, contrast, and recognizable situations without presenting emotional speculation as fact. Prefer “You may be the kind of person who...”, “Your inner monologue probably sounds like...”, and “This type often jokes about...”.
+The intended response is “this feels suspiciously like me,” not “this tells me
+how to live my life.” Prefer observational scenes, playful contradictions, and
+phrases such as “You might be the person who...”. Avoid therapy, coaching,
+motivational-speaker, horoscope-certainty, deterministic, moralizing, or
+authoritative tones.
 
-Avoid diagnosis, trauma claims, mental-health conclusions, humiliation, threats, discriminatory stereotypes, deterministic life predictions, and admissions, visa, employment, or immigration promises.
+Paid content must not provide life or self-improvement plans, career or
+university matches, admissions or immigration guidance, psychological advice,
+prescriptive recommendations, or predictions of success or failure. Do not use
+“you should,” “you need to,” “you always,” or similar certainty as a substitute
+for observation.
 
 ## 6. Fixed Result Data Structure
 
-A record is conceptually similar to:
+`src/content/results/` owns the platform-neutral contracts. The minimal public
+identity and future premium entertainment content are separate, fixed bilingual
+records keyed by the canonical type code. The premium contract contains no
+payment or entitlement state; a future access system decides whether it may be
+shown.
 
-```ts
-{
-  code,
-  chineseName,
-  englishName,
-  baseAvatar,
-  chineseTagline,
-  englishTagline,
-  visiblePersona,
-  innerMonologue,
-  hiddenConcern,
-  unspokenNeed,
-  pressureResponse,
-  classicDisaster,
-  survivalSkill,
-  emotionalWeakPoint,
-  groupProjectRole,
-  idealTeammate,
-  finalRoast,
-  lightSuggestion,
-  beforeStudyAbroadContent,
-  duringStudyAbroadContent,
-  afterStudyAbroadContent,
-  quickResultContent,
-  deepResultContent,
-  shareCardLines
-}
-```
+All content is authored and reviewed before release. Runtime code only selects
+and displays approved content; it does not generate reports. Every result
+receives bilingual editorial review for humor, cultural sensitivity,
+stereotypes, offensive language, diagnostic or predictive claims, tone, and
+translation equivalence. The entertainment disclaimer has shared English and
+Simplified Chinese candidate copy and still requires launch legal review.
 
-All fields are authored and reviewed before release. Runtime code only selects and displays approved content. Localized fields must exist in Simplified Chinese and English. Modular writing tools may assist internal production, but the public product does not generate reports in real time. Every public result receives human editorial review for humor, cultural sensitivity, stereotypes, offensive language, diagnostic claims, tone, and translation equivalence.
+## 7. Public Versus Premium Entertainment Content
 
-## 7. Quick-Result Versus Deep-Result Content
+A minimal public result includes:
 
-A quick result includes:
+- Code, bilingual title, pixel avatar, and bilingual tagline
+- Bilingual short summary
+- Entertainment disclaimer
+- Privacy-safe share treatment
 
-- Code, name, pixel avatar, and tagline
-- Short roast
-- One classic study-abroad moment
-- One survival skill
-- One share card
+A future paid or unlocked entertainment result may additionally include:
 
-A deep result additionally includes:
+- State reveal
+- Day-in-the-life timeline
+- Inner-OS lines
+- Relatable moments
+- Playful closing observation
 
-- Inner monologue
-- Hidden concern
-- Unspoken need
-- Pressure response
-- Emotional weak point
-- Group-project role
-- Ideal teammate
-- Stage-specific analysis
-- Final affectionate roast
-- Light suggestion
-- Expanded share-card options
-
-Both remain entertainment-oriented.
+Both remain entertainment-oriented and non-advisory. Assessment mode and access
+status do not alter the underlying personality type or its fixed identity.
 
 ## 8. Questionnaire and Scoring Principles
 
@@ -484,12 +456,11 @@ The MVP includes:
 - English-first, Chinese-supported website presentation
 - Chinese-first, English-supported Mini Program presentation
 - Functional locale switching with only one language visible at a time
-- Stage selection
 - 24-question binary quick test and 36-question binary deep test
 - Deterministic scoring and a fixed library of 81 records
 - Reachability validation for every code
 - One approved base pixel avatar per type
-- Quick and deep templates with stage-specific content
+- Stage-compatible result content that does not alter scoring
 - Small free avatar editor and one share-card format
 - Responsive, accessible flows
 - Automated tests and CI
@@ -516,11 +487,12 @@ Engineering depth and review quality take priority over feature quantity.
 
 ## 13. Content-Production Risk and Staged Delivery
 
-Producing and reviewing 81 fixed results, two languages, three stages, quick and deep variants, and 81 avatars is the largest schedule risk.
+Producing and reviewing 81 fixed results, two languages, stage-compatible
+entertainment copy, and 81 avatars is the largest schedule risk.
 
 Required stages:
 
-1. Finalize the four positions and 16 letters
+1. Finalize the four positions and 12 Styles
 2. Validate scoring with a small result subset
 3. Complete 12 representative result records
 4. Review tone and sharing performance
@@ -541,6 +513,9 @@ The final product remains an 81-result system. Internal development and beta may
 - Direction A — Field Guide Editorial is the active visual direction; page and component implementation have not begun.
 - The website and WeChat Mini Program now share an approved simultaneous August 12 Beta target, but neither platform shell or deployment has been implemented.
 - `DATA_PRIVACY_ANALYTICS_V1.md` records the approved anonymous consent, per-answer persistence, partial-session, owner-access, analytics, sharing, referral, retention, and deletion contract; no database or API has been implemented and no database vendor is selected.
+- `src/content/results/` defines the platform-neutral public identity,
+  disclaimer, and future premium entertainment contracts; no production
+  81-result or premium-content library has been authored.
 - Payment and monetization proposals are not marked complete by this approval.
 
 ## 15. Open Decisions
@@ -548,7 +523,7 @@ The final product remains an 81-result system. Internal development and beta may
 Unresolved decisions include:
 
 - Final bilingual entertainment identities and manually reviewed copy for all 81 results
-- Stage-specific question allocation
+- Whether future optional stage-aware scenarios are needed without changing scoring
 - Result-specific versus reviewed modular long-form content
 - Avatar-layer assignments, palette, and production workflow
 - Free cosmetic catalog and editor limits
