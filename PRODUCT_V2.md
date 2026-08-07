@@ -239,15 +239,126 @@ The MVP has one PNG format: 1080×1350 pixels, portrait 4:5. A serializable plat
 
 Cards use original local assets and approved localized content. They may show product name, code, name, avatar, tagline, one humorous insight, cosmetics, and an entertainment disclaimer. They exclude answers, emails, account IDs, and sensitive analytics identifiers. Shared links preserve locale.
 
-## 10. Localization, Accessibility, Privacy, and Engineering
+### Privacy-safe sharing and referral loop
 
-Initial routes are `/zh-CN/` and `/en/`. URL locale is authoritative; a cookie may remember the last valid choice. Unsupported or missing locales fall back to `zh-CN`. The server renders correct `html lang` and metadata.
+Sharing is an approved product-growth loop on both the website and WeChat Mini
+Program:
 
-A functional, keyboard-accessible globe-style selector appears at the header’s top right. Only one language is visible at a time. Questions, answers, results, avatars, accessories, controls, and share cards follow the active locale. Automated checks require complete translations.
+1. A user completes a test and receives a fixed result name, code, description,
+   and pixel avatar.
+2. The user deliberately selects Share Result.
+3. The platform creates a public-safe share record and an opaque random referral
+   code that reveals no session, identity, answer, timestamp, or database
+   sequence.
+4. The destination shows the approved result preview and the call to action
+   `Find your study-abroad type` in the active locale.
+5. A referred visitor may start without login, and consented referral progress
+   uses the shared attribution semantics in
+   [`DATA_PRIVACY_ANALYTICS_V1.md`](DATA_PRIVACY_ANALYTICS_V1.md).
+
+Public result and share surfaces must never expose raw answers, private session
+IDs, consent choices, response-quality flags, account identity, exact timestamps,
+or hidden attribution metadata. The first clean 4:5 identity card contains no QR
+code. Any future acquisition-poster variant requires a separate template and
+review.
+
+## 10. Cross-Platform Beta, Localization, Privacy, and Engineering
+
+The website and WeChat Mini Program are both targeted for the August 12 Beta.
+This simultaneous target supersedes earlier web-first sequencing proposals but
+does not mark either interface, deployment, privacy infrastructure, or platform
+review as complete.
+
+### Shared
+
+Both platforms must use the same versioned:
+
+- Four-dimension type system and 256 fixed result codes
+- Deterministic `binary-scoring-v1` implementation
+- Question-bank data and question-bank versions
+- Result records and result-content versions
+- Analytics event vocabulary and metric definitions
+- Consent keys, privacy rules, retention rules, and deletion semantics
+- Anonymous session and per-answer persistence contracts
+- Public-safe share payload and referral-token rules
+- Acquisition and referral attribution semantics
+- Backend data contracts and validation rules
+
+The same valid answer set, question-bank version, and scoring-rules version must
+produce the same result code on both platforms. Platform-specific presentation,
+navigation, local storage, sharing APIs, and accessibility adapters remain in
+separate shells and must not fork the shared product logic.
+
+[`DATA_PRIVACY_ANALYTICS_V1.md`](DATA_PRIVACY_ANALYTICS_V1.md) is the canonical
+implementation contract for consented assessment storage, analytics, referral
+attribution, private records, owner access, retention, deletion, and the August
+12 data scope. [`SCORING_SYSTEM_V2.md`](SCORING_SYSTEM_V2.md) remains the sole
+scoring specification.
+
+### Website-only
+
+The website is English-first and Simplified-Chinese-supported. Initial routes
+are `/en/` and `/zh-CN/`; URL locale is authoritative, and the website default
+and missing-locale fallback are English. A first-party preference may remember
+the last valid locale. The server renders the correct `html lang`, metadata,
+Open Graph result preview, and canonical share URL.
+
+Website sharing uses the Web Share API when available, with copy-link and clean
+result-card download fallbacks. Referral URLs contain only the public opaque
+referral code and locale-safe public path data.
+
+### WeChat Mini Program-only
+
+The WeChat Mini Program is Simplified-Chinese-first and English-supported. It
+uses native Mini Program navigation and sharing capabilities, a share path that
+contains only the opaque referral code, and Chinese-first share copy by default.
+It may generate the same clean result poster through a platform-specific
+adapter. Anonymous Beta use does not require WeChat OpenID.
+
+### Concise public interface
+
+The public interface must remain simple, spacious, calm, and low-text:
+
+- Use one primary action per screen where practical.
+- Prefer one short sentence over an explanatory paragraph.
+- Use progressive disclosure for full privacy and legal information.
+- Do not expose database, session, analytics, referral, or tracking terminology
+  in the assessment interface.
+- Show only one language at a time.
+- Questionnaire screens prioritize progress, the question, neutral and equally
+  weighted Yes and No controls, and minimal Back/Exit/language navigation.
+- Pixel art supports identity and sharing without reducing reading clarity.
+
+The website uses a functional, keyboard-accessible globe-style selector in the
+header. The Mini Program uses a platform-appropriate accessible language
+control. Only one language is visible at a time. Questions, answers, results,
+avatars, accessories, controls, and share cards follow the active locale.
+Automated checks require complete translations.
 
 All flows require semantic HTML, keyboard operation, visible focus, adequate contrast, logical focus order, responsive layouts, reduced-motion support where applicable, accessible errors, and pre-deployment accessibility review.
 
-Anonymous use is default. Analytics use an explicit allowlist and exclude full answer sequences. Do not collect names, emails, health or immigration data, private destinations, precise birthdays, contacts, or unnecessary fingerprints. Answer-level research requires separate consent and privacy review.
+Anonymous use and no-login Beta participation are required. Raw Yes/No answers
+may be persistently stored only for sessions where anonymous
+assessment-storage consent is granted. Analytics consent is a separate optional
+choice and never grants raw-answer-storage permission.
+
+For a storage-consented assessment, create the private session when the test
+begins and persist every answer immediately through the approved idempotent
+upsert and retry contract. Incomplete consented sessions are first-class private
+records. A Back action safely updates the one current answer for that question;
+temporary network failure must not silently lose a consented answer. Scoring
+remains deterministic and independent from storage and analytics.
+
+The product owner requires MFA-protected, audited access to owner-only aggregate
+analytics and a separately protected raw-session view for explicitly consented
+records, including incomplete tests. Public users and share visitors can never
+read private assessment records.
+
+Do not collect names, emails, phone numbers, school identity by default,
+WeChat OpenID, exact location, raw retained IP addresses, device fingerprints,
+or hidden identity matches. Ordinary analytics events never contain raw answer
+sequences. Answer-level research is governed by the separate assessment-storage
+choice and the canonical privacy contract.
 
 Domain modules may include `src/domain/questions`, `scoring`, `results`, `avatar`, and `share-card`, plus `src/content/locales`, `results`, and `accessories`. Domain logic has no React or Next.js dependency; scoring has no browser or database SDK dependency. Use strong TypeScript types and runtime validation.
 
@@ -344,7 +455,10 @@ No specification or review can guarantee zero legal risk.
 
 The MVP includes:
 
-- Simplified Chinese and English with functional switching
+- Simultaneous website and WeChat Mini Program August 12 Beta targets
+- English-first, Chinese-supported website presentation
+- Chinese-first, English-supported Mini Program presentation
+- Functional locale switching with only one language visible at a time
 - Stage selection
 - 24-question binary quick test and 48-question binary deep test
 - Deterministic scoring and a fixed library of 256 records
@@ -355,7 +469,12 @@ The MVP includes:
 - Responsive, accessible flows
 - Automated tests and CI
 - Public deployment only after compliance gates
-- Minimal privacy-safe analytics
+- Separate anonymous assessment-storage and analytics consent choices
+- Immediate idempotent persistence of every consented answer
+- Stored incomplete consented sessions and a deterministic 24-hour abandonment rule
+- Owner-only aggregate analytics and separately protected raw-session inspection
+- Privacy-safe website and Mini Program sharing and referral attribution
+- Anonymous use without login, OpenID, or unnecessary identity data
 - Small beta with honestly reported feedback
 
 The MVP excludes:
@@ -363,9 +482,10 @@ The MVP excludes:
 - Real-time AI-generated reports
 - Payments, paid cosmetics, and a large marketplace
 - Physical products and perler-bead export
-- Mini Program, social network, and referral tracking
 - Additional languages
-- Unnecessary accounts
+- User accounts or login requirements
+- Referral incentives, leaderboards, or cross-device identity matching
+- A large analytics platform beyond the approved minimal Beta contract
 
 Engineering depth and review quality take priority over feature quantity.
 
@@ -393,7 +513,10 @@ The final product remains a 256-result system. Internal development and beta may
 - The repository homepage remains the initial `Hello world!` scaffold; no product page, questionnaire, result library, or avatar system has been implemented.
 - The framework-independent V2 type-system foundation is the first approved implementation layer.
 - The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-v1` as documented in `SCORING_SYSTEM_V2.md`; no formal 24-question Quick or 48-question Deep bank has been authored.
-- Payment, deployment, and WeChat Mini Program proposals are not marked complete by this approval.
+- Direction A — Field Guide Editorial is the active visual direction; page and component implementation have not begun.
+- The website and WeChat Mini Program now share an approved simultaneous August 12 Beta target, but neither platform shell or deployment has been implemented.
+- `DATA_PRIVACY_ANALYTICS_V1.md` records the approved anonymous consent, per-answer persistence, partial-session, owner-access, analytics, sharing, referral, retention, and deletion contract; no database or API has been implemented and no database vendor is selected.
+- Payment and monetization proposals are not marked complete by this approval.
 
 ## 15. Open Decisions
 
@@ -406,5 +529,6 @@ Unresolved decisions include:
 - Free cosmetic catalog and editor limits
 - Share-card endpoint, caching, and abuse controls
 - Whether any future feature requires accounts
+- Database and hosting vendor selection
 - Mainland-China deployment and cross-border data approach
 - Future payment, consumer, and physical-product compliance
