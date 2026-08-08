@@ -14,6 +14,7 @@ import {
   createAssessmentSession,
   goBack,
   localeFromParam,
+  modeFromParam,
   setAssessmentLocale,
   type AssessmentSession,
 } from "./flow";
@@ -47,6 +48,12 @@ describe("Assessment Flow V1", () => {
     );
     expect(localeFromParam("en")).toBe("en");
     expect(localeFromParam(undefined)).toBe("zhCN");
+    expect(modeFromParam("advanced")).toBe("advanced");
+    expect(modeFromParam("quick")).toBe("quick");
+    expect(modeFromParam("unknown")).toBe("quick");
+    expect(assessmentHref("zhCN", "advanced")).toBe(
+      "/assessment?mode=advanced&lang=zh-CN",
+    );
   });
 
   it("starts at Q1, records one binary answer per question, and progresses", () => {

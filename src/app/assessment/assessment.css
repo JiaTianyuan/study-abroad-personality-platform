@@ -96,6 +96,14 @@
   max-width: 38rem;
 }
 
+.assessment-card .assessment-midpoint {
+  color: var(--green);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.035em;
+  margin-top: 1rem;
+}
+
 .binary-answers {
   display: grid;
   gap: 1rem;

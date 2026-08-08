@@ -1,8 +1,11 @@
 import {
-  binaryValueForBehavioralChoice,
+  ADVANCED_36_QUESTION_BANK,
   QUICK_V2_ASSESSMENT,
+  STUDY_ABROAD_STATE_QUESTIONS,
   type BehavioralChoice,
+  type BilingualBehavioralAdvancedQuestion,
   type BilingualBehavioralQuickQuestion,
+  type BilingualStateQuestion,
 } from "../../content/assessment";
 import {
   scoreAssessment,
@@ -23,7 +26,11 @@ import {
 } from "../../domain/study-abroad-state";
 
 export type AssessmentLocale = "en" | "zhCN";
-export type ImplementedAssessmentMode = "quick";
+export type AssessmentMode = "quick" | "advanced";
+export type ImplementedAssessmentMode = AssessmentMode;
+export type BehavioralAssessmentQuestion =
+  | BilingualBehavioralQuickQuestion
+  | BilingualBehavioralAdvancedQuestion;
 export type AssessmentStep =
   | Readonly<{ kind: "question"; sequence: number }>
   | Readonly<{ kind: "state-transition" }>
@@ -43,6 +50,7 @@ export type AssessmentCompletion = Readonly<{
 
 export type AssessmentSession = Readonly<{
   locale: AssessmentLocale;
+  mode: AssessmentMode;
   step: AssessmentStep;
   personalityAnswers: Readonly<Partial<Record<QuestionId, BinaryAnswerValue>>>;
   stateAnswers: StateAnswerDraft;
@@ -51,6 +59,24 @@ export type AssessmentSession = Readonly<{
 
 export function localeFromParam(value: string | undefined): AssessmentLocale {
   return value === "en" ? "en" : "zhCN";
+}
+
+export function modeFromParam(value: string | undefined): AssessmentMode {
+  return value === "advanced" ? "advanced" : "quick";
+}
+
+export function assessmentDefinition(mode: AssessmentMode) {
+  const personalityQuestionBank =
+    mode === "advanced"
+      ? ADVANCED_36_QUESTION_BANK
+      : QUICK_V2_ASSESSMENT.personalityQuestionBank;
+  const personalityQuestionCount = personalityQuestionBank.questions.length;
+  return {
+    personalityQuestionBank,
+    personalityQuestionCount,
+    stateStartSequence: personalityQuestionCount + 1,
+    totalScreenCount: personalityQuestionCount + STUDY_ABROAD_STATE_QUESTIONS.length,
+  } as const;
 }
 
 export function assessmentHref(
@@ -62,9 +88,11 @@ export function assessmentHref(
 
 export function createAssessmentSession(
   locale: AssessmentLocale = "zhCN",
+  mode: AssessmentMode = "quick",
 ): AssessmentSession {
   return {
     locale,
+    mode,
     step: { kind: "question", sequence: 1 },
     personalityAnswers: {},
     stateAnswers: {},
@@ -84,14 +112,15 @@ export function answerPersonalityQuestion(
   value: BinaryAnswerValue,
   sequence: number,
 ): AssessmentSession {
-  if (sequence < 1 || sequence > 24) return session;
+  const { personalityQuestionCount } = assessmentDefinition(session.mode);
+  if (sequence < 1 || sequence > personalityQuestionCount) return session;
 
   return {
     ...session,
     completion: undefined,
     personalityAnswers: { ...session.personalityAnswers, [questionId]: value },
     step:
-      sequence === 24
+      sequence === personalityQuestionCount
         ? { kind: "state-transition" }
         : { kind: "question", sequence: sequence + 1 },
   };
@@ -99,13 +128,15 @@ export function answerPersonalityQuestion(
 
 export function answerBehavioralQuestion(
   session: AssessmentSession,
-  question: BilingualBehavioralQuickQuestion,
+  question: BehavioralAssessmentQuestion,
   choice: BehavioralChoice,
 ): AssessmentSession {
+  const option = question.options.find((candidate) => candidate.choice === choice);
+  if (!option) return session;
   return answerPersonalityQuestion(
     session,
     question.id,
-    binaryValueForBehavioralChoice(question, choice),
+    option.scoreAs,
     question.sequence,
   );
 }
@@ -113,19 +144,44 @@ export function answerBehavioralQuestion(
 export function continueToStateQuestions(
   session: AssessmentSession,
 ): AssessmentSession {
-  return { ...session, step: { kind: "question", sequence: 25 } };
+  return {
+    ...session,
+    step: {
+      kind: "question",
+      sequence: assessmentDefinition(session.mode).stateStartSequence,
+    },
+  };
+}
+
+export function stateQuestionForSequence(
+  session: AssessmentSession,
+  sequence: number,
+): BilingualStateQuestion | undefined {
+  const stateIndex =
+    sequence - assessmentDefinition(session.mode).stateStartSequence;
+  return STUDY_ABROAD_STATE_QUESTIONS[stateIndex];
+}
+
+export function showsAdvancedMidpoint(session: AssessmentSession): boolean {
+  return (
+    session.mode === "advanced" &&
+    session.step.kind === "question" &&
+    session.step.sequence === 19
+  );
 }
 
 export function answerStateQuestion(
   session: AssessmentSession,
-  sequence: 25 | 26 | 27 | 28,
+  sequence: number,
   value: string | null,
 ): AssessmentSession {
+  const definition = assessmentDefinition(session.mode);
+  const stateIndex = sequence - definition.stateStartSequence;
   let stateAnswers: StateAnswerDraft = session.stateAnswers;
 
-  if (sequence === 25 && isStudyAbroadStage(value)) {
+  if (stateIndex === 0 && isStudyAbroadStage(value)) {
     stateAnswers = { ...stateAnswers, stage: value };
-  } else if (sequence === 26 && isStudyAbroadFocus(value)) {
+  } else if (stateIndex === 1 && isStudyAbroadFocus(value)) {
     stateAnswers = {
       ...stateAnswers,
       primaryFocus: value,
@@ -135,19 +191,19 @@ export function answerStateQuestion(
           : stateAnswers.secondaryFocus,
     };
   } else if (
-    sequence === 27 &&
+    stateIndex === 2 &&
     (value === null ||
       (isStudyAbroadFocus(value) && value !== stateAnswers.primaryFocus))
   ) {
     stateAnswers = { ...stateAnswers, secondaryFocus: value };
-  } else if (sequence === 28 && isStudyAbroadActivityPhase(value)) {
+  } else if (stateIndex === 3 && isStudyAbroadActivityPhase(value)) {
     stateAnswers = { ...stateAnswers, activityPhase: value };
   } else {
     return session;
   }
 
   const updated = { ...session, completion: undefined, stateAnswers };
-  if (sequence < 28) {
+  if (sequence < definition.totalScreenCount) {
     return { ...updated, step: { kind: "question", sequence: sequence + 1 } };
   }
 
@@ -158,13 +214,20 @@ export function answerStateQuestion(
 }
 
 export function goBack(session: AssessmentSession): AssessmentSession {
+  const definition = assessmentDefinition(session.mode);
   if (session.step.kind === "complete") {
-    return { ...session, step: { kind: "question", sequence: 28 } };
+    return {
+      ...session,
+      step: { kind: "question", sequence: definition.totalScreenCount },
+    };
   }
   if (session.step.kind === "state-transition") {
-    return { ...session, step: { kind: "question", sequence: 24 } };
+    return {
+      ...session,
+      step: { kind: "question", sequence: definition.personalityQuestionCount },
+    };
   }
-  if (session.step.sequence === 25) {
+  if (session.step.sequence === definition.stateStartSequence) {
     return { ...session, step: { kind: "state-transition" } };
   }
   if (session.step.sequence > 1) {
@@ -179,7 +242,7 @@ export function goBack(session: AssessmentSession): AssessmentSession {
 export function personalityAnswerList(
   session: AssessmentSession,
 ): readonly AssessmentAnswer[] {
-  return QUICK_V2_ASSESSMENT.personalityQuestionBank.questions.flatMap(
+  return assessmentDefinition(session.mode).personalityQuestionBank.questions.flatMap(
     (question) => {
       const value = session.personalityAnswers[question.id];
       return value ? [{ questionId: question.id, value }] : [];
@@ -188,8 +251,9 @@ export function personalityAnswerList(
 }
 
 export function canCompleteAssessment(session: AssessmentSession): boolean {
+  const { personalityQuestionCount } = assessmentDefinition(session.mode);
   return (
-    personalityAnswerList(session).length === 24 &&
+    personalityAnswerList(session).length === personalityQuestionCount &&
     session.stateAnswers.stage !== undefined &&
     session.stateAnswers.primaryFocus !== undefined &&
     session.stateAnswers.activityPhase !== undefined &&
@@ -203,8 +267,11 @@ export function completeAssessment(
   if (!canCompleteAssessment(session)) return undefined;
 
   const personality = scoreAssessment(
-    QUICK_V2_ASSESSMENT.personalityQuestionBank,
-    { mode: "quick", answers: personalityAnswerList(session) },
+    assessmentDefinition(session.mode).personalityQuestionBank,
+    {
+      mode: session.mode === "advanced" ? "deep" : "quick",
+      answers: personalityAnswerList(session),
+    },
   );
   const studyAbroadState = createStudyAbroadStateSnapshot({
     stage: session.stateAnswers.stage!,

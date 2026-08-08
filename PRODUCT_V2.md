@@ -141,10 +141,11 @@ prompt `Choose a test to discover your study-abroad personality.` /
 control remains fixed as `中文 / EN`.
 
 Quick is the currently implemented 28-screen assessment. Advanced is an
-approved product mode with a 36-question personality bank candidate; its UI
-remains pending, so the Landing communicates that status honestly and does not
-route into a fake assessment. The future 40-screen flow will append the same
-four non-scoring State questions used by Quick. Both modes share the same
+approved product mode with a 36-question personality bank candidate. Its
+40-screen flow is implemented at `mode=advanced` for internal QA and appends the
+same four non-scoring State questions used by Quick. The Landing still presents
+Advanced as coming soon and does not route to it until visual and product review
+is complete. Both modes share the same
 81-type identities, deterministic scorer, and State taxonomy. Existing internal
 `Deep Test` terminology may continue to describe the longer assessment model,
 while the public English Landing label is `Advanced Test` and the public Chinese

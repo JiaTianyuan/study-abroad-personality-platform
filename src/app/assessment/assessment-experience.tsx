@@ -5,7 +5,6 @@ import { useEffect, useRef, useState } from "react";
 
 import { BrandMark } from "../../components/brand-mark";
 import {
-  QUICK_V2_ASSESSMENT,
   type BehavioralChoice,
   type BilingualStateQuestion,
 } from "../../content/assessment";
@@ -13,11 +12,15 @@ import type { StudyAbroadFocus } from "../../domain/study-abroad-state";
 import {
   answerBehavioralQuestion,
   answerStateQuestion,
+  assessmentDefinition,
   continueToStateQuestions,
   createAssessmentSession,
   goBack,
+  showsAdvancedMidpoint,
+  stateQuestionForSequence,
   setAssessmentLocale,
   type AssessmentLocale,
+  type AssessmentMode,
   type AssessmentSession,
 } from "../../features/assessment/flow";
 import { ResultGate } from "./result-gate";
@@ -35,6 +38,7 @@ const interfaceCopy = {
     continue: "Continue to the last 4 questions",
     selected: "Selected",
     primaryChoice: "Your primary focus",
+    midpoint: "You're past the halfway point.",
   },
   zhCN: {
     exit: "退出",
@@ -47,34 +51,76 @@ const interfaceCopy = {
     continue: "继续最后 4 题",
     selected: "已选择",
     primaryChoice: "你的主要关注点",
+    midpoint: "已经过半了。",
   },
 } as const;
 
+type AssessmentFocusTarget = Pick<HTMLHeadingElement, "focus">;
+type AssessmentScrollTarget = Pick<HTMLElement, "scrollIntoView">;
+type AssessmentFrameScheduler = (callback: () => void) => number;
+type AssessmentFrameCanceller = (frameId: number) => void;
+type AssessmentDelayScheduler = (callback: () => void, delay: number) => number;
+
+export function focusAssessmentStep(
+  heading: AssessmentFocusTarget | null,
+  scrollTarget: AssessmentScrollTarget | null,
+  isResultEntry: boolean,
+  scheduleFrame: AssessmentFrameScheduler,
+  cancelFrame: AssessmentFrameCanceller,
+  scheduleDelay: AssessmentDelayScheduler,
+  cancelDelay: AssessmentFrameCanceller,
+): (() => void) | undefined {
+  if (!heading || !scrollTarget) return;
+  if (isResultEntry) {
+    heading.focus({ preventScroll: true });
+    const scrollToTop = () =>
+      scrollTarget.scrollIntoView({
+        behavior: "auto",
+        block: "start",
+        inline: "nearest",
+    });
+    scrollToTop();
+    const firstFrameId = scheduleFrame(() => {
+      scrollToTop();
+    });
+    const delayId = scheduleDelay(scrollToTop, 100);
+    return () => {
+      cancelFrame(firstFrameId);
+      cancelDelay(delayId);
+    };
+  }
+  heading.focus();
+}
+
 function Progress({ session }: Readonly<{ session: AssessmentSession }>) {
   const content = interfaceCopy[session.locale];
+  const definition = assessmentDefinition(session.mode);
   const sequence =
     session.step.kind === "question"
       ? session.step.sequence
       : session.step.kind === "complete"
-        ? 28
-        : 24;
-  const section = sequence <= 24 ? content.personalitySection : content.stateSection;
+      ? definition.totalScreenCount
+        : definition.personalityQuestionCount;
+  const section =
+    sequence <= definition.personalityQuestionCount
+      ? content.personalitySection
+      : content.stateSection;
 
   return (
     <div className="assessment-progress">
       <div className="assessment-progress__meta">
         <span>{section}</span>
-        <strong>{sequence} / 28</strong>
+        <strong>{sequence} / {definition.totalScreenCount}</strong>
       </div>
       <div
         className="assessment-progress__track"
         role="progressbar"
         aria-label={content.progressLabel}
         aria-valuemin={1}
-        aria-valuemax={28}
+        aria-valuemax={definition.totalScreenCount}
         aria-valuenow={sequence}
       >
-        <span style={{ width: `${(sequence / 28) * 100}%` }} />
+        <span style={{ width: `${(sequence / definition.totalScreenCount) * 100}%` }} />
       </div>
     </div>
   );
@@ -133,8 +179,15 @@ function StateQuestion({
 
 export function AssessmentExperience({
   initialLocale,
-}: Readonly<{ initialLocale: AssessmentLocale }>) {
-  const [session, setSession] = useState(() => createAssessmentSession(initialLocale));
+  initialMode = "quick",
+}: Readonly<{
+  initialLocale: AssessmentLocale;
+  initialMode?: AssessmentMode;
+}>) {
+  const [session, setSession] = useState(() =>
+    createAssessmentSession(initialLocale, initialMode),
+  );
+  const shellRef = useRef<HTMLElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const content = interfaceCopy[session.locale];
 
@@ -142,21 +195,39 @@ export function AssessmentExperience({
     session.step.kind === "question" ? `question-${session.step.sequence}` : session.step.kind;
 
   useEffect(() => {
-    headingRef.current?.focus();
-  }, [stepKey]);
+    return focusAssessmentStep(
+      headingRef.current,
+      shellRef.current,
+      session.step.kind === "complete",
+      (callback) => window.requestAnimationFrame(callback),
+      (frameId) => window.cancelAnimationFrame(frameId),
+      (callback, delay) => window.setTimeout(callback, delay),
+      (delayId) => window.clearTimeout(delayId),
+    );
+  }, [stepKey, session.step.kind]);
 
   function selectLocale(locale: AssessmentLocale) {
     setSession((current) => setAssessmentLocale(current, locale));
     document.documentElement.lang = locale === "en" ? "en" : "zh-CN";
   }
 
-  const currentScreen =
+  const definition = assessmentDefinition(session.mode);
+  const currentPersonalityQuestion =
+    session.step.kind === "question" &&
+    session.step.sequence <= definition.personalityQuestionCount
+      ? definition.personalityQuestionBank.questions[session.step.sequence - 1]
+      : undefined;
+  const currentStateQuestion =
     session.step.kind === "question"
-      ? QUICK_V2_ASSESSMENT.screens[session.step.sequence - 1]
+      ? stateQuestionForSequence(session, session.step.sequence)
       : undefined;
 
   return (
-    <main className="assessment-shell" lang={session.locale === "en" ? "en" : "zh-CN"}>
+    <main
+      className="assessment-shell"
+      lang={session.locale === "en" ? "en" : "zh-CN"}
+      ref={shellRef}
+    >
       <header className="assessment-header">
         <Link className="brand" href="/" aria-label="ROAMTYPE home">
           <BrandMark />
@@ -191,7 +262,9 @@ export function AssessmentExperience({
 
         {session.step.kind === "state-transition" ? (
           <section className="assessment-card assessment-transition" aria-labelledby="assessment-heading">
-            <span className="assessment-transition__mark" aria-hidden="true">24</span>
+            <span className="assessment-transition__mark" aria-hidden="true">
+              {definition.personalityQuestionCount}
+            </span>
             <h1 id="assessment-heading" ref={headingRef} tabIndex={-1}>
               {content.transitionTitle}
             </h1>
@@ -214,25 +287,30 @@ export function AssessmentExperience({
           </section>
         ) : null}
 
-        {session.step.kind === "question" && currentScreen?.kind === "personality" ? (
+        {session.step.kind === "question" && currentPersonalityQuestion ? (
           <section className="assessment-card" aria-labelledby="assessment-heading">
             <h1 id="assessment-heading" ref={headingRef} tabIndex={-1}>
-              {currentScreen.question.prompt[session.locale]}
+              {currentPersonalityQuestion.prompt[session.locale]}
             </h1>
-            <div className="binary-answers" role="group" aria-label={currentScreen.question.prompt[session.locale]}>
-              {currentScreen.question.options.map((option) => (
+            {showsAdvancedMidpoint(session) ? (
+              <p className="assessment-midpoint" role="status">
+                {content.midpoint}
+              </p>
+            ) : null}
+            <div className="binary-answers" role="group" aria-label={currentPersonalityQuestion.prompt[session.locale]}>
+              {currentPersonalityQuestion.options.map((option) => (
                 <button
                   type="button"
                   key={option.choice}
                   aria-pressed={
-                    session.personalityAnswers[currentScreen.question.id] ===
+                    session.personalityAnswers[currentPersonalityQuestion.id] ===
                     option.scoreAs
                   }
                   onClick={() =>
                     setSession((current) =>
                       answerBehavioralQuestion(
                         current,
-                        currentScreen.question,
+                        currentPersonalityQuestion,
                         option.choice as BehavioralChoice,
                       ),
                     )
@@ -245,7 +323,7 @@ export function AssessmentExperience({
                 </button>
               ))}
             </div>
-            {currentScreen.sequence > 1 ? (
+            {session.step.sequence > 1 ? (
               <button
                 className="assessment-back"
                 type="button"
@@ -257,17 +335,17 @@ export function AssessmentExperience({
           </section>
         ) : null}
 
-        {session.step.kind === "question" && currentScreen?.kind === "state" ? (
+        {session.step.kind === "question" && currentStateQuestion ? (
           <section className="assessment-card assessment-card--state" aria-labelledby="assessment-heading">
             <h1 id="assessment-heading" ref={headingRef} tabIndex={-1}>
-              {currentScreen.question.prompt[session.locale]}
+              {currentStateQuestion.prompt[session.locale]}
             </h1>
             <StateQuestion
-              question={currentScreen.question}
+              question={currentStateQuestion}
               session={session}
               onAnswer={(value) =>
                 setSession((current) =>
-                  answerStateQuestion(current, currentScreen.sequence, value),
+                  answerStateQuestion(current, current.step.kind === "question" ? current.step.sequence : -1, value),
                 )
               }
             />
