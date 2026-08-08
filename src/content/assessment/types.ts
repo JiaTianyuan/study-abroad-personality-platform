@@ -33,6 +33,28 @@ export type BilingualQuickQuestionBank = QuickBinaryQuestionBank &
     questions: readonly BilingualQuickQuestion[];
   }>;
 
+export type BehavioralChoice = "a" | "b";
+
+export type BilingualBehavioralOption = Readonly<{
+  choice: BehavioralChoice;
+  scoreAs: "yes" | "no";
+  text: LocalizedText;
+}>;
+
+export type BilingualBehavioralQuickQuestion = BilingualQuickQuestion &
+  Readonly<{
+    options: readonly [BilingualBehavioralOption, BilingualBehavioralOption];
+  }>;
+
+export type BilingualBehavioralQuickQuestionBank = Omit<
+  BilingualQuickQuestionBank,
+  "questions"
+> &
+  Readonly<{
+    version: "quick-81-v1-rc.2";
+    questions: readonly BilingualBehavioralQuickQuestion[];
+  }>;
+
 export type StateQuestionKind =
   | "stage"
   | "primary-focus"
@@ -67,8 +89,8 @@ export type QuickV2AssessmentScreen =
   | Readonly<{ kind: "state"; sequence: 25 | 26 | 27 | 28; question: BilingualStateQuestion }>;
 
 export type QuickV2AssessmentComposition = Readonly<{
-  version: "quick-81-v2-candidate.1";
-  personalityQuestionBank: BilingualQuickQuestionBank;
+  version: "quick-81-v2-candidate.2";
+  personalityQuestionBank: BilingualBehavioralQuickQuestionBank;
   stateTaxonomyVersion: "study-abroad-state-v1";
   screens: readonly QuickV2AssessmentScreen[];
 }>;

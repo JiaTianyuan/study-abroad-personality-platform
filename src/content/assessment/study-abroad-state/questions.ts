@@ -22,7 +22,7 @@ const activityPhaseOptions = STUDY_ABROAD_ACTIVITY_PHASE_DEFINITIONS.map(
 
 const noSecondaryFocusOption = Object.freeze({
   value: null,
-  label: { en: "No second focus", zhCN: "没有第二关注点" },
+  label: { en: "No secondary focus", zhCN: "没有第二关注点" },
   description: {
     en: "Nothing else needs to be included right now.",
     zhCN: "目前没有其他需要纳入的关注点。",

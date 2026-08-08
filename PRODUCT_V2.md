@@ -105,9 +105,11 @@ Both modes use the same four-position model, deterministic scoring rules, docume
 - Exactly 24 required questions: six per result position
 - Each dimension compares all three unordered pairs of its three Styles twice in distinct scenarios with reversed direction
 - Every Style participates four times, mapping to Yes twice and No twice
-- Every question presents two behaviors and accepts only `Yes / 是` or `No / 否`
-- Yes selects the first behavior and No selects the second; every answer awards
-  exactly one point to one same-dimension Style
+- The current presentation candidate shows one short prompt and two explicit,
+  equally weighted behavioral options labelled A and B
+- A maps to the existing `yesStyleId` path and B maps to the existing
+  `noStyleId` path; every answer still awards exactly one point to one
+  same-dimension Style
 - Intended completion time of approximately 3–5 minutes
 - Routes into the same fixed 81-result library
 - Produces a compact entertainment result
@@ -226,8 +228,10 @@ For both modes:
 - Use original questions only; copy no MBTI or SBTI questions
 - Compare two reasonable observable behaviors from one dimension in every
   question
-- Show only `Yes / 是` and `No / 否`; the question body states both behaviors
-- Yes means the first behavior and No means the second behavior
+- Keep the two compared behaviors explicit and equally weighted in the active
+  presentation contract
+- Preserve the binary scorer adapter: the first option maps to `yes` and the
+  second option maps to `no`
 - Use fixed, validated direction balance; never reverse meanings at runtime
 - Show no result letters in questions
 - Avoid obviously good or bad answers and easy code-forcing
@@ -243,15 +247,21 @@ The approved breaking scoring-rules version is `binary-scoring-81-v1`. Quick use
 the deterministic Pair and tie rules in `SCORING_SYSTEM_V2.md`. The fixed
 bilingual Quick bank `quick-81-v1-rc.1` has passed structural validation and
 controlled editorial review. Its status is Release Candidate, not final
-production. No formal 36-question Deep bank has been authored. Every formal
+production, and its frozen prompt SHA-256 remains
+`53fdb79b1df1cbe1ee5b9a32d4781f7e0a7a45b3e8753219255269619fb9af57`.
+The separate `quick-81-v1-rc.2` candidate preserves every RC1 scoring field and
+direction while presenting a short scenario plus explicit A/B behavioral
+options. No formal 36-question Deep bank has been authored. Every formal
 question must be fixed, pre-authored, versioned, concise, and never generated or
 paraphrased at runtime. English targets 14–22 words with a hard maximum of 28;
 independently edited Simplified Chinese targets 22–36 characters with a hard
 maximum of 44. At 390px, copy targets two to three lines and has a hard maximum
 of four at the approved default typography.
 
-For the Beta, `quick-81-v2-candidate.1` composes the unchanged 24-question
-`quick-81-v1-rc.1` personality bank with four non-scoring current-state screens.
+For the Beta, `quick-81-v2-candidate.2` composes the 24-question
+`quick-81-v1-rc.2` A/B presentation candidate with four non-scoring
+current-state screens. The original `quick-81-v1-rc.1` bank remains unchanged
+and recoverable as the frozen scoring-copy baseline.
 Those screens record one of three journey stages, primary and optional distinct
 secondary focuses from six fixed categories, and one of four generic activity
 phases. This coarse snapshot personalizes future result content only; it never
@@ -382,6 +392,26 @@ overflow. Phone and future Mini Program presentation are product requirements,
 not secondary adaptations. The website and future Mini Program both default to
 Simplified Chinese and support English.
 
+### Product Rule 31 — Consistent language-switch order
+
+Every shared ROAMTYPE bilingual language control uses the fixed visual order
+`中文 / EN`: Chinese is on the left and English is on the right. The positions
+never swap when the selected language changes. Simplified Chinese remains the
+default locale, and English remains supported across website, assessment,
+future result, paywall, recruiter-facing, and Mini Program interfaces wherever
+this shared switch appears.
+
+### Product Rule 32 — One focus decision per screen
+
+Primary Focus and Secondary Focus are two separate assessment screens. Q26 is
+the required Primary Focus decision. Q27 is the optional Secondary Focus
+decision and includes an explicit none option; it must exclude or clearly
+disable the already-selected Primary Focus. They may not be combined into a
+multi-select interaction or one shared screen. One decision per screen lowers
+cognitive load, clarifies hierarchy, improves mobile interaction, and preserves
+the distinction between primary and secondary attention. The assessment remains
+exactly 28 question screens.
+
 [`DATA_PRIVACY_ANALYTICS_V1.md`](DATA_PRIVACY_ANALYTICS_V1.md) is the canonical
 implementation contract for consented assessment storage, analytics, referral
 attribution, private records, owner access, retention, deletion, and the August
@@ -419,7 +449,7 @@ The public interface must remain simple, spacious, calm, and low-text:
   in the assessment interface.
 - Show only one language at a time.
 - Questionnaire screens prioritize progress, the question, neutral and equally
-  weighted Yes and No controls, and minimal Back/Exit/language navigation.
+  weighted behavioral choices, and minimal Back/Exit/language navigation.
 - Pixel art supports identity and sharing without reducing reading clarity.
 
 The website uses a functional, keyboard-accessible globe-style selector in the
@@ -662,7 +692,7 @@ The final product remains an 81-result system. Internal development and beta may
   prototype and one explicitly illustrative portrait specimen. No questionnaire,
   result library, or production avatar system has been implemented.
 - The framework-independent V2 type-system foundation is the first approved implementation layer.
-- The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-81-v1` as documented in `SCORING_SYSTEM_V2.md`; fixed bilingual Quick bank `quick-81-v1-rc.1` is a validated Release Candidate rather than a final production bank, and no formal 36-question Deep bank has been authored.
+- The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-81-v1` as documented in `SCORING_SYSTEM_V2.md`; fixed bilingual Quick bank `quick-81-v1-rc.1` remains the frozen baseline, `quick-81-v1-rc.2` is the explicit A/B presentation candidate, and no formal 36-question Deep bank has been authored.
 - ROAMTYPE uses the approved field-guide editorial direction on the implemented
   landing prototype; broader page and component implementation has not begun.
 - The website and WeChat Mini Program now share an approved simultaneous August 12 Beta target, but neither platform shell or deployment has been implemented.
@@ -671,7 +701,7 @@ The final product remains an 81-result system. Internal development and beta may
   disclaimer, and future premium entertainment contracts; no production
   81-result or premium-content library has been authored.
 - The platform-neutral Study Abroad State foundation defines three stages, six
-  focuses, four activity phases, and the `quick-81-v2-candidate.1` composition;
+  focuses, four activity phases, and the `quick-81-v2-candidate.2` composition;
   no State-specific result copy or persistence has been implemented.
 - Payment and monetization proposals are not marked complete by this approval.
 

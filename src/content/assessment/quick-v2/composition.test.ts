@@ -13,6 +13,7 @@ import {
 import type { PersonalityTypeCode } from "../../../domain/type-system";
 import type { AssessmentResultCompositionInput } from "../../results";
 import { QUICK_24_QUESTION_BANK } from "../quick-24";
+import { QUICK_24_AB_QUESTION_BANK } from "../quick-24-ab";
 import { STUDY_ABROAD_STATE_QUESTIONS } from "../study-abroad-state";
 import { QUICK_V2_ASSESSMENT, QUICK_V2_ASSESSMENT_VERSION } from ".";
 
@@ -27,9 +28,9 @@ function personalityResponse(pattern: (index: number) => "yes" | "no"): Assessme
 }
 
 describe("Quick V2 assessment composition", () => {
-  it("wraps the frozen Quick RC bank and four ordered non-scoring state questions", () => {
-    expect(QUICK_V2_ASSESSMENT_VERSION).toBe("quick-81-v2-candidate.1");
-    expect(QUICK_V2_ASSESSMENT.personalityQuestionBank).toBe(QUICK_24_QUESTION_BANK);
+  it("wraps the RC2 A/B candidate and four ordered non-scoring state questions", () => {
+    expect(QUICK_V2_ASSESSMENT_VERSION).toBe("quick-81-v2-candidate.2");
+    expect(QUICK_V2_ASSESSMENT.personalityQuestionBank).toBe(QUICK_24_AB_QUESTION_BANK);
     expect(QUICK_V2_ASSESSMENT.screens).toHaveLength(28);
     expect(QUICK_V2_ASSESSMENT.screens.map(({ sequence }) => sequence)).toEqual(
       Array.from({ length: 28 }, (_, index) => index + 1),
@@ -40,7 +41,7 @@ describe("Quick V2 assessment composition", () => {
     personalityScreens.forEach((screen, index) => {
       expect(screen.kind).toBe("personality");
       if (screen.kind === "personality") {
-        expect(screen.question).toBe(QUICK_24_QUESTION_BANK.questions[index]);
+        expect(screen.question).toBe(QUICK_24_AB_QUESTION_BANK.questions[index]);
       }
     });
     expect(stateScreens.map(({ kind }) => kind)).toEqual(Array(4).fill("state"));
@@ -147,14 +148,13 @@ describe("Quick V2 assessment composition", () => {
     }
   });
 
-  it("preserves the frozen Quick RC public prompt SHA-256 baseline", () => {
-    const payload = QUICK_V2_ASSESSMENT.screens.slice(0, 24).map((screen) => {
-      if (screen.kind !== "personality") throw new Error("Expected personality screen.");
+  it("preserves the frozen Quick RC1 public prompt SHA-256 baseline", () => {
+    const payload = QUICK_24_QUESTION_BANK.questions.map((question) => {
       return [
-        screen.question.id,
-        screen.question.sequence,
-        screen.question.prompt.en.normalize("NFC"),
-        screen.question.prompt.zhCN.normalize("NFC"),
+        question.id,
+        question.sequence,
+        question.prompt.en.normalize("NFC"),
+        question.prompt.zhCN.normalize("NFC"),
       ];
     });
     expect(createHash("sha256").update(JSON.stringify(payload)).digest("hex")).toBe(

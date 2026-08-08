@@ -20,6 +20,13 @@ fixed versioned content and are never generated at runtime. No formal
 36-question Deep bank has been authored. Scoring tests continue to use
 programmatic fixtures where user-facing content is not under test.
 
+`quick-81-v1-rc.2` is a separate user-facing copy candidate. It preserves every
+RC1 question ID, dimension, Style Pair, direction, discrimination flag, and
+tie-break field, but presents each comparison as a short prompt plus explicit A
+and B behavioral options. Its adapter maps A to the existing `yes` path and B
+to the existing `no` path. RC1 remains unchanged and recoverable; RC2 does not
+change this scoring specification.
+
 ## Type-code contract
 
 The four positions and canonical Style order are:
@@ -40,11 +47,12 @@ Every formal question is pre-authored, reviewed, fixed within a versioned bank,
 and selected by stable content key. Question wording is never generated,
 paraphrased, or direction-swapped at runtime.
 
-Each localized question must:
+Each localized comparison must:
 
 - present one concrete scenario and one same-dimension comparison;
 - use plain international English and independently edited Simplified Chinese;
-- make `Yes` naturally select the first behavior and `No` the second;
+- make the first and second behaviors explicit, neutral, and independently
+  readable in the active presentation;
 - keep both behaviors plausible and free from moral or ability ranking;
 - avoid psychological jargon, identity labels, absolutes, double negatives,
   translation-resistant idioms, and unnecessary background sentences.

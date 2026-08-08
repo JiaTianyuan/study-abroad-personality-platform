@@ -4,6 +4,11 @@ export {
   QUICK_24_QUESTION_BANK,
 } from "./quick-24";
 export {
+  binaryValueForBehavioralChoice,
+  QUICK_24_AB_BANK_VERSION,
+  QUICK_24_AB_QUESTION_BANK,
+} from "./quick-24-ab";
+export {
   QUICK_V2_ASSESSMENT,
   QUICK_V2_ASSESSMENT_VERSION,
 } from "./quick-v2";
@@ -12,6 +17,10 @@ export type {
   AssessmentContentStatus,
   BilingualQuickQuestion,
   BilingualQuickQuestionBank,
+  BehavioralChoice,
+  BilingualBehavioralOption,
+  BilingualBehavioralQuickQuestion,
+  BilingualBehavioralQuickQuestionBank,
   QuickQuestionContextKey,
   BilingualStateQuestion,
   BilingualStateQuestionOption,

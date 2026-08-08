@@ -10,6 +10,7 @@ import {
 } from "../../../domain/study-abroad-state";
 import { STYLE_IDS_BY_DIMENSION } from "../../../domain/type-system";
 import { QUICK_24_QUESTION_BANK } from "../../assessment/quick-24";
+import { QUICK_24_AB_QUESTION_BANK } from "../../assessment/quick-24-ab";
 import { QUICK_V2_ASSESSMENT } from "../../assessment/quick-v2";
 import {
   getPublicStateTeaser,
@@ -135,9 +136,9 @@ describe("Study Abroad State result content", () => {
     getLockedStateReveal("post-abroad", "language-communication");
     getStatePhaseTitle("in-abroad", "academics-coursework", "active");
     expect(scoreAssessment(QUICK_24_QUESTION_BANK, response)).toEqual(before);
-    expect(QUICK_V2_ASSESSMENT.version).toBe("quick-81-v2-candidate.1");
+    expect(QUICK_V2_ASSESSMENT.version).toBe("quick-81-v2-candidate.2");
     expect(QUICK_V2_ASSESSMENT.screens).toHaveLength(28);
-    expect(QUICK_V2_ASSESSMENT.personalityQuestionBank).toBe(QUICK_24_QUESTION_BANK);
+    expect(QUICK_V2_ASSESSMENT.personalityQuestionBank).toBe(QUICK_24_AB_QUESTION_BANK);
   });
 
   it("does not introduce a type-system dependency on State content", () => {

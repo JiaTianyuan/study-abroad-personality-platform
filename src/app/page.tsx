@@ -1,7 +1,11 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
+
+import { BrandMark } from "../components/brand-mark";
+import { assessmentHref } from "../features/assessment/flow";
 
 const copy = {
   en: {
@@ -54,16 +58,6 @@ const chineseHeroLines = [
   "“默认设置”改了？",
 ] as const;
 
-function BrandMark() {
-  return (
-    <svg className="brand__mark" viewBox="0 0 42 42" aria-hidden="true">
-      <path d="M7 31V11h11v9h8V8h9v23H24v-8h-8v8H7Z" />
-      <circle cx="11.5" cy="15" r="2.2" />
-      <circle cx="30.5" cy="27" r="2.2" />
-    </svg>
-  );
-}
-
 function PixelMark({ kind }: Readonly<{ kind: (typeof hookMarks)[number] }>) {
   return (
     <span className={`pixel-mark pixel-mark--${kind}`} aria-hidden="true">
@@ -110,7 +104,6 @@ function PortraitPreview({
 
 export default function Home() {
   const [locale, setLocale] = useState<Locale>("zhCN");
-  const [showPlaceholder, setShowPlaceholder] = useState(false);
   const content = copy[locale];
 
   function selectLocale(nextLocale: Locale) {
@@ -128,18 +121,18 @@ export default function Home() {
         <div className="locale-switch" aria-label="Language / 语言">
           <button
             type="button"
-            aria-pressed={locale === "en"}
-            onClick={() => selectLocale("en")}
-          >
-            EN
-          </button>
-          <span aria-hidden="true">/</span>
-          <button
-            type="button"
             aria-pressed={locale === "zhCN"}
             onClick={() => selectLocale("zhCN")}
           >
             中文
+          </button>
+          <span aria-hidden="true">/</span>
+          <button
+            type="button"
+            aria-pressed={locale === "en"}
+            onClick={() => selectLocale("en")}
+          >
+            EN
           </button>
         </div>
       </header>
@@ -158,18 +151,11 @@ export default function Home() {
           <p className="hero__supporting">{content.supporting}</p>
 
           <div className="hero__action">
-            <button
-              className="primary-cta"
-              type="button"
-              onClick={() => setShowPlaceholder(true)}
-            >
+            <Link className="primary-cta" href={assessmentHref(locale)}>
               {content.cta}
               <span aria-hidden="true">↗</span>
-            </button>
+            </Link>
             <p className="hero__metadata">{content.metadata}</p>
-            <p className="sr-only" role="status" aria-live="polite">
-              {showPlaceholder ? content.placeholder : ""}
-            </p>
           </div>
 
           <p className="hero__benefit">{content.benefit}</p>
