@@ -16,9 +16,11 @@ participate in type-code calculation.
 The fixed bilingual Quick Release Candidate is version `quick-81-v1-rc.1`. It
 contains 24 questions that passed structural validation and controlled
 editorial review, but it is not the final production release. Questions are
-fixed versioned content and are never generated at runtime. No formal
-36-question Deep bank has been authored. Scoring tests continue to use
-programmatic fixtures where user-facing content is not under test.
+fixed versioned content and are never generated at runtime. The 36-question
+Advanced candidate bank is version `advanced-81-v1-candidate.1`; it uses the
+existing internal `deep` scoring mode and is authored separately from its
+future UI. Scoring tests continue to use programmatic fixtures where
+user-facing content is not under test.
 
 `quick-81-v1-rc.2` is a separate user-facing copy candidate. It preserves every
 RC1 question ID, dimension, Style Pair, direction, discrimination flag, and

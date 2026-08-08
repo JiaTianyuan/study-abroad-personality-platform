@@ -1,5 +1,7 @@
 import {
   SCORING_RULES_VERSION,
+  type DeepBinaryQuestionBank,
+  type DeepBinaryScoringQuestion,
   type QuickBinaryQuestionBank,
   type QuickBinaryScoringQuestion,
 } from "../../domain/scoring";
@@ -54,6 +56,32 @@ export type BilingualBehavioralQuickQuestionBank = Omit<
     version: "quick-81-v1-rc.2";
     questions: readonly BilingualBehavioralQuickQuestion[];
   }>;
+
+export type AdvancedQuestionContextKey = `advanced-context:${string}`;
+export type AdvancedScenarioScope = "general" | "study-abroad";
+
+export type BilingualBehavioralAdvancedQuestion =
+  DeepBinaryScoringQuestion &
+    Readonly<{
+      sequence: number;
+      contextKey: AdvancedQuestionContextKey;
+      scenarioScope: AdvancedScenarioScope;
+      prompt: LocalizedText;
+      options: readonly [
+        BilingualBehavioralOption,
+        BilingualBehavioralOption,
+      ];
+    }>;
+
+export type BilingualBehavioralAdvancedQuestionBank =
+  DeepBinaryQuestionBank &
+    Readonly<{
+      version: "advanced-81-v1-candidate.1";
+      status: "production-candidate";
+      typeSystemVersion: typeof TYPE_SYSTEM_VERSION;
+      scoringRulesVersion: typeof SCORING_RULES_VERSION;
+      questions: readonly BilingualBehavioralAdvancedQuestion[];
+    }>;
 
 export type StateQuestionKind =
   | "stage"

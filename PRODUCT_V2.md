@@ -141,11 +141,14 @@ prompt `Choose a test to discover your study-abroad personality.` /
 control remains fixed as `中文 / EN`.
 
 Quick is the currently implemented 28-screen assessment. Advanced is an
-approved product mode whose formal question bank and experience remain pending;
-the Landing communicates that status honestly and does not route into a fake
-assessment. Existing internal `Deep Test` terminology may continue to describe
-the longer assessment model, while the public English Landing label is
-`Advanced Test` and the public Chinese label is `进阶测试`.
+approved product mode with a 36-question personality bank candidate; its UI
+remains pending, so the Landing communicates that status honestly and does not
+route into a fake assessment. The future 40-screen flow will append the same
+four non-scoring State questions used by Quick. Both modes share the same
+81-type identities, deterministic scorer, and State taxonomy. Existing internal
+`Deep Test` terminology may continue to describe the longer assessment model,
+while the public English Landing label is `Advanced Test` and the public Chinese
+label is `进阶测试`.
 
 ## 4. Study-Abroad Stage Compatibility
 
@@ -719,7 +722,7 @@ The final product remains an 81-result system. Internal development and beta may
   prototype and one explicitly illustrative portrait specimen. No questionnaire,
   result library, or production avatar system has been implemented.
 - The framework-independent V2 type-system foundation is the first approved implementation layer.
-- The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-81-v1` as documented in `SCORING_SYSTEM_V2.md`; fixed bilingual Quick bank `quick-81-v1-rc.1` remains the frozen baseline, `quick-81-v1-rc.2` is the explicit A/B presentation candidate, and no formal 36-question Deep bank has been authored.
+- The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-81-v1` as documented in `SCORING_SYSTEM_V2.md`; fixed bilingual Quick bank `quick-81-v1-rc.1` remains the frozen baseline, `quick-81-v1-rc.2` is its explicit A/B presentation candidate, and `advanced-81-v1-candidate.1` is the separate 36-question Advanced bank candidate whose UI is not yet implemented.
 - ROAMTYPE uses the approved field-guide editorial direction on the implemented
   landing prototype; broader page and component implementation has not begun.
 - The website and WeChat Mini Program now share an approved simultaneous August 12 Beta target, but neither platform shell or deployment has been implemented.
