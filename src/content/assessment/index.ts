@@ -21,6 +21,7 @@ export {
 export { STUDY_ABROAD_STATE_QUESTIONS } from "./study-abroad-state";
 export type {
   AssessmentContentStatus,
+  AssessmentScenarioScope,
   AdvancedQuestionContextKey,
   AdvancedScenarioScope,
   BilingualQuickQuestion,

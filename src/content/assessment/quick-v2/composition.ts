@@ -3,7 +3,7 @@ import { QUICK_24_AB_QUESTION_BANK } from "../quick-24-ab";
 import { STUDY_ABROAD_STATE_QUESTIONS } from "../study-abroad-state";
 import type { QuickV2AssessmentComposition } from "../types";
 
-export const QUICK_V2_ASSESSMENT_VERSION = "quick-81-v2-candidate.2" as const;
+export const QUICK_V2_ASSESSMENT_VERSION = "quick-81-v2-candidate.3" as const;
 
 const personalityScreens = QUICK_24_AB_QUESTION_BANK.questions.map((question) =>
   Object.freeze({ kind: "personality" as const, sequence: question.sequence, question }),

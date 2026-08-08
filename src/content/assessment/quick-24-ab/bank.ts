@@ -2,14 +2,16 @@ import type { BinaryAnswerValue } from "../../../domain/scoring";
 import type { LocalizedText } from "../../../domain/type-system";
 import { QUICK_24_QUESTION_BANK } from "../quick-24";
 import type {
+  AssessmentScenarioScope,
   BehavioralChoice,
   BilingualBehavioralQuickQuestion,
   BilingualBehavioralQuickQuestionBank,
 } from "../types";
 
-export const QUICK_24_AB_BANK_VERSION = "quick-81-v1-rc.2" as const;
+export const QUICK_24_AB_BANK_VERSION = "quick-81-v1-rc.3" as const;
 
 type BehavioralCopy = Readonly<{
+  scenarioScope: AssessmentScenarioScope;
   prompt: LocalizedText;
   optionA: LocalizedText;
   optionB: LocalizedText;
@@ -17,135 +19,160 @@ type BehavioralCopy = Readonly<{
 
 const BEHAVIORAL_COPY = [
   {
-    prompt: { en: "With a free hour in a new neighbourhood, how do you begin?", zhCN: "陌生街区里有一小时空闲，你会怎么开始？" },
-    optionA: { en: "Start from one chosen landmark and explore around it.", zhCN: "选定一个地标，围绕它慢慢探索" },
-    optionB: { en: "Sample several streets and see what catches your attention.", zhCN: "先逛几条街，看看哪里更吸引你" },
+    scenarioScope: "study-abroad",
+    prompt: { en: "Your first hour in an unfamiliar neighbourhood is open. What feels useful?", zhCN: "在陌生街区的第一个小时空着，怎么用最顺手？" },
+    optionA: { en: "Pin one reliable landmark, then branch out from there.", zhCN: "先定一个可靠地标，再从那里向外走" },
+    optionB: { en: "Walk a few directions first, then choose where to linger.", zhCN: "先走几个方向，再决定哪里值得多逛" },
   },
   {
-    prompt: { en: "You have an open afternoon for studying. How do you choose what comes first?", zhCN: "下午可以自由学习，你会怎样安排先后？" },
-    optionA: { en: "Choose tasks according to your energy in the moment.", zhCN: "按当下精力选择要做的任务" },
-    optionB: { en: "Follow an order you decided beforehand.", zhCN: "照提前定好的顺序逐项进行" },
+    scenarioScope: "general",
+    prompt: { en: "Three useful tasks could fill your afternoon. How do you begin?", zhCN: "下午有三件都值得做的事，你会怎么开头？" },
+    optionA: { en: "Start with the task that fits your current energy.", zhCN: "先做最符合当下精力的那件" },
+    optionB: { en: "Lock the order around the task with the biggest consequence.", zhCN: "围绕影响最大的那件排定顺序" },
   },
   {
-    prompt: { en: "A group chat has gone quiet. What do you naturally do?", zhCN: "群聊慢下来时，你通常会怎么接？" },
-    optionA: { en: "Introduce a fresh question or topic.", zhCN: "抛出一个新问题或新话题" },
-    optionB: { en: "Respond to the last message and build from there.", zhCN: "回应上一条消息，顺着聊下去" },
+    scenarioScope: "general",
+    prompt: { en: "A group chat has stalled after one unfinished story. What do you send?", zhCN: "群聊停在一个没讲完的故事上，你会发什么？" },
+    optionA: { en: "A specific, slightly unexpected question to restart it.", zhCN: "抛一个具体又有点意外的问题重新开场" },
+    optionB: { en: "A reply that picks up the detail left hanging.", zhCN: "接住刚才悬着的细节继续聊" },
   },
   {
-    prompt: { en: "An optional event description feels vague. What is your next move?", zhCN: "可选活动介绍得有点模糊，你会怎么做？" },
-    optionA: { en: "Choose a different activity that already feels workable.", zhCN: "换一个更容易直接决定的活动" },
-    optionB: { en: "Look more closely at this activity before deciding.", zhCN: "再了解一下这个活动的具体情况" },
+    scenarioScope: "study-abroad",
+    prompt: { en: "Your train changes platforms with no clear reason. What comes first?", zhCN: "列车突然换站台，原因还不清楚，你先做什么？" },
+    optionA: { en: "Take the next workable route while it is available.", zhCN: "趁替代路线还能走，先换过去" },
+    optionB: { en: "Check what changed and which update is reliable.", zhCN: "先确认哪里变了、哪条通知可信" },
   },
   {
-    prompt: { en: "At a casual craft workshop, how do you get started?", zhCN: "参加轻松手作活动时，你会怎么开始？" },
-    optionA: { en: "Use the example card to orient yourself first.", zhCN: "先看看示例卡，找到大致方向" },
-    optionB: { en: "Begin making something and learn through the process.", zhCN: "直接动手，在制作中慢慢了解" },
+    scenarioScope: "study-abroad",
+    prompt: { en: "You need an unfamiliar campus shuttle. How do you get moving?", zhCN: "第一次坐校园接驳车，你会怎么上手？" },
+    optionA: { en: "Check the stops and one reliable instruction before boarding.", zhCN: "先看站点和一条可靠说明再上车" },
+    optionB: { en: "Board the useful direction and learn the system on the ride.", zhCN: "先坐上方向合适的车，路上再摸清" },
   },
   {
-    prompt: { en: "You have a flexible study session ahead. How do you shape it?", zhCN: "一段学习时间可以自由安排，你会怎么组织？" },
-    optionA: { en: "Arrange tasks around your current energy.", zhCN: "根据当下精力安排不同任务" },
-    optionB: { en: "Use a process you can repeat across study sessions.", zhCN: "沿用一套可以反复使用的流程" },
+    scenarioScope: "general",
+    prompt: { en: "A flexible study block has no fixed shape. What keeps it usable?", zhCN: "一段学习时间没有固定安排，什么方式更顺？" },
+    optionA: { en: "Shift formats as your concentration rises and falls.", zhCN: "跟着专注度变化切换任务形式" },
+    optionB: { en: "Use one repeatable setup that removes small decisions.", zhCN: "用一套固定开场省掉小决定" },
   },
   {
-    prompt: { en: "An optional online discussion needs a starting point. What do you suggest?", zhCN: "轻松的线上讨论需要开场，你会提议什么？" },
-    optionA: { en: "Open with a playful question for anyone to pick up.", zhCN: "先抛出一个有趣问题，让大家自由接话" },
-    optionB: { en: "Invite everyone to share one recent discovery in turn.", zhCN: "请大家轮流分享一个最近的新发现" },
+    scenarioScope: "general",
+    prompt: { en: "New classmates say they should meet sometime. How do you respond?", zhCN: "新同学说改天聚一下，你会怎么接？" },
+    optionA: { en: "Send a playful question that reveals what people fancy.", zhCN: "发个轻松问题，看看大家真正想玩什么" },
+    optionB: { en: "Offer a low-pressure time and place people can join.", zhCN: "给出一个低压力的时间地点，方便加入" },
   },
   {
-    prompt: { en: "A non-urgent group chat suddenly gets busy. What helps first?", zhCN: "不用马上回应的群聊突然很热闹，你会先做什么？" },
-    optionA: { en: "Silence notifications briefly and make some room.", zhCN: "先短暂静音，给自己留一点空间" },
-    optionB: { en: "Organize the messages into a clear outline.", zhCN: "先把消息整理出清晰的脉络" },
+    scenarioScope: "study-abroad",
+    prompt: { en: "A non-urgent admin email is unclear late at night. What helps first?", zhCN: "深夜收到一封不紧急但看不懂的行政邮件，你先怎样处理？" },
+    optionA: { en: "Leave it until your head is quieter, then return.", zhCN: "先放到脑子安静时再回来处理" },
+    optionB: { en: "List what is known and what still needs confirming.", zhCN: "先列出已知内容和待确认事项" },
   },
   {
-    prompt: { en: "You arrive at a club fair. How do you choose where to spend time?", zhCN: "到了社团招新现场，你会怎样选择？" },
-    optionA: { en: "Browse several groups before settling on one.", zhCN: "先看看几个社团，再决定停在哪里" },
-    optionB: { en: "Join the first activity that catches your attention.", zhCN: "加入第一个吸引你的现场活动" },
+    scenarioScope: "general",
+    prompt: { en: "At a fair full of unfamiliar clubs, where do you spend your first ten minutes?", zhCN: "活动现场全是陌生社团，前十分钟你会怎么用？" },
+    optionA: { en: "Visit several booths and collect quick impressions.", zhCN: "逛几个摊位，快速收集第一印象" },
+    optionB: { en: "Join one promising activity long enough to feel it properly.", zhCN: "加入一个有兴趣的活动，认真体验一会儿" },
   },
   {
-    prompt: { en: "You are setting up a personal study project. What gives it structure?", zhCN: "开始一个个人学习项目时，你会用什么来组织？" },
-    optionA: { en: "Build the project around a series of milestones.", zhCN: "围绕一个个阶段节点向前推进" },
-    optionB: { en: "Build the project around reusable templates and routines.", zhCN: "围绕可复用的模板和固定流程推进" },
+    scenarioScope: "general",
+    prompt: { en: "A group project is starting from zero. What structure appears first?", zhCN: "小组项目从零开始，你会先搭什么结构？" },
+    optionA: { en: "Milestones that protect the consequential deadline.", zhCN: "围绕关键截止日设几个阶段节点" },
+    optionB: { en: "A shared template that makes repeated work lighter.", zhCN: "做一份共享模板，让重复工作更省力" },
   },
   {
-    prompt: { en: "A casual group discussion is underway. How do you contribute?", zhCN: "轻松的小组讨论正在进行，你会怎样加入？" },
-    optionA: { en: "Pick up a point already raised and develop it.", zhCN: "接住已有观点，再把它往下展开" },
-    optionB: { en: "Suggest a quick round so everyone can share a view.", zhCN: "提议大家轮流说说各自的看法" },
+    scenarioScope: "general",
+    prompt: { en: "A shared-house discussion has several different concerns. How do you join?", zhCN: "合住讨论里大家在意的点都不一样，你会怎么加入？" },
+    optionA: { en: "Respond to concerns as each person reveals them.", zhCN: "随着每个人说出的重点逐一回应" },
+    optionB: { en: "Give everyone a clear turn around the same decision.", zhCN: "让大家围绕同一决定轮流表达" },
   },
   {
-    prompt: { en: "A casual study session starts to feel scattered. What do you do?", zhCN: "轻松学习时思路有些散，你会怎么处理？" },
-    optionA: { en: "Narrow your attention to one part for a while.", zhCN: "把注意力收回到其中一个部分" },
-    optionB: { en: "Switch to a different study approach.", zhCN: "换一种学习方式重新进入状态" },
+    scenarioScope: "general",
+    prompt: { en: "A study meetup loses its shape halfway through. What feels better?", zhCN: "学习碰面进行一半开始散掉，你会怎么救？" },
+    optionA: { en: "Lower the noise and settle on one manageable piece.", zhCN: "先把干扰降下来，收拢到一小块" },
+    optionB: { en: "Offer a different format that could restart momentum.", zhCN: "换一种形式，让事情重新动起来" },
   },
   {
-    prompt: { en: "You are choosing a study spot for a free afternoon. How do you decide?", zhCN: "空闲下午要选学习地点，你会怎么决定？" },
-    optionA: { en: "Try several spots and compare how they feel.", zhCN: "先试几个地方，感受一下再决定" },
-    optionB: { en: "Start with one place that was recommended to you.", zhCN: "从别人推荐的一个地点开始" },
+    scenarioScope: "study-abroad",
+    prompt: { en: "In an unfamiliar supermarket, how do you find your regular route?", zhCN: "第一次逛陌生超市，你会怎么找到固定路线？" },
+    optionA: { en: "Browse a few aisles and compare what each offers.", zhCN: "先逛几条货架，比较各区有什么" },
+    optionB: { en: "Start from a recommended list and build around it.", zhCN: "从一份靠谱清单开始，再慢慢扩展" },
   },
   {
-    prompt: { en: "Several optional errands could fit into your weekend. How do you approach them?", zhCN: "周末有几件可选小事，你会怎样安排？" },
-    optionA: { en: "Choose their order before the day begins.", zhCN: "提前排好先后顺序" },
-    optionB: { en: "Decide on the day according to your energy.", zhCN: "当天根据精力再决定做什么" },
+    scenarioScope: "general",
+    prompt: { en: "Several deadlines share the same week. What guides today's order?", zhCN: "几项DDL挤在同一周，今天先做什么由什么决定？" },
+    optionA: { en: "The sequence around the most consequential deadline.", zhCN: "围绕影响最大的截止日排顺序" },
+    optionB: { en: "The mix of urgency and energy available today.", zhCN: "看今天的紧急度和电量怎么搭配" },
   },
   {
-    prompt: { en: "Someone shares an everyday mishap. How do you respond?", zhCN: "别人说起一件日常小插曲，你会怎么回应？" },
-    optionA: { en: "Respond directly to the point they were making.", zhCN: "回应对方真正想说的重点" },
-    optionB: { en: "Use a little humor to keep the exchange moving.", zhCN: "用一点幽默让交流继续下去" },
+    scenarioScope: "general",
+    prompt: { en: "A friend tells an awkward story and pauses. What do you add?", zhCN: "朋友讲完一件尴尬事停住了，你会接什么？" },
+    optionA: { en: "A response to the detail that seems to matter most.", zhCN: "回应那个看起来最在意的细节" },
+    optionB: { en: "A light angle that helps the conversation breathe.", zhCN: "加一点轻松角度，让对话继续呼吸" },
   },
   {
-    prompt: { en: "A casual plan could take two different forms. How do you move forward?", zhCN: "一项轻松安排有两种形式，你会怎么推进？" },
-    optionA: { en: "Compare the details of both forms before choosing.", zhCN: "先比较两种形式的具体细节" },
-    optionB: { en: "Choose one form and shape the plan around it.", zhCN: "先选一种，再围绕它继续安排" },
+    scenarioScope: "study-abroad",
+    prompt: { en: "A campus app shows two different room numbers. What do you do?", zhCN: "校园App显示两个不同教室，你会怎么处理？" },
+    optionA: { en: "Confirm the source and time attached to each update.", zhCN: "确认两条更新各自的来源和时间" },
+    optionB: { en: "Head to the workable room and adjust if needed.", zhCN: "先去更可行的那个，到了再调整" },
   },
   {
-    prompt: { en: "You arrive at orientation. How do you find your way into it?", zhCN: "到了迎新活动现场，你会怎样进入状态？" },
-    optionA: { en: "Join the first activity and learn as you go.", zhCN: "先加入一个活动，边参与边了解" },
-    optionB: { en: "Read through the schedule and choose from the overview.", zhCN: "先看完整体流程，再从中选择" },
+    scenarioScope: "study-abroad",
+    prompt: { en: "Orientation offers a session you barely understand. How do you enter it?", zhCN: "迎新活动有一场你几乎看不懂的环节，你怎么进去？" },
+    optionA: { en: "Join the session and learn its rules from inside.", zhCN: "先参加，从现场摸清规则" },
+    optionB: { en: "Scan the schedule or ask someone experienced first.", zhCN: "先看流程或问有经验的人" },
   },
   {
-    prompt: { en: "You are practising a new hobby over several days. What keeps it going?", zhCN: "连续几天练习新爱好时，你会怎么持续？" },
-    optionA: { en: "Reuse the same session format each day.", zhCN: "每天沿用同一套练习流程" },
-    optionB: { en: "Vary each session with your energy that day.", zhCN: "根据当天状态改变练习安排" },
+    scenarioScope: "general",
+    prompt: { en: "A recurring household task keeps returning. What keeps it manageable?", zhCN: "一件家务每周都会回来，怎么做最省心？" },
+    optionA: { en: "Use the same tool and sequence each time.", zhCN: "每次用同一套工具和顺序" },
+    optionB: { en: "Resize the task around the week's available energy.", zhCN: "根据这周的电量调整任务大小" },
   },
   {
-    prompt: { en: "A casual welcome gathering is beginning. What opening feels natural?", zhCN: "轻松的欢迎活动刚开始，你会怎样开场？" },
-    optionA: { en: "Suggest a quick round of introductions.", zhCN: "提议大家简单轮流介绍自己" },
-    optionB: { en: "Open with a playful question for the group.", zhCN: "先向大家抛出一个有趣问题" },
+    scenarioScope: "general",
+    prompt: { en: "A welcome gathering is polite but stiff. What do you try first?", zhCN: "欢迎活动很客气，但也有点僵，你会先试什么？" },
+    optionA: { en: "Give people a small shared activity with an easy entry.", zhCN: "给大家一个容易加入的小活动" },
+    optionB: { en: "Offer an unexpected prompt that invites quick replies.", zhCN: "抛个意外但好接的话题" },
   },
   {
-    prompt: { en: "A low-stakes choice is making your thoughts feel crowded. What helps first?", zhCN: "一个小选择让思绪有些拥挤，你会先做什么？" },
-    optionA: { en: "Map out the details you already know.", zhCN: "把已经知道的细节整理出来" },
-    optionB: { en: "Create a quieter moment before engaging with it.", zhCN: "先留出安静片刻，再回来处理" },
+    scenarioScope: "general",
+    prompt: { en: "Feedback on your draft is vague enough to be distracting. What comes first?", zhCN: "草稿反馈模糊得让人分心，你会先怎么做？" },
+    optionA: { en: "Sort the comments and identify the missing information.", zhCN: "整理评论，找出缺的关键信息" },
+    optionB: { en: "Step away briefly so the noise drops before rereading.", zhCN: "先离开一会儿，等杂音降下来再看" },
   },
   {
-    prompt: { en: "It is your first free afternoon in a new area. What do you do?", zhCN: "在新地方迎来第一个空闲下午，你会怎么过？" },
-    optionA: { en: "Choose one nearby place and explore it directly.", zhCN: "选一个附近的地方，直接去探索" },
-    optionB: { en: "Compare several possible destinations before choosing.", zhCN: "先比较几个目的地，再做选择" },
+    scenarioScope: "study-abroad",
+    prompt: { en: "Your first free afternoon in a new city arrives. How do you use it?", zhCN: "新城市的第一个空闲下午来了，你会怎么过？" },
+    optionA: { en: "Pick one nearby place and learn it by being there.", zhCN: "选一个附近地点，到了现场再认识它" },
+    optionB: { en: "Sample a shortlist of areas before committing the afternoon.", zhCN: "先看几个候选区域，再决定把下午给哪里" },
   },
   {
-    prompt: { en: "You are organizing a month of optional reading. What system fits?", zhCN: "安排一个月的自选阅读时，你会用哪种方式？" },
-    optionA: { en: "Use one repeatable system to track the reading.", zhCN: "用一套可复用的系统持续记录" },
-    optionB: { en: "Map the reading into a series of stages.", zhCN: "把阅读内容划成几个阶段推进" },
+    scenarioScope: "general",
+    prompt: { en: "A weekly assignment has many repeated steps. What do you build around it?", zhCN: "每周作业有很多重复步骤，你会围绕什么推进？" },
+    optionA: { en: "A reusable checklist that removes repeated setup.", zhCN: "做一份可复用清单，省掉重复准备" },
+    optionB: { en: "A sequence of stages leading to the due date.", zhCN: "按截止日前的几个阶段往前走" },
   },
   {
-    prompt: { en: "A new club chat is finding its rhythm. How do you join in?", zhCN: "新的社团群聊正在热起来，你会怎样参与？" },
-    optionA: { en: "Invite everyone to share around one topic.", zhCN: "邀请大家围绕一个话题分享" },
-    optionB: { en: "Develop a theme that is already emerging.", zhCN: "顺着已经出现的主题继续展开" },
+    scenarioScope: "general",
+    prompt: { en: "Two classmates seem disconnected from the wider group. What do you do?", zhCN: "两位同学和大群有点断线，你会怎么做？" },
+    optionA: { en: "Create a specific study slot that anyone can join.", zhCN: "建一个任何人都能加入的具体学习时段" },
+    optionB: { en: "Reach out from something each person has already shared.", zhCN: "从他们说过的内容出发分别接上" },
   },
   {
-    prompt: { en: "A free-afternoon plan has become scattered. What gets it moving again?", zhCN: "空闲下午的安排有些散乱，你会怎么调整？" },
-    optionA: { en: "Switch to a different approach for the afternoon.", zhCN: "换一种方式重新安排这个下午" },
-    optionB: { en: "Narrow the current plan to one main focus.", zhCN: "把当前安排收拢到一个重点" },
+    scenarioScope: "general",
+    prompt: { en: "A group outing falls apart an hour before meeting. What helps first?", zhCN: "出门前一小时，集体安排突然散了，你先怎么救？" },
+    optionA: { en: "Put forward another workable plan while people are available.", zhCN: "趁大家还在，马上给一个可行替代方案" },
+    optionB: { en: "Pause the thread briefly, then choose once the noise settles.", zhCN: "让群里先停一下，杂音降了再决定" },
   },
 ] as const satisfies readonly BehavioralCopy[];
 
 if (BEHAVIORAL_COPY.length !== QUICK_24_QUESTION_BANK.questions.length) {
-  throw new Error("The RC2 behavioral copy must cover all 24 RC1 questions.");
+  throw new Error("The RC3 behavioral copy must cover all 24 RC1 questions.");
 }
 
 const QUESTIONS = QUICK_24_QUESTION_BANK.questions.map((question, index) => {
   const copy = BEHAVIORAL_COPY[index];
   return Object.freeze({
     ...question,
+    scenarioScope: copy.scenarioScope,
     prompt: Object.freeze(copy.prompt),
     options: Object.freeze([
       Object.freeze({ choice: "a" as const, scoreAs: "yes" as const, text: Object.freeze(copy.optionA) }),

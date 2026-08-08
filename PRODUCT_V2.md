@@ -67,18 +67,16 @@ payment state is not stored in either personality-content record.
 ### Result naming and editorial voice
 
 The 12 Style names remain neutral behavioral labels. The 81 fixed result
-identities use an English-first hybrid archetype system designed for result
-pages and share cards, with independently edited Simplified Chinese versions.
-Names may use light, affectionate study-abroad humor, but must never insult the
-user or imply intelligence, maturity, courage, weakness, status, or social
-value. Occupational or role-based language is permitted only when it does not
-suggest superiority. Prefer concise names without a leading “The,” maintain
-lexical variety across the library, and avoid formulaic combinations of the
-four Style names.
-
-Any example identity names are editorial references, not approved production
-content. Every English name, Chinese name, tagline, analysis, and share-card
-line requires manual bilingual editorial review before release.
+identities use an original viral archetype layer: internet-native,
+study-abroad-aware where useful, lightly exaggerated, memorable, and safe to
+send to a roommate or group chat. Chinese and English are independently native
+and preserve equivalent energy without forced literal translation. Humor comes
+from recognizable behavior, never intelligence, maturity, moral worth,
+protected-class stereotypes, diagnosis, humiliation, or imitation of another
+personality project. `PERSONALITY_IDENTITIES_V1.md` and its restricted candidate
+registry define all 81 final-candidate names, hooks, and internal rationales;
+NWGC is anchored to `人形留学项目经理` / `The Groupchat General`. Full premium
+interpretations remain unauthored and require later bilingual editorial review.
 
 Runtime behavior is:
 
@@ -266,17 +264,19 @@ bilingual Quick bank `quick-81-v1-rc.1` has passed structural validation and
 controlled editorial review. Its status is Release Candidate, not final
 production, and its frozen prompt SHA-256 remains
 `53fdb79b1df1cbe1ee5b9a32d4781f7e0a7a45b3e8753219255269619fb9af57`.
-The separate `quick-81-v1-rc.2` candidate preserves every RC1 scoring field and
-direction while presenting a short scenario plus explicit A/B behavioral
-options. No formal 36-question Deep bank has been authored. Every formal
+The `quick-81-v1-rc.3` candidate preserves every RC1 scoring field and direction
+while refining all 24 explicit A/B scenarios for stronger behavioral
+discrimination, balanced desirability, and mobile readability. The separately
+authored `advanced-81-v1-candidate.2` applies the same standard across 36 richer
+scenarios without changing the scoring model. Every formal
 question must be fixed, pre-authored, versioned, concise, and never generated or
 paraphrased at runtime. English targets 14–22 words with a hard maximum of 28;
 independently edited Simplified Chinese targets 22–36 characters with a hard
 maximum of 44. At 390px, copy targets two to three lines and has a hard maximum
 of four at the approved default typography.
 
-For the Beta, `quick-81-v2-candidate.2` composes the 24-question
-`quick-81-v1-rc.2` A/B presentation candidate with four non-scoring
+For the Beta, `quick-81-v2-candidate.3` composes the 24-question
+`quick-81-v1-rc.3` A/B candidate with four non-scoring
 current-state screens. The original `quick-81-v1-rc.1` bank remains unchanged
 and recoverable as the frozen scoring-copy baseline.
 Those screens record one of three journey stages, primary and optional distinct
@@ -765,18 +765,18 @@ The final product remains an 81-result system. Internal development and beta may
   Advanced questionnaire flows are implemented; no result library or production
   avatar system has been implemented.
 - The framework-independent V2 type-system foundation is the first approved implementation layer.
-- The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-81-v1` as documented in `SCORING_SYSTEM_V2.md`; fixed bilingual Quick bank `quick-81-v1-rc.1` remains the frozen baseline, `quick-81-v1-rc.2` is its explicit A/B presentation candidate, and `advanced-81-v1-candidate.1` is the separate 36-question Advanced bank used by the available 40-screen Advanced flow.
+- The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-81-v1` as documented in `SCORING_SYSTEM_V2.md`; fixed bilingual Quick bank `quick-81-v1-rc.1` remains the frozen baseline, `quick-81-v1-rc.3` is its behavioral-discrimination A/B candidate, and `advanced-81-v1-candidate.2` is the separate 36-question Advanced candidate used by the available 40-screen Advanced flow.
 - ROAMTYPE uses the approved field-guide editorial direction on the implemented
   landing prototype; broader page and component implementation has not begun.
 - Product Rule 40 cancels the WeChat Mini Program roadmap. The responsive Web
   application is the canonical and only production client; final deployment
   and real-browser/device compatibility review remain incomplete.
 - `DATA_PRIVACY_ANALYTICS_V1.md` records the approved anonymous consent, per-answer persistence, partial-session, owner-access, analytics, sharing, referral, retention, and deletion contract; no database or API has been implemented and no database vendor is selected.
-- `src/content/results/` defines the platform-neutral public identity,
-  disclaimer, and future premium entertainment contracts; no production
-  81-result or premium-content library has been authored.
+- `src/content/results/` defines the result contracts and the restricted
+  final-candidate 81-name registry; no premium-content library or production
+  portrait library has been authored.
 - The platform-neutral Study Abroad State foundation defines three stages, six
-  focuses, four activity phases, and the `quick-81-v2-candidate.2` composition;
+  focuses, four activity phases, and the `quick-81-v2-candidate.3` composition;
   no State-specific result copy or persistence has been implemented.
 - Payment and monetization proposals are not marked complete by this approval.
 

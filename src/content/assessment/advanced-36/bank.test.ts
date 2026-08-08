@@ -47,7 +47,7 @@ function responseFor(
 
 describe("Advanced 36 production-candidate question bank", () => {
   it("declares distinct candidate and compatibility versions", () => {
-    expect(ADVANCED_36_BANK_VERSION).toBe("advanced-81-v1-candidate.1");
+    expect(ADVANCED_36_BANK_VERSION).toBe("advanced-81-v1-candidate.2");
     expect(ADVANCED_36_BANK_STATUS).toBe("production-candidate");
     expect(ADVANCED_36_QUESTION_BANK.typeSystemVersion).toBe(TYPE_SYSTEM_VERSION);
     expect(ADVANCED_36_QUESTION_BANK.scoringRulesVersion).toBe(SCORING_RULES_VERSION);

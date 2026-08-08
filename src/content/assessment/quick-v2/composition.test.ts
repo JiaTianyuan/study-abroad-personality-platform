@@ -28,8 +28,8 @@ function personalityResponse(pattern: (index: number) => "yes" | "no"): Assessme
 }
 
 describe("Quick V2 assessment composition", () => {
-  it("wraps the RC2 A/B candidate and four ordered non-scoring state questions", () => {
-    expect(QUICK_V2_ASSESSMENT_VERSION).toBe("quick-81-v2-candidate.2");
+  it("wraps the RC3 A/B candidate and four ordered non-scoring state questions", () => {
+    expect(QUICK_V2_ASSESSMENT_VERSION).toBe("quick-81-v2-candidate.3");
     expect(QUICK_V2_ASSESSMENT.personalityQuestionBank).toBe(QUICK_24_AB_QUESTION_BANK);
     expect(QUICK_V2_ASSESSMENT.screens).toHaveLength(28);
     expect(QUICK_V2_ASSESSMENT.screens.map(({ sequence }) => sequence)).toEqual(

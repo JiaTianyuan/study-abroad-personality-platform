@@ -136,7 +136,7 @@ describe("Study Abroad State result content", () => {
     getLockedStateReveal("post-abroad", "language-communication");
     getStatePhaseTitle("in-abroad", "academics-coursework", "active");
     expect(scoreAssessment(QUICK_24_QUESTION_BANK, response)).toEqual(before);
-    expect(QUICK_V2_ASSESSMENT.version).toBe("quick-81-v2-candidate.2");
+    expect(QUICK_V2_ASSESSMENT.version).toBe("quick-81-v2-candidate.3");
     expect(QUICK_V2_ASSESSMENT.screens).toHaveLength(28);
     expect(QUICK_V2_ASSESSMENT.personalityQuestionBank).toBe(QUICK_24_AB_QUESTION_BANK);
   });

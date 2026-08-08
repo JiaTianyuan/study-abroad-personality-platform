@@ -17,17 +17,18 @@ The fixed bilingual Quick Release Candidate is version `quick-81-v1-rc.1`. It
 contains 24 questions that passed structural validation and controlled
 editorial review, but it is not the final production release. Questions are
 fixed versioned content and are never generated at runtime. The 36-question
-Advanced candidate bank is version `advanced-81-v1-candidate.1`; it uses the
+Advanced candidate bank is version `advanced-81-v1-candidate.2`; it uses the
 existing internal `deep` scoring mode and is authored separately from its
 future UI. Scoring tests continue to use programmatic fixtures where
 user-facing content is not under test.
 
-`quick-81-v1-rc.2` is a separate user-facing copy candidate. It preserves every
+`quick-81-v1-rc.3` is a separate user-facing copy candidate. It preserves every
 RC1 question ID, dimension, Style Pair, direction, discrimination flag, and
 tie-break field, but presents each comparison as a short prompt plus explicit A
 and B behavioral options. Its adapter maps A to the existing `yes` path and B
-to the existing `no` path. RC1 remains unchanged and recoverable; RC2 does not
-change this scoring specification.
+to the existing `no` path. RC1 remains unchanged and recoverable; RC3 and the
+Advanced candidate 2 do not change this scoring specification. Their editorial
+contract is documented in `ASSESSMENT_QUESTION_BANK_V1.md`.
 
 ## Type-code contract
 

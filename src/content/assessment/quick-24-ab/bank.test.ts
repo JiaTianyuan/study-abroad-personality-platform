@@ -2,10 +2,13 @@ import { createHash } from "node:crypto";
 import { describe, expect, it } from "vitest";
 
 import {
+  createStylePairKey,
   scoreAssessment,
+  STYLE_PAIRS_BY_DIMENSION,
   validateQuestionBank,
   type AssessmentResponse,
 } from "../../../domain/scoring";
+import { DIMENSION_ORDER } from "../../../domain/type-system";
 import { QUICK_24_QUESTION_BANK } from "../quick-24";
 import {
   binaryValueForBehavioralChoice,
@@ -42,16 +45,16 @@ function scorePattern(pattern: (index: number) => "yes" | "no") {
 
   return {
     rc1: scoreAssessment(QUICK_24_QUESTION_BANK, response),
-    rc2: scoreAssessment(QUICK_24_AB_QUESTION_BANK, {
+    rc3: scoreAssessment(QUICK_24_AB_QUESTION_BANK, {
       mode: "quick",
       answers: choices,
     }),
   };
 }
 
-describe("Quick 24 A/B presentation candidate", () => {
-  it("creates RC2 separately while preserving the frozen RC1 hash", () => {
-    expect(QUICK_24_AB_BANK_VERSION).toBe("quick-81-v1-rc.2");
+describe("Quick 24 A/B behavioral-discrimination candidate", () => {
+  it("creates RC3 separately while preserving the frozen RC1 hash", () => {
+    expect(QUICK_24_AB_BANK_VERSION).toBe("quick-81-v1-rc.3");
     expect(QUICK_24_QUESTION_BANK.version).toBe("quick-81-v1-rc.1");
     const payload = QUICK_24_QUESTION_BANK.questions.map((question) => [
       question.id,
@@ -110,17 +113,43 @@ describe("Quick 24 A/B presentation candidate", () => {
     }
   });
 
+  it("keeps six questions per dimension and two appearances per pair", () => {
+    for (const dimensionId of DIMENSION_ORDER) {
+      const questions = QUICK_24_AB_QUESTION_BANK.questions.filter(
+        (question) => question.dimensionId === dimensionId,
+      );
+      expect(questions).toHaveLength(6);
+      for (const pair of STYLE_PAIRS_BY_DIMENSION[dimensionId]) {
+        expect(
+          questions.filter(
+            ({ pairKey }) => pairKey === createStylePairKey(dimensionId, pair),
+          ),
+        ).toHaveLength(2);
+      }
+    }
+  });
+
+  it("uses eight study-abroad scenarios and keeps every prompt and option distinct", () => {
+    const questions = QUICK_24_AB_QUESTION_BANK.questions;
+    expect(questions.filter(({ scenarioScope }) => scenarioScope === "study-abroad")).toHaveLength(8);
+    for (const locale of ["en", "zhCN"] as const) {
+      expect(new Set(questions.map(({ prompt }) => prompt[locale]))).toHaveLength(24);
+      expect(new Set(questions.flatMap(({ options }) => options.map(({ text }) => text[locale])))).toHaveLength(48);
+      expect(questions.every(({ options }) => options[0].text[locale] !== options[1].text[locale])).toBe(true);
+    }
+  });
+
   it.each([
     ["all A", () => "yes" as const],
     ["all B", () => "no" as const],
     ["alternating", (index: number) => (index % 2 === 0 ? "yes" as const : "no" as const)],
     ["three-step", (index: number) => (index % 3 === 0 ? "no" as const : "yes" as const)],
   ])("produces identical full scoring evidence for %s", (_, pattern) => {
-    const { rc1, rc2 } = scorePattern(pattern);
-    expect(rc2.typeCode).toBe(rc1.typeCode);
-    expect(rc2.dimensions).toEqual(rc1.dimensions);
-    expect(rc2.qualityFlags).toEqual(rc1.qualityFlags);
-    expect(rc2.scoredQuestionCount).toBe(rc1.scoredQuestionCount);
+    const { rc1, rc3 } = scorePattern(pattern);
+    expect(rc3.typeCode).toBe(rc1.typeCode);
+    expect(rc3.dimensions).toEqual(rc1.dimensions);
+    expect(rc3.qualityFlags).toEqual(rc1.qualityFlags);
+    expect(rc3.scoredQuestionCount).toBe(rc1.scoredQuestionCount);
   });
 
   it("keeps all bilingual prompts and options concise and comparison-free", () => {

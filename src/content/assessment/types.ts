@@ -36,6 +36,7 @@ export type BilingualQuickQuestionBank = QuickBinaryQuestionBank &
   }>;
 
 export type BehavioralChoice = "a" | "b";
+export type AssessmentScenarioScope = "general" | "study-abroad";
 
 export type BilingualBehavioralOption = Readonly<{
   choice: BehavioralChoice;
@@ -45,6 +46,7 @@ export type BilingualBehavioralOption = Readonly<{
 
 export type BilingualBehavioralQuickQuestion = BilingualQuickQuestion &
   Readonly<{
+    scenarioScope: AssessmentScenarioScope;
     options: readonly [BilingualBehavioralOption, BilingualBehavioralOption];
   }>;
 
@@ -53,12 +55,12 @@ export type BilingualBehavioralQuickQuestionBank = Omit<
   "questions"
 > &
   Readonly<{
-    version: "quick-81-v1-rc.2";
+    version: "quick-81-v1-rc.3";
     questions: readonly BilingualBehavioralQuickQuestion[];
   }>;
 
 export type AdvancedQuestionContextKey = `advanced-context:${string}`;
-export type AdvancedScenarioScope = "general" | "study-abroad";
+export type AdvancedScenarioScope = AssessmentScenarioScope;
 
 export type BilingualBehavioralAdvancedQuestion =
   DeepBinaryScoringQuestion &
@@ -76,7 +78,7 @@ export type BilingualBehavioralAdvancedQuestion =
 export type BilingualBehavioralAdvancedQuestionBank =
   DeepBinaryQuestionBank &
     Readonly<{
-      version: "advanced-81-v1-candidate.1";
+      version: "advanced-81-v1-candidate.2";
       status: "production-candidate";
       typeSystemVersion: typeof TYPE_SYSTEM_VERSION;
       scoringRulesVersion: typeof SCORING_RULES_VERSION;
@@ -117,7 +119,7 @@ export type QuickV2AssessmentScreen =
   | Readonly<{ kind: "state"; sequence: 25 | 26 | 27 | 28; question: BilingualStateQuestion }>;
 
 export type QuickV2AssessmentComposition = Readonly<{
-  version: "quick-81-v2-candidate.2";
+  version: "quick-81-v2-candidate.3";
   personalityQuestionBank: BilingualBehavioralQuickQuestionBank;
   stateTaxonomyVersion: "study-abroad-state-v1";
   screens: readonly QuickV2AssessmentScreen[];
