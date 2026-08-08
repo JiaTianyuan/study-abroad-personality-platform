@@ -10,12 +10,14 @@ import {
   assessmentHref,
   canCompleteAssessment,
   completeAssessment,
+  continueToResultGate,
   continueToStateQuestions,
   createAssessmentSession,
   goBack,
   localeFromParam,
   modeFromParam,
   setAssessmentLocale,
+  selectAvatarPresentation,
   type AssessmentSession,
 } from "./flow";
 
@@ -35,7 +37,9 @@ function addRequiredState(initial: AssessmentSession): AssessmentSession {
   session = answerStateQuestion(session, 25, "in-abroad");
   session = answerStateQuestion(session, 26, "academics-coursework");
   session = answerStateQuestion(session, 27, null);
-  return answerStateQuestion(session, 28, "active");
+  session = answerStateQuestion(session, 28, "active");
+  session = selectAvatarPresentation(session, "masculine");
+  return continueToResultGate(session);
 }
 
 describe("Assessment Flow V1", () => {
@@ -108,6 +112,8 @@ describe("Assessment Flow V1", () => {
       "language-communication",
     );
     alternative = answerStateQuestion(alternative, 28, "transitioning");
+    alternative = selectAvatarPresentation(alternative, "feminine");
+    alternative = continueToResultGate(alternative);
 
     expect(alternative.completion?.personality).toEqual(firstCompletion.personality);
     expect(alternative.completion?.studyAbroadState).not.toEqual(
@@ -144,6 +150,25 @@ describe("Assessment Flow V1", () => {
     expect(complete.completion?.studyAbroadState.stateTaxonomyVersion).toBe(
       "study-abroad-state-v1",
     );
+  });
+
+  it("requires an uncounted volatile portrait choice before Result Gate", () => {
+    let session = continueToStateQuestions(answerAllPersonality());
+    session = answerStateQuestion(session, 25, "in-abroad");
+    session = answerStateQuestion(session, 26, "academics-coursework");
+    session = answerStateQuestion(session, 27, null);
+    session = answerStateQuestion(session, 28, "active");
+
+    expect(session.step).toEqual({ kind: "avatar-presentation" });
+    expect(session.avatarPresentation).toBeUndefined();
+    expect(session.completion).toBeUndefined();
+    expect(continueToResultGate(session)).toBe(session);
+
+    const selected = selectAvatarPresentation(session, "feminine");
+    const completed = continueToResultGate(selected);
+    expect(selected.avatarPresentation).toBe("feminine");
+    expect(completed.step).toEqual({ kind: "complete" });
+    expect(completed.completion?.personality).toEqual(completeAssessment(selected)?.personality);
   });
 
   it("keeps protected identity and premium modules out of the completion UI", () => {

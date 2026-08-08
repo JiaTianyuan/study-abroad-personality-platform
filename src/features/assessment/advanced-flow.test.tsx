@@ -16,10 +16,12 @@ import {
   answerStateQuestion,
   assessmentDefinition,
   continueToStateQuestions,
+  continueToResultGate,
   createAssessmentSession,
   goBack,
   personalityAnswerList,
   setAssessmentLocale,
+  selectAvatarPresentation,
   showsAdvancedMidpoint,
   stateQuestionForSequence,
   type AssessmentSession,
@@ -40,7 +42,9 @@ function completeAdvanced(initial: AssessmentSession): AssessmentSession {
   session = answerStateQuestion(session, 37, "in-abroad");
   session = answerStateQuestion(session, 38, "academics-coursework");
   session = answerStateQuestion(session, 39, null);
-  return answerStateQuestion(session, 40, "active");
+  session = answerStateQuestion(session, 40, "active");
+  session = selectAvatarPresentation(session, "feminine");
+  return continueToResultGate(session);
 }
 
 describe("Advanced Assessment Flow V1", () => {
@@ -213,6 +217,17 @@ describe("Advanced Assessment Flow V1", () => {
     expect(isPersonalityTypeCode(direct.typeCode)).toBe(true);
     expect(direct.scoredQuestionCount).toBe(36);
     expect(completed.completion?.studyAbroadState.secondaryFocus).toBeNull();
+  });
+
+  it("places the uncounted portrait presentation after Advanced Q40", () => {
+    let session = continueToStateQuestions(answerAdvancedPersonality());
+    session = answerStateQuestion(session, 37, "in-abroad");
+    session = answerStateQuestion(session, 38, "academics-coursework");
+    session = answerStateQuestion(session, 39, null);
+    session = answerStateQuestion(session, 40, "active");
+    expect(session.step).toEqual({ kind: "avatar-presentation" });
+    expect(session.completion).toBeUndefined();
+    expect(session.avatarPresentation).toBeUndefined();
   });
 
   it("preserves language and completed evidence through the shared Result Gate", () => {

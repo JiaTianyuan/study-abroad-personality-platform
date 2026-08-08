@@ -24,6 +24,7 @@ import {
   type StudyAbroadStage,
   type StudyAbroadStateSnapshot,
 } from "../../domain/study-abroad-state";
+import type { AvatarPresentation } from "../../domain/avatar-presentation";
 
 export type AssessmentLocale = "en" | "zhCN";
 export type AssessmentMode = "quick" | "advanced";
@@ -34,6 +35,7 @@ export type BehavioralAssessmentQuestion =
 export type AssessmentStep =
   | Readonly<{ kind: "question"; sequence: number }>
   | Readonly<{ kind: "state-transition" }>
+  | Readonly<{ kind: "avatar-presentation" }>
   | Readonly<{ kind: "complete" }>;
 
 export type StateAnswerDraft = Readonly<{
@@ -54,6 +56,7 @@ export type AssessmentSession = Readonly<{
   step: AssessmentStep;
   personalityAnswers: Readonly<Partial<Record<QuestionId, BinaryAnswerValue>>>;
   stateAnswers: StateAnswerDraft;
+  avatarPresentation?: AvatarPresentation;
   completion?: AssessmentCompletion;
 }>;
 
@@ -207,10 +210,29 @@ export function answerStateQuestion(
     return { ...updated, step: { kind: "question", sequence: sequence + 1 } };
   }
 
-  const completion = completeAssessment(updated);
-  return completion
-    ? { ...updated, completion, step: { kind: "complete" } }
+  return canCompleteAssessment(updated)
+    ? { ...updated, step: { kind: "avatar-presentation" } }
     : updated;
+}
+
+export function selectAvatarPresentation(
+  session: AssessmentSession,
+  avatarPresentation: AvatarPresentation,
+): AssessmentSession {
+  if (session.step.kind !== "avatar-presentation") return session;
+  return { ...session, avatarPresentation, completion: undefined };
+}
+
+export function continueToResultGate(
+  session: AssessmentSession,
+): AssessmentSession {
+  if (session.step.kind !== "avatar-presentation" || !session.avatarPresentation) {
+    return session;
+  }
+  const completion = completeAssessment(session);
+  return completion
+    ? { ...session, completion, step: { kind: "complete" } }
+    : session;
 }
 
 export function goBack(session: AssessmentSession): AssessmentSession {
@@ -218,6 +240,15 @@ export function goBack(session: AssessmentSession): AssessmentSession {
   if (session.step.kind === "complete") {
     return {
       ...session,
+      completion: undefined,
+      step: { kind: "avatar-presentation" },
+    };
+  }
+  if (session.step.kind === "avatar-presentation") {
+    return {
+      ...session,
+      avatarPresentation: undefined,
+      completion: undefined,
       step: { kind: "question", sequence: definition.totalScreenCount },
     };
   }

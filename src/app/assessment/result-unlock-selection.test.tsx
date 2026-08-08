@@ -62,7 +62,7 @@ describe("Result Unlock Selection UI V1", () => {
     expect(html).toContain(formatRmbFromFen(UNLOCK_OFFERS["advanced-base"].amountFen));
     expect(html).toContain(formatRmbFromFen(UNLOCK_OFFERS["advanced-full"].amountFen));
     expect(html).toContain("拼豆图纸已包含");
-    expect(html).not.toContain('type="checkbox"');
+    expect(html.match(/type="checkbox"/g)).toHaveLength(1);
     expect(html).not.toContain("+ ¥1.00");
   });
 
@@ -87,9 +87,27 @@ describe("Result Unlock Selection UI V1", () => {
     expect(html).toContain("<fieldset");
     expect(html.match(/type="radio"/g)).toHaveLength(2);
     expect(html).toContain('type="checkbox"');
-    expect(html).toContain('type="submit"');
+    expect(html).toContain('type="submit" disabled=""');
     expect(html).toContain('role="status"');
     expect(html).toContain('aria-live="polite"');
+  });
+
+  it("requires an unchecked delivery acknowledgement and links all legal notices", () => {
+    const chinese = renderToStaticMarkup(<ResultUnlockSelection locale="zhCN" mode="quick" />);
+    const english = renderToStaticMarkup(<ResultUnlockSelection locale="en" mode="advanced" />);
+    expect(chinese).toContain("我同意立即开始数字内容交付");
+    expect(chinese).toContain("正常交付后普通无理由退款可能依法受限");
+    expect(chinese).toContain(">用户协议</a>");
+    expect(chinese).toContain('/legal/terms?lang=zh-CN');
+    expect(chinese).toContain('/legal/privacy?lang=zh-CN');
+    expect(chinese).toContain('/legal/digital-content-refund?lang=zh-CN');
+    expect(english).toContain("I agree that digital delivery may begin immediately");
+    expect(english).toContain("subject to applicable law");
+    expect(english).toContain(">User Agreement</a>");
+    expect(english).toContain('/legal/digital-content-refund?lang=en');
+    const acknowledgement = chinese.match(/<input type="checkbox"[^>]*>/g)?.at(-1) ?? "";
+    expect(acknowledgement).not.toContain("checked");
+    expect(chinese).toContain('type="submit" disabled=""');
   });
 
   it("does not import restricted content or grant entitlement from selection", () => {

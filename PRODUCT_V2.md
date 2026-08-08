@@ -780,3 +780,41 @@ Unresolved decisions include:
 - Database and hosting vendor selection
 - Mainland-China deployment and cross-border data approach
 - Future payment, consumer, and physical-product compliance
+
+## 16. Rule 36 — Digital Content Delivery and Refund Acknowledgement
+
+Before any future unlock transaction can proceed, the Result Unlock interface
+must show a concise bilingual notice and require a separate, unchecked
+acknowledgement that immediate digital delivery may begin. Properly delivered
+digital content may not qualify for seven-day no-reason returns, subject to
+applicable law. This acknowledgement never removes statutory remedies,
+including review of duplicate charges, payment without delivery, system
+failure, incorrect amounts, legitimate unauthorized or erroneous transactions,
+or cases required by law or a payment provider. Payment remains disconnected.
+This is a candidate product contract requiring qualified PRC legal and payment-
+provider review before monetization.
+
+## 17. Rule 37 — China-Facing Legal Presentation
+
+The website provides Simplified-Chinese-default, English-supported routes at
+`/legal/terms`, `/legal/privacy`, `/legal/digital-content-refund`, and
+`/legal/minors`. The drafts describe the entertainment-only result boundary,
+deterministic rules without proprietary detail, price and delivery model,
+privacy choices, consumer exceptions, and protections for users under 18 and
+especially children under 14. Real operator name, registration, address, and
+contact information remain a production blocker and must not be invented.
+These pages are candidate drafts, not legal advice, and require qualified legal
+review for the actual operator, payment providers, data flows, and launch
+jurisdictions.
+
+## 18. Rule 38 — Avatar Presentation
+
+After Quick Q28 or Advanced Q40, and before the Result Gate, the client shows
+one uncounted bilingual presentation choice. The canonical domain values are
+exactly `masculine` and `feminine`; there is no neutral value and no default
+selection. This volatile React-session choice changes only the future portrait
+presentation and must never alter personality scoring or Study Abroad State.
+The future production target is 81 personality types × 2 presentations = 162
+portraits and 162 matching perler-bead patterns. No production portrait or
+perler assets are introduced by this rule, and the locked silhouette remains
+generic.

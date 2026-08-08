@@ -238,6 +238,47 @@
   width: min(100%, 28rem);
 }
 
+.assessment-primary-action:disabled {
+  cursor: not-allowed;
+  opacity: 0.42;
+}
+
+.avatar-presentation { max-width: 44rem; }
+
+.avatar-presentation__options {
+  border: 0;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: clamp(1.75rem, 5vh, 3rem) 0 0;
+  padding: 0;
+}
+
+.avatar-presentation__options label {
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid rgba(23, 33, 42, 0.34);
+  cursor: pointer;
+  display: flex;
+  gap: 0.8rem;
+  min-height: 5rem;
+  padding: 1rem 1.15rem;
+}
+
+.avatar-presentation__options label:has(input:checked) {
+  border-color: var(--blue);
+  box-shadow: inset 0 0 0 2px var(--blue);
+}
+
+.avatar-presentation__options input {
+  accent-color: var(--blue);
+  height: 1.2rem;
+  margin: 0;
+  width: 1.2rem;
+}
+
+.avatar-presentation__options span { font-weight: 700; }
+
 .assessment-workspace--result {
   max-width: 68rem;
   padding-top: clamp(1.75rem, 5vh, 3.5rem);
@@ -531,6 +572,13 @@
 .unlock-addon strong { font-size: 0.82rem; line-height: 1.4; }
 .unlock-addon small { font-family: var(--mono); font-size: 0.6rem; text-transform: uppercase; }
 
+.unlock-legal { border-top: 1px dashed var(--rule); margin-top: 1rem; padding-top: 1rem; }
+.unlock-legal > p { font-size: .74rem; line-height: 1.5; margin: 0; max-width: 52rem; opacity: .76; }
+.unlock-legal__links { display: flex; flex-wrap: wrap; gap: .45rem 1rem; padding-top: .6rem; }
+.unlock-legal a { color: var(--ink); text-underline-offset: .18rem; }
+.unlock-acknowledgement { align-items: flex-start; border: 1px solid var(--rule); cursor: pointer; display: flex; font-size: .78rem; gap: .75rem; line-height: 1.5; margin-top: .9rem; min-height: 3.75rem; padding: .8rem; }
+.unlock-acknowledgement input { accent-color: var(--green); flex: 0 0 auto; height: 1.2rem; margin: .1rem 0 0; width: 1.2rem; }
+
 .unlock-selection__action {
   align-items: center;
   display: flex;
@@ -569,6 +617,7 @@
   padding: 0.8rem 1rem;
   width: min(100%, 20rem);
 }
+.unlock-selection__action button:disabled { cursor: not-allowed; opacity: .42; }
 
 .unlock-selection__status {
   color: var(--green);
@@ -606,8 +655,11 @@
 .assessment-primary-action:focus-visible,
 .binary-answers button:focus-visible,
 .state-option:focus-visible,
+.avatar-presentation__options label:has(input:focus-visible),
 .unlock-tier:has(input:focus-visible),
 .unlock-addon:has(input:focus-visible),
+.unlock-acknowledgement:has(input:focus-visible),
+.unlock-legal a:focus-visible,
 .unlock-selection__action button:focus-visible,
 .result-gate__navigation a:focus-visible,
 .result-gate__navigation button:focus-visible {
@@ -634,6 +686,7 @@
   .state-option { gap: 0.75rem; grid-template-columns: auto minmax(0, 1fr); min-height: 4.5rem; }
   .state-option__selected { display: none; }
   .assessment-transition__mark { top: 0; }
+  .avatar-presentation__options { grid-template-columns: 1fr; }
   .result-gate__teaser { grid-template-columns: 1fr; }
   .result-gate__teaser p { border-left: 0; border-top: 1px solid var(--rule); padding: 0.8rem 0 0; }
   .locked-personality { min-height: 21rem; }

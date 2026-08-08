@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useId, useState } from "react";
 
 import {
@@ -40,6 +41,11 @@ const unlockCopy = {
     total: "Selected total",
     action: "Continue to unlock",
     unavailable: "Payment is not connected yet.",
+    legalNotice: "Digital content is intended for immediate delivery after purchase. Once properly delivered, the seven-day no-reason return right may not apply. Statutory remedies remain available.",
+    acknowledgement: "I agree that digital delivery may begin immediately, have read the notice, and understand that ordinary no-reason refunds may be limited after successful delivery, subject to applicable law:",
+    refundLink: "Digital Content Delivery & Refund Notice",
+    terms: "User Agreement",
+    privacy: "Privacy",
   },
   zhCN: {
     eyebrow: "选择解锁内容",
@@ -66,6 +72,11 @@ const unlockCopy = {
     total: "当前合计",
     action: "继续解锁",
     unavailable: "支付功能尚未接入。",
+    legalNotice: "数字内容拟在购买后立即开始交付。正常交付后，可能不适用七日无理由退货；重复扣款、未交付、系统故障、金额错误及法律规定的权利不受影响。",
+    acknowledgement: "我同意立即开始数字内容交付，已阅读说明，并理解正常交付后普通无理由退款可能依法受限：",
+    refundLink: "《数字内容交付与退款说明》",
+    terms: "用户协议",
+    privacy: "隐私政策",
   },
 } as const;
 
@@ -101,6 +112,7 @@ export function ResultUnlockSelection({
   const [tier, setTier] = useState<UnlockTier>("identity");
   const [includeQuickPerler, setIncludeQuickPerler] = useState(false);
   const [showUnavailable, setShowUnavailable] = useState(false);
+  const [deliveryAcknowledged, setDeliveryAcknowledged] = useState(false);
   const groupId = useId();
   const content = unlockCopy[locale];
   const identityOffer =
@@ -112,6 +124,7 @@ export function ResultUnlockSelection({
       ? UNLOCK_OFFERS["quick-full"]
       : UNLOCK_OFFERS["advanced-full"];
   const totalFen = selectedUnlockTotalFen(mode, tier, includeQuickPerler);
+  const legalLang = locale === "en" ? "en" : "zh-CN";
 
   function selectTier(nextTier: UnlockTier) {
     setTier(nextTier);
@@ -199,12 +212,32 @@ export function ResultUnlockSelection({
           </label>
         ) : null}
 
+        <div className="unlock-legal" role="note">
+          <p>{content.legalNotice}</p>
+          <p className="unlock-legal__links">
+            <Link href={`/legal/terms?lang=${legalLang}`} target="_blank">{content.terms}</Link>
+            <Link href={`/legal/privacy?lang=${legalLang}`} target="_blank">{content.privacy}</Link>
+            <Link href={`/legal/digital-content-refund?lang=${legalLang}`} target="_blank">{content.refundLink}</Link>
+          </p>
+          <label className="unlock-acknowledgement">
+            <input
+              type="checkbox"
+              checked={deliveryAcknowledged}
+              onChange={(event) => {
+                setDeliveryAcknowledged(event.currentTarget.checked);
+                setShowUnavailable(false);
+              }}
+            />
+            <span>{content.acknowledgement} <Link href={`/legal/digital-content-refund?lang=${legalLang}`} target="_blank">{content.refundLink}</Link>{locale === "en" ? "." : "。"}</span>
+          </label>
+        </div>
+
         <div className="unlock-selection__action">
           <p>
             <span>{content.total}</span>
             <strong>{formatRmbFromFen(totalFen)}</strong>
           </p>
-          <button type="submit" aria-describedby={`${groupId}-payment-status`}>
+          <button type="submit" disabled={!deliveryAcknowledged} aria-describedby={`${groupId}-payment-status`}>
             {content.action}
             <span aria-hidden="true">→</span>
           </button>

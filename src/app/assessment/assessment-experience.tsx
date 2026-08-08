@@ -9,13 +9,16 @@ import {
   type BilingualStateQuestion,
 } from "../../content/assessment";
 import type { StudyAbroadFocus } from "../../domain/study-abroad-state";
+import type { AvatarPresentation } from "../../domain/avatar-presentation";
 import {
   answerBehavioralQuestion,
   answerStateQuestion,
   assessmentDefinition,
   continueToStateQuestions,
+  continueToResultGate,
   createAssessmentSession,
   goBack,
+  selectAvatarPresentation,
   showsAdvancedMidpoint,
   stateQuestionForSequence,
   setAssessmentLocale,
@@ -39,6 +42,11 @@ const interfaceCopy = {
     selected: "Selected",
     primaryChoice: "Your primary focus",
     midpoint: "You're past the halfway point.",
+    avatarPrompt: "How would you like your personality portrait to be presented?",
+    avatarMasculine: "Masculine portrait",
+    avatarFeminine: "Feminine portrait",
+    avatarSupport: "This only changes your portrait presentation. It does not affect your personality result.",
+    avatarContinue: "Continue to your result",
   },
   zhCN: {
     exit: "退出",
@@ -52,6 +60,11 @@ const interfaceCopy = {
     selected: "已选择",
     primaryChoice: "你的主要关注点",
     midpoint: "已经过半了。",
+    avatarPrompt: "你希望你的人格画像怎么呈现？",
+    avatarMasculine: "男性形象",
+    avatarFeminine: "女性形象",
+    avatarSupport: "只影响画像呈现，不影响人格结果。",
+    avatarContinue: "继续查看结果",
   },
 } as const;
 
@@ -177,6 +190,61 @@ function StateQuestion({
   );
 }
 
+function AvatarPresentationStep({
+  session,
+  headingRef,
+  onSelect,
+  onContinue,
+  onBack,
+}: Readonly<{
+  session: AssessmentSession;
+  headingRef: React.RefObject<HTMLHeadingElement | null>;
+  onSelect: (value: AvatarPresentation) => void;
+  onContinue: () => void;
+  onBack: () => void;
+}>) {
+  const content = interfaceCopy[session.locale];
+  const options: ReadonlyArray<Readonly<{ value: AvatarPresentation; label: string }>> = [
+    { value: "masculine", label: content.avatarMasculine },
+    { value: "feminine", label: content.avatarFeminine },
+  ];
+
+  return (
+    <section className="assessment-card avatar-presentation" aria-labelledby="assessment-heading">
+      <h1 id="assessment-heading" ref={headingRef} tabIndex={-1}>
+        {content.avatarPrompt}
+      </h1>
+      <p id="avatar-presentation-support">{content.avatarSupport}</p>
+      <fieldset className="avatar-presentation__options" aria-describedby="avatar-presentation-support">
+        <legend className="sr-only">{content.avatarPrompt}</legend>
+        {options.map((option) => (
+          <label key={option.value}>
+            <input
+              type="radio"
+              name="avatar-presentation"
+              value={option.value}
+              checked={session.avatarPresentation === option.value}
+              onChange={() => onSelect(option.value)}
+            />
+            <span>{option.label}</span>
+          </label>
+        ))}
+      </fieldset>
+      <button
+        className="assessment-primary-action"
+        type="button"
+        disabled={!session.avatarPresentation}
+        onClick={onContinue}
+      >
+        {content.avatarContinue}<span aria-hidden="true">→</span>
+      </button>
+      <button className="assessment-back" type="button" onClick={onBack}>
+        <span aria-hidden="true">←</span> {content.back}
+      </button>
+    </section>
+  );
+}
+
 export function AssessmentExperience({
   initialLocale,
   initialMode = "quick",
@@ -258,7 +326,9 @@ export function AssessmentExperience({
       <div
         className={`assessment-workspace${session.step.kind === "complete" ? " assessment-workspace--result" : ""}`}
       >
-        {session.step.kind !== "complete" ? <Progress session={session} /> : null}
+        {session.step.kind === "question" || session.step.kind === "state-transition" ? (
+          <Progress session={session} />
+        ) : null}
 
         {session.step.kind === "state-transition" ? (
           <section className="assessment-card assessment-transition" aria-labelledby="assessment-heading">
@@ -357,6 +427,16 @@ export function AssessmentExperience({
               <span aria-hidden="true">←</span> {content.back}
             </button>
           </section>
+        ) : null}
+
+        {session.step.kind === "avatar-presentation" ? (
+          <AvatarPresentationStep
+            session={session}
+            headingRef={headingRef}
+            onSelect={(value) => setSession((current) => selectAvatarPresentation(current, value))}
+            onContinue={() => setSession((current) => continueToResultGate(current))}
+            onBack={() => setSession((current) => goBack(current))}
+          />
         ) : null}
 
         {session.step.kind === "complete" && session.completion ? (
