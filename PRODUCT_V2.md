@@ -317,6 +317,18 @@ portrait is only an illustrative specimen; it is not an approved personality
 identity, result code, or substitute for the eventual reviewed 81-portrait
 library.
 
+### Product Rule 33 — Locked pixel silhouette clarity
+
+The locked Result Gate uses a clearly readable but non-identifying pixel
+silhouette as a preview of the future collectible portrait. It uses a strong
+outer contour, moderately dense pixel blocks, simple interior color and depth
+separation, and a crisp pixel-native shadow. The placeholder remains abstract,
+bead-friendly, and subordinate to the surrounding result hierarchy while
+creating curiosity about the actual full-body portrait.
+
+This rule applies only to the locked placeholder. It does not replace Product
+Rules 28 and 30 for final production personality portraits.
+
 ### Free MVP customization
 
 The MVP includes a small free avatar editor and a complete usable base avatar. Users may preview, apply, and remove a limited free cosmetic set. Cosmetic IDs are stored separately and never alter result content or analysis.

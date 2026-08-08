@@ -20,6 +20,7 @@ import {
   type AssessmentLocale,
   type AssessmentSession,
 } from "../../features/assessment/flow";
+import { ResultGate } from "./result-gate";
 
 const interfaceCopy = {
   en: {
@@ -34,11 +35,6 @@ const interfaceCopy = {
     continue: "Continue to the last 4 questions",
     selected: "Selected",
     primaryChoice: "Your primary focus",
-    completeTitle: "You're done. Your result is ready.",
-    completeBody:
-      "Your personality result and current study-abroad state have been calculated. The reveal comes next.",
-    locked: "Result reveal locked for the next milestone",
-    returnHome: "Return home",
   },
   zhCN: {
     exit: "退出",
@@ -51,10 +47,6 @@ const interfaceCopy = {
     continue: "继续最后 4 题",
     selected: "已选择",
     primaryChoice: "你的主要关注点",
-    completeTitle: "测完了。你的结果已经准备好了。",
-    completeBody: "你的人格结果和当前留学生活状态已经计算完成。揭晓会在下一步到来。",
-    locked: "结果揭晓将在下一里程碑开放",
-    returnHome: "返回首页",
   },
 } as const;
 
@@ -192,8 +184,10 @@ export function AssessmentExperience({
         </div>
       </header>
 
-      <div className="assessment-workspace">
-        <Progress session={session} />
+      <div
+        className={`assessment-workspace${session.step.kind === "complete" ? " assessment-workspace--result" : ""}`}
+      >
+        {session.step.kind !== "complete" ? <Progress session={session} /> : null}
 
         {session.step.kind === "state-transition" ? (
           <section className="assessment-card assessment-transition" aria-labelledby="assessment-heading">
@@ -287,28 +281,13 @@ export function AssessmentExperience({
           </section>
         ) : null}
 
-        {session.step.kind === "complete" ? (
-          <section className="assessment-card assessment-complete" aria-labelledby="assessment-heading">
-            <div className="assessment-complete__lock" aria-hidden="true">
-              <span />
-            </div>
-            <h1 id="assessment-heading" ref={headingRef} tabIndex={-1}>
-              {content.completeTitle}
-            </h1>
-            <p>{content.completeBody}</p>
-            <div className="assessment-complete__notice">
-              <span aria-hidden="true">■</span>
-              {content.locked}
-            </div>
-            <Link className="assessment-home-link" href="/">{content.returnHome}</Link>
-            <button
-              className="assessment-back"
-              type="button"
-              onClick={() => setSession((current) => goBack(current))}
-            >
-              <span aria-hidden="true">←</span> {content.back}
-            </button>
-          </section>
+        {session.step.kind === "complete" && session.completion ? (
+          <ResultGate
+            locale={session.locale}
+            state={session.completion.studyAbroadState}
+            headingRef={headingRef}
+            onBack={() => setSession((current) => goBack(current))}
+          />
         ) : null}
       </div>
     </main>

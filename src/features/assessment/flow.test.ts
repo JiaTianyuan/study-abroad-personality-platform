@@ -159,4 +159,18 @@ describe("Assessment Flow V1", () => {
     expect(english.personalityAnswers).toEqual(session.personalityAnswers);
     expect(english.stateAnswers).toEqual(session.stateAnswers);
   });
+
+  it("switches result-gate language without changing either completed result", () => {
+    const completed = addRequiredState(answerAllPersonality());
+    const english = setAssessmentLocale(completed, "en");
+
+    expect(completed.step).toEqual({ kind: "complete" });
+    expect(english.step).toEqual(completed.step);
+    expect(english.completion?.personality).toEqual(
+      completed.completion?.personality,
+    );
+    expect(english.completion?.studyAbroadState).toEqual(
+      completed.completion?.studyAbroadState,
+    );
+  });
 });
