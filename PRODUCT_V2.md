@@ -228,6 +228,14 @@ Payment controls access only and cannot affect personality scoring or State
 classification. Pricing, unlock tiers, and exact monetization rules remain
 deferred to the payment milestone.
 
+State Result Content is modular and candidate-versioned: 18 Stage × Focus
+teaser/locked-continuation pairs and 72 Stage × Focus × Activity Phase titles.
+An unpaid response exposes only its teaser; locked continuations, phase titles,
+and restricted focus identities must not be shipped to an unpaid client and
+then hidden visually. Personality identity remains independent. Secondary focus
+is reserved for a future short “Background Tab,” not a second full report.
+Long-form State copy remains un-authored.
+
 Deep questions may be indirect, but not deceptive, coercive, or clinically framed. Do not present close scores as unsupported scientific percentages.
 
 ## 9. Pixel Avatars, Customization, and Share Cards

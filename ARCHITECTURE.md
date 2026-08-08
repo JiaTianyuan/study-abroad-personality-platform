@@ -148,6 +148,12 @@ non-scoring State screens follow. State is never passed into personality
 scoring. Future result rendering may consume both outputs, while entitlement
 affects access to content only.
 
+State result content has separate public and restricted module boundaries. The
+public module contains only Stage × Focus teaser hooks. Locked continuations,
+phase titles, and restricted metadata use a separate entry point that unpaid
+client bundles must not import. A future API must omit locked content from
+unpaid responses rather than send it and rely on CSS or client-side hiding.
+
 ## 10. Private administration boundary
 
 Private administration capabilities must be separated from all public product routes and credentials. The architecture must support:
