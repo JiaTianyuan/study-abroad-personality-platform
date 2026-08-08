@@ -1,7 +1,4 @@
-"use client";
-
 import Link from "next/link";
-import { useState } from "react";
 
 import { assessmentHref } from "../features/assessment/flow";
 
@@ -13,30 +10,20 @@ const modeCopy = {
     quick: "Quick Test",
     quickMeta: "28 questions · Available now",
     advanced: "Advanced Test",
-    advancedMeta: "Coming soon",
-    advancedStatus: "Advanced Test is coming soon.",
+    advancedMeta: "40 questions · Available now",
   },
   zhCN: {
     prompt: "选择一个测试你的留学人格吧！",
     quick: "极速测试",
     quickMeta: "28题 · 现在可测",
     advanced: "进阶测试",
-    advancedMeta: "即将开放",
-    advancedStatus: "进阶测试正在准备中。",
+    advancedMeta: "40题 · 现在可测",
   },
 } as const;
-
-export function advancedStatusFor(
-  locale: LandingLocale,
-  hasInteracted: boolean,
-): string {
-  return hasInteracted ? modeCopy[locale].advancedStatus : "";
-}
 
 export function AssessmentModeSelector({
   locale,
 }: Readonly<{ locale: LandingLocale }>) {
-  const [showAdvancedStatus, setShowAdvancedStatus] = useState(false);
   const content = modeCopy[locale];
 
   return (
@@ -50,27 +37,15 @@ export function AssessmentModeSelector({
           <span>{content.quickMeta}</span>
           <span className="mode-choice__arrow" aria-hidden="true">↗</span>
         </Link>
-        <button
+        <Link
           className="mode-choice mode-choice--advanced"
-          type="button"
-          aria-describedby="advanced-mode-availability advanced-mode-status"
-          aria-controls="advanced-mode-status"
-          onClick={() => setShowAdvancedStatus(true)}
+          href={assessmentHref(locale, "advanced")}
         >
           <strong>{content.advanced}</strong>
-          <span id="advanced-mode-availability">{content.advancedMeta}</span>
-          <span className="mode-choice__lock" aria-hidden="true">•••</span>
-        </button>
+          <span>{content.advancedMeta}</span>
+          <span className="mode-choice__arrow" aria-hidden="true">↗</span>
+        </Link>
       </div>
-      <p
-        className="mode-selector__status"
-        id="advanced-mode-status"
-        role="status"
-        aria-live="polite"
-        aria-atomic="true"
-      >
-        {advancedStatusFor(locale, showAdvancedStatus)}
-      </p>
     </section>
   );
 }

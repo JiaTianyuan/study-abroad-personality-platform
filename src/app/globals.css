@@ -192,7 +192,7 @@ h1 {
 }
 
 .mode-choice strong { font-size: 1.02rem; grid-column: 1; }
-.mode-choice > span:not(.mode-choice__arrow, .mode-choice__lock) {
+.mode-choice > span:not(.mode-choice__arrow) {
   font-family: var(--mono);
   font-size: 0.59rem;
   grid-column: 1;
@@ -202,17 +202,7 @@ h1 {
 
 .mode-choice--quick { background: var(--green); color: var(--surface); }
 .mode-choice--advanced { background: var(--surface); color: var(--ink); }
-.mode-choice--advanced > span:not(.mode-choice__lock) { opacity: 0.68; }
 .mode-choice__arrow { font-size: 1.3rem; grid-column: 2; grid-row: 1 / span 2; }
-.mode-choice__lock { color: var(--red); font-family: var(--mono); grid-column: 2; grid-row: 1 / span 2; }
-
-.mode-selector__status {
-  color: var(--green);
-  font-family: var(--mono);
-  font-size: 0.66rem;
-  margin: 0.55rem 0 0;
-  min-height: 1em;
-}
 
 .mode-choice:focus-visible,
 .locale-switch button:focus-visible,
