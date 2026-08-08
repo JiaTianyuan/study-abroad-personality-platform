@@ -1,5 +1,12 @@
 # Monetization and Two-Platform Specification
 
+> **Superseded pricing proposal.** Product Rule 35 in
+> [`ENTITLEMENT_PAYWALL_V1.md`](ENTITLEMENT_PAYWALL_V1.md) is the canonical
+> authority for current Quick/Advanced pricing, packages, entitlement boundaries,
+> result counts, and free Result Gate behavior. Conflicting 256-type, Quick/Deep,
+> 20/50-question, ¥5.99, preview, or package statements below are retained only
+> as historical planning context and must not be implemented.
+
 ## 1. Purpose and status
 
 This document supplements `PRODUCT_V2.md`. It defines proposed pricing, paywall behavior, entitlements, payment architecture, web deployment, and WeChat Mini Program plans.

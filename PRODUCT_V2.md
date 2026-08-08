@@ -284,10 +284,25 @@ secondary focuses from six fixed categories, and one of four generic activity
 phases. This coarse snapshot personalizes future result content only; it never
 changes Style scores, tie-breaks, or the four-letter personality code.
 
-Personality and State result content may later require entitlement to reveal.
-Payment controls access only and cannot affect personality scoring or State
-classification. Pricing, unlock tiers, and exact monetization rules remain
-deferred to the payment milestone.
+### Product Rule 35 — Entitlement and paywall contract
+
+Both Quick and Advanced remain free to complete, and unpaid users receive only
+the approved public Result Gate teaser. Quick personality identity unlock is
+¥2.99; Quick full entertainment result is ¥7.99; its optional perler-pattern
+add-on is exactly ¥1.00, making Quick full plus perler ¥8.99 total. Advanced
+personality identity unlock is ¥4.99; Advanced full entertainment result is
+¥8.99 and includes its perler pattern. All prices are RMB. There is no
+subscription. WeChat Pay and Alipay are the only planned providers, but neither
+is integrated yet.
+
+Entitlement controls content access only and cannot affect personality scoring
+or State classification. The paid identity includes the personality code, name,
+and complete full-body portrait. In future unlocked layout, the personality name
+appears directly below the portrait; code placement remains unfrozen. Locked
+payloads must be withheld at a server-authorized boundary, never shipped and
+concealed with CSS or client state. The full canonical pricing, capability,
+security, sharing, layout, and refund-candidate contract is
+[`ENTITLEMENT_PAYWALL_V1.md`](ENTITLEMENT_PAYWALL_V1.md).
 
 State Result Content is modular and candidate-versioned: 18 Stage × Focus
 teaser/locked-continuation pairs and 72 Stage × Focus × Activity Phase titles.
