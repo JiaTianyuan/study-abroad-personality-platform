@@ -79,6 +79,12 @@ The implementation should maintain these conceptual boundaries:
 - Mini Program navigation, local persistence, networking, and native WeChat sharing;
 - platform-specific presentation and accessibility behavior.
 
+Each platform shell owns its responsive presentation and native interaction
+adapter. Shared content and action priority remain consistent, but shells must
+reflow for phone, tablet, desktop, and Mini Program constraints rather than
+depending on desktop dimensions, hover, precise pointers, or browser-only
+interaction as a critical path. See Product Rule 29 in `PRODUCT_V2.md`.
+
 ### Backend modules
 
 - Assessment session and answer persistence;
@@ -92,7 +98,7 @@ These are ownership boundaries, not a required folder layout or deployment topol
 
 The Website uses Next.js and provides:
 
-- an English-first, Chinese-supported experience;
+- a Simplified-Chinese-default, English-supported experience;
 - a polished international presentation suitable for Canadian and international recruiter review;
 - responsive, accessible web layouts;
 - web-specific routing and locale handling;
@@ -105,7 +111,7 @@ The Website must not contain a separate scoring implementation or connect direct
 
 The WeChat Mini Program provides:
 
-- a Chinese-first, English-supported experience;
+- a Simplified-Chinese-default, English-supported experience;
 - a platform-specific Mini Program UI and navigation shell;
 - platform-specific local queue and retry adapters;
 - a native WeChat sharing adapter;

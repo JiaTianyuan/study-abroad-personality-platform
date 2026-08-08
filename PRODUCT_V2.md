@@ -280,6 +280,33 @@ Use original data-driven pixel art on a logical 64×64 grid. Standard export is 
 
 The four result positions control four separate personality layers. Result and cosmetic layers are separate. All 81 base combinations must be automatically generated and validated, then manually reviewed in a contact sheet. CSS motifs are secondary decoration only.
 
+### Product Rule 28 — Low-pixel, bead-friendly portrait art
+
+Production personality portraits must be deliberately low-pixel but visually
+high quality. Each portrait needs a strong silhouette, large coherent color
+regions, minimal one-pixel noise, minimal micro-detail, and restrained flat
+shading. Gradients and source antialiasing are not allowed. Portraits use a
+limited reusable palette, nearest-neighbor scaling, and an isolated asset with
+no background or environment; transparency is used where appropriate.
+
+The palette must be designed so that a future perler-bead pattern can map its
+colors to common colors sold in the Chinese hobby market. This rule does not
+freeze brand or bead color codes yet. The production goal is consistently
+low-pixel, high-quality, and bead-friendly artwork.
+
+### Product Rule 30 — Full-body, distinct, stereotype-safe portraits
+
+Every production personality portrait is full-body rather than a bust. The 81
+portraits should become visibly collectible and distinct through clothing,
+posture, shoes, bags, carried objects, and accessories. Props should vary and
+remain meaningful instead of accumulating as visual clutter.
+
+Portrait design must not encode or imply moral value, intelligence, wealth,
+race, nationality, medical status, or diagnosis. The current landing-page
+portrait is only an illustrative specimen; it is not an approved personality
+identity, result code, or substitute for the eventual reviewed 81-portrait
+library.
+
 ### Free MVP customization
 
 The MVP includes a small free avatar editor and a complete usable base avatar. Users may preview, apply, and remove a limited free cosmetic set. Cosmetic IDs are stored separately and never alter result content or analysis.
@@ -340,6 +367,21 @@ produce the same result code on both platforms. Platform-specific presentation,
 navigation, local storage, sharing APIs, and accessibility adapters remain in
 separate shells and must not fork the shared product logic.
 
+### Product Rule 29 — Universal responsive presentation
+
+The product must treat phone, tablet, desktop website, and the future WeChat
+Mini Program as first-class presentation targets. Responsive behavior is not a
+desktop layout scaled down: layouts must reflow and reprioritize for the
+available viewport while preserving every important action. Review at roughly
+320, 375–390, 430, 768, 1024, and 1440 CSS pixels.
+
+No critical interaction may depend on hover, a precise mouse pointer, a wide
+viewport, or a browser-only capability without a platform-appropriate fallback.
+Touch targets must remain usable, text readable, and layouts free of horizontal
+overflow. Phone and future Mini Program presentation are product requirements,
+not secondary adaptations. The website and future Mini Program both default to
+Simplified Chinese and support English.
+
 [`DATA_PRIVACY_ANALYTICS_V1.md`](DATA_PRIVACY_ANALYTICS_V1.md) is the canonical
 implementation contract for consented assessment storage, analytics, referral
 attribution, private records, owner access, retention, deletion, and the August
@@ -348,9 +390,9 @@ scoring specification.
 
 ### Website-only
 
-The website is English-first and Simplified-Chinese-supported. Initial routes
+The website defaults to Simplified Chinese and supports English. Initial routes
 are `/en/` and `/zh-CN/`; URL locale is authoritative, and the website default
-and missing-locale fallback are English. A first-party preference may remember
+and missing-locale fallback are Simplified Chinese. A first-party preference may remember
 the last valid locale. The server renders the correct `html lang`, metadata,
 Open Graph result preview, and canonical share URL.
 
@@ -360,7 +402,7 @@ referral code and locale-safe public path data.
 
 ### WeChat Mini Program-only
 
-The WeChat Mini Program is Simplified-Chinese-first and English-supported. It
+The WeChat Mini Program defaults to Simplified Chinese and supports English. It
 uses native Mini Program navigation and sharing capabilities, a share path that
 contains only the opaque referral code, and Chinese-first share copy by default.
 It may generate the same clean result poster through a platform-specific
@@ -562,8 +604,8 @@ No specification or review can guarantee zero legal risk.
 The MVP includes:
 
 - Simultaneous website and WeChat Mini Program August 12 Beta targets
-- English-first, Chinese-supported website presentation
-- Chinese-first, English-supported Mini Program presentation
+- Simplified-Chinese-default, English-supported website presentation
+- Simplified-Chinese-default, English-supported Mini Program presentation
 - Functional locale switching with only one language visible at a time
 - 24-question binary quick test and 36-question binary deep test
 - Deterministic scoring and a fixed library of 81 records
@@ -616,10 +658,13 @@ The final product remains an 81-result system. Internal development and beta may
 - `PRODUCT_PLAN.md` preserves the deprecated eight-profile direction for historical context.
 - `UI_DESIGN_BRIEF.md` targets that former direction and is superseded as a V2 implementation brief.
 - `TYPE_SYSTEM_V2_CANDIDATES.md` preserves the candidate analyses and records the completed type-system review.
-- The repository homepage remains the initial `Hello world!` scaffold; no product page, questionnaire, result library, or avatar system has been implemented.
+- The repository homepage now contains the bilingual ROAMTYPE landing-page V2
+  prototype and one explicitly illustrative portrait specimen. No questionnaire,
+  result library, or production avatar system has been implemented.
 - The framework-independent V2 type-system foundation is the first approved implementation layer.
 - The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-81-v1` as documented in `SCORING_SYSTEM_V2.md`; fixed bilingual Quick bank `quick-81-v1-rc.1` is a validated Release Candidate rather than a final production bank, and no formal 36-question Deep bank has been authored.
-- Direction A — Field Guide Editorial is the active visual direction; page and component implementation have not begun.
+- ROAMTYPE uses the approved field-guide editorial direction on the implemented
+  landing prototype; broader page and component implementation has not begun.
 - The website and WeChat Mini Program now share an approved simultaneous August 12 Beta target, but neither platform shell or deployment has been implemented.
 - `DATA_PRIVACY_ANALYTICS_V1.md` records the approved anonymous consent, per-answer persistence, partial-session, owner-access, analytics, sharing, referral, retention, and deletion contract; no database or API has been implemented and no database vendor is selected.
 - `src/content/results/` defines the platform-neutral public identity,
