@@ -362,6 +362,7 @@ export function AssessmentExperience({
         {session.step.kind === "complete" && session.completion ? (
           <ResultGate
             locale={session.locale}
+            mode={session.mode}
             state={session.completion.studyAbroadState}
             headingRef={headingRef}
             onBack={() => setSession((current) => goBack(current))}

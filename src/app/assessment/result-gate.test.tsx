@@ -19,21 +19,29 @@ const state = createStudyAbroadStateSnapshot({
 
 function render(locale: "en" | "zhCN" = "zhCN"): string {
   return renderToStaticMarkup(
-    <ResultGate locale={locale} state={state} headingRef={createRef()} />,
+    <ResultGate
+      locale={locale}
+      mode="quick"
+      state={state}
+      headingRef={createRef()}
+    />,
   );
 }
 
 describe("Result Gate V1", () => {
-  it("renders the Chinese result-ready gate and deterministic public teaser", () => {
+  it("starts directly with the Chinese deterministic public teaser", () => {
     const html = render();
     const teaser = getPublicStateTeaser(state.stage, state.primaryFocus);
 
-    expect(html).toContain("测完了。你的结果已经准备好了。");
+    expect(html).toContain("你此刻的留学生活");
     expect(html).toContain(teaser.teaserHook.zhCN);
-    expect(html).toContain("人格结果已生成");
+    expect(html).toContain("人格结果已生成，快去解锁吧！");
+    expect(html).not.toContain("测完了。你的结果已经准备好了。");
+    expect(html).not.toContain("先给你看一点。");
+    expect(html).not.toContain("这份密封结果里有什么");
   });
 
-  it("switches copy without changing the selected State teaser record", () => {
+  it("removes the large intro and duplicated summary in both languages", () => {
     const chinese = render("zhCN");
     const english = render("en");
     const teaser = getPublicStateTeaser(state.stage, state.primaryFocus);
@@ -42,6 +50,23 @@ describe("Result Gate V1", () => {
     expect(english).toContain(teaser.teaserHook.en);
     expect(chinese).toContain("81 TYPES");
     expect(english).toContain("81 TYPES");
+    expect(english).toContain("Your life right now");
+    expect(english).toContain(
+      "Your personality result is ready — unlock it to see more.",
+    );
+    expect(english).not.toContain("You're done. Your result is ready.");
+    expect(english).not.toContain("Here's a small preview.");
+    expect(english).not.toContain("Inside your sealed result");
+  });
+
+  it("keeps exactly the teaser, locked silhouette, and unlock product sections", () => {
+    const html = render();
+
+    expect(html.match(/class="result-gate__teaser"/g)).toHaveLength(1);
+    expect(html.match(/class="locked-personality"/g)).toHaveLength(1);
+    expect(html.match(/class="unlock-selection"/g)).toHaveLength(1);
+    expect(html).not.toContain("locked-index");
+    expect(html).not.toContain("locked-state");
   });
 
   it("renders the public hook without its paired restricted continuation", () => {
@@ -54,14 +79,13 @@ describe("Result Gate V1", () => {
     expect(html).not.toContain(restricted.lockedReveal.en);
   });
 
-  it("contains no identity, actual avatar, price, or active payment action", () => {
+  it("contains no identity, actual avatar, or active payment integration", () => {
     const html = render();
 
     expect(html).not.toMatch(/typeCode|personality code|人格代码/i);
     expect(html).not.toMatch(/<img|<picture|<canvas/);
-    expect(html).not.toMatch(/¥|￥|\$\d|\d+\.\d{2}/);
-    expect(html).not.toMatch(/立即支付|buy now|checkout|\bpay\b/i);
-    expect(html).not.toMatch(/<form|data-payment|立即支付|buy now|checkout/i);
+    expect(html).not.toMatch(/支付成功|payment successful|payment complete/i);
+    expect(html).not.toMatch(/data-payment|立即支付|buy now|checkout/i);
   });
 
   it("uses a moderately dense, layered pixel placeholder", () => {
@@ -93,6 +117,7 @@ describe("Result Gate V1", () => {
 
     expect(experience).toContain('session.step.kind === "complete" && session.completion');
     expect(experience).toContain("<ResultGate");
+    expect(experience).toContain("mode={session.mode}");
     expect(experience).toContain("state={session.completion.studyAbroadState}");
     expect(experience).not.toContain("completion.personality");
   });

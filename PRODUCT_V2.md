@@ -304,6 +304,22 @@ concealed with CSS or client state. The full canonical pricing, capability,
 security, sharing, layout, and refund-candidate contract is
 [`ENTITLEMENT_PAYWALL_V1.md`](ENTITLEMENT_PAYWALL_V1.md).
 
+The shared locked Result Gate now includes Result Unlock Selection UI V1 for
+internal QA. Quick presents Identity and Full tiers with an optional, initially
+unselected perler add-on available only with Full. Advanced presents Identity
+and Full tiers, with perler included in Full. Selection is volatile UI state,
+does not create an order or entitlement, and reveals no locked payload. Payment
+providers remain unconnected; the action reports that payment is unavailable.
+
+### Product Rule 39 — Minimal Result Gate
+
+The unpaid Result Gate uses only three primary product sections: the public
+Study Abroad State teaser, the locked abstract personality silhouette, and the
+unlock-selection UI. The former large completion introduction and duplicated
+premium-content summary panel are intentionally removed. This reduces
+redundancy and keeps attention on the sequence teaser → locked identity → unlock
+choice without changing the public/restricted content boundary.
+
 State Result Content is modular and candidate-versioned: 18 Stage × Focus
 teaser/locked-continuation pairs and 72 Stage × Focus × Activity Phase titles.
 An unpaid response exposes only its teaser; locked continuations, phase titles,
