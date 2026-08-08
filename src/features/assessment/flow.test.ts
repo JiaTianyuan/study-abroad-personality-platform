@@ -39,8 +39,12 @@ function addRequiredState(initial: AssessmentSession): AssessmentSession {
 
 describe("Assessment Flow V1", () => {
   it("builds the landing route with the selected language", () => {
-    expect(assessmentHref("zhCN")).toBe("/assessment?lang=zh-CN");
-    expect(assessmentHref("en")).toBe("/assessment?lang=en");
+    expect(assessmentHref("zhCN", "quick")).toBe(
+      "/assessment?mode=quick&lang=zh-CN",
+    );
+    expect(assessmentHref("en", "quick")).toBe(
+      "/assessment?mode=quick&lang=en",
+    );
     expect(localeFromParam("en")).toBe("en");
     expect(localeFromParam(undefined)).toBe("zhCN");
   });

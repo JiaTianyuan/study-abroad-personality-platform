@@ -23,6 +23,7 @@ import {
 } from "../../domain/study-abroad-state";
 
 export type AssessmentLocale = "en" | "zhCN";
+export type ImplementedAssessmentMode = "quick";
 export type AssessmentStep =
   | Readonly<{ kind: "question"; sequence: number }>
   | Readonly<{ kind: "state-transition" }>
@@ -52,8 +53,11 @@ export function localeFromParam(value: string | undefined): AssessmentLocale {
   return value === "en" ? "en" : "zhCN";
 }
 
-export function assessmentHref(locale: AssessmentLocale): string {
-  return `/assessment?lang=${locale === "en" ? "en" : "zh-CN"}`;
+export function assessmentHref(
+  locale: AssessmentLocale,
+  mode: ImplementedAssessmentMode = "quick",
+): string {
+  return `/assessment?mode=${mode}&lang=${locale === "en" ? "en" : "zh-CN"}`;
 }
 
 export function createAssessmentSession(

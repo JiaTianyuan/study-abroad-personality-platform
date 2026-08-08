@@ -24,10 +24,10 @@ not production-final copy, is:
 - Pre-Abroad: `Still comparing futures in 17 tabs?` / `还在十几个标签页里比较不同版本的未来？`
 - In-Abroad: `Deadlines, group chats, and ‘what’s next’ all running at once?` / `DDL、群聊和‘下一步怎么办’同时后台运行？`
 - Post-Abroad: `Came back, but some settings never switched back?` / `人回来了，但有些默认设置好像没切回来？`
-- Primary CTA: `See My Study-Abroad Type` / `看看我的留学人格`
-- Supporting line: `28 questions · Entertainment-first` / `28题 · 娱乐向测试`
+- Assessment-entry prompt: `Choose a test to discover your study-abroad personality.` / `选择一个测试你的留学人格吧！`
+- Assessment modes: `Quick Test` / `极速测试` and `Advanced Test` / `进阶测试`
 
-The landing page keeps one primary CTA, low text density, a mobile-first
+The landing page keeps one primary conversion area, low text density, a mobile-first
 composition, and visible relevance to all three stages. The supporting concept
 is: before you go, while you are there, or after you come back, the assessment
 should feel relevant.
@@ -131,6 +131,21 @@ Both modes use the same four-position model, deterministic scoring rules, docume
 Public wording may say: “More carefully captures your tendencies in situations
 like these.” It must not claim scientific precision, clinical accuracy,
 psychological validity, or guaranteed truth.
+
+### Product Rule 34 — Dual Assessment Entry
+
+The Landing Page visibly presents two assessment modes immediately below the
+prompt `Choose a test to discover your study-abroad personality.` /
+`选择一个测试你的留学人格吧！`: `Quick Test` / `极速测试` and `Advanced Test` /
+`进阶测试`. Simplified Chinese remains the default, and the shared language
+control remains fixed as `中文 / EN`.
+
+Quick is the currently implemented 28-screen assessment. Advanced is an
+approved product mode whose formal question bank and experience remain pending;
+the Landing communicates that status honestly and does not route into a fake
+assessment. Existing internal `Deep Test` terminology may continue to describe
+the longer assessment model, while the public English Landing label is
+`Advanced Test` and the public Chinese label is `进阶测试`.
 
 ## 4. Study-Abroad Stage Compatibility
 

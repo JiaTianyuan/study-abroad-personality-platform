@@ -1,11 +1,10 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useState } from "react";
 
+import { AssessmentModeSelector } from "../components/assessment-mode-selector";
 import { BrandMark } from "../components/brand-mark";
-import { assessmentHref } from "../features/assessment/flow";
 
 const copy = {
   en: {
@@ -19,9 +18,6 @@ const copy = {
       "Deadlines, group chats, and “what’s next” all running at once?",
       "Came back, but some settings never switched back?",
     ],
-    cta: "See My Study-Abroad Type",
-    metadata: "28 questions · Entertainment-first",
-    placeholder: "The assessment is not available yet.",
     stageLabels: ["BEFORE", "ABROAD", "AFTER"],
     stageListLabel: "Study-abroad stages",
     portraitLabel: "Pixel portrait preview",
@@ -38,9 +34,6 @@ const copy = {
       "DDL、群聊和“下一步怎么办”同时后台运行？",
       "人回来了，但有些默认设置好像没切回来？",
     ],
-    cta: "看看我的留学人格",
-    metadata: "28题 · 娱乐向测试",
-    placeholder: "测试暂未开放。",
     stageLabels: ["出发前", "留学中", "回来后"],
     stageListLabel: "留学阶段",
     portraitLabel: "人格像素画预览",
@@ -150,13 +143,7 @@ export default function Home() {
           </h1>
           <p className="hero__supporting">{content.supporting}</p>
 
-          <div className="hero__action">
-            <Link className="primary-cta" href={assessmentHref(locale)}>
-              {content.cta}
-              <span aria-hidden="true">↗</span>
-            </Link>
-            <p className="hero__metadata">{content.metadata}</p>
-          </div>
+          <AssessmentModeSelector locale={locale} />
 
           <p className="hero__benefit">{content.benefit}</p>
 
