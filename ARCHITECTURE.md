@@ -124,6 +124,15 @@ One versioned backend API serves both public clients. It coordinates three conce
 
 The API must validate versioned contracts at its boundaries and reject incompatible or invalid payloads. Server credentials and database access remain private. Public responses expose only the minimum data required by the client.
 
+Future protected material—including locked personality copy, State locked
+continuations, premium entertainment modules, entitlement logic, payment
+verification, complete protected registries, and protected avatar delivery
+where practical—should remain server-side whenever the client does not need it.
+Authenticated and authorized API access, server-side entitlement checks, rate
+limits, anti-bulk-scraping controls, and controlled asset delivery may be added
+in their approved milestones. Production minification and optional obfuscation
+may increase copying effort, but obfuscation is not a security boundary.
+
 Detailed schemas, consent rules, event definitions, retention behavior, and deletion requirements belong to `DATA_PRIVACY_ANALYTICS_V1.md` and are not duplicated here.
 
 ## 9. Assessment persistence and scoring independence
@@ -176,8 +185,53 @@ Privacy and security requirements apply consistently across both platforms:
 - server secrets and database credentials remain server-side;
 - transport encryption, input validation, rate controls, retention, deletion, and audit requirements apply at the appropriate boundaries;
 - public result and share surfaces use privacy-safe projections rather than private assessment records.
+- clients receive only the minimum protected content and assets they are
+  authorized to display; unpaid responses must omit locked fields entirely.
 
 The canonical rules are in `DATA_PRIVACY_ANALYTICS_V1.md`.
+
+The production/commercial source repository is private project infrastructure,
+not a runtime control and not automatically a Co-op portfolio artifact. Any
+future public showcase repository or code sample must be deliberately scoped so
+it excludes proprietary content, payment logic, restricted registries, secrets,
+and private infrastructure.
+
+### Three-layer exposure model
+
+The project uses three conceptual exposure layers:
+
+1. **Public Product:** real users can view the landing page, take the
+   assessment, use the normal deployed experience, and receive only content
+   authorized for their access level. The working deployment itself is product
+   and engineering evidence.
+2. **Recruiter / Engineering Showcase:** a future recruiter-facing route, case
+   study, or sanitized code-sample repository explains implemented architecture
+   and engineering without exposing commercial assets. It may selectively show
+   scoring, State contracts, validation, representative tests, architecture
+   documentation, and sanitized TypeScript modules.
+3. **Private Core:** the complete commercial repository, proprietary result and
+   premium State libraries, complete avatar library where practical, payment
+   verification, entitlement implementation, private backend infrastructure,
+   database configuration and credentials, secrets, sensitive anti-abuse
+   details, and private operational data remain protected.
+
+Selective exposure must exclude paid content, full commercial asset libraries,
+secrets and production credentials, sensitive payment internals, private
+backend/database configuration, user data, and proprietary operational
+information. The rule is: expose engineering evidence, not the entire
+commercial asset base. Do not assume the production repository will ever be
+public.
+
+Protection prioritizes server-side storage of unnecessary client assets,
+minimum authorized payloads, server-side authorization and entitlement checks,
+controlled protected-content delivery, backend-verified payment, and
+appropriate rate limits and anti-bulk-scraping controls. Minification, disabling
+production source maps where appropriate, and optional obfuscation are secondary
+friction measures. Obfuscation is an inconvenience layer, not a security
+boundary. The realistic goal is to prevent easy bulk extraction of the complete
+commercial system and content library, not to promise that visible client
+content is impossible to copy. These controls are future architecture, not
+implemented by this documentation approval.
 
 ## 12. Cross-platform consistency and testing
 

@@ -14,6 +14,24 @@ Recommended tone balance:
 
 Do not use SBTI as the product name or copy any SBTI questions, wording, result names, report structure, artwork, interface, code, or branding. The same originality boundary applies to MBTI and every other personality-test product.
 
+### Candidate landing-page positioning
+
+The first screen must immediately feel relevant before, during, and after
+studying abroad rather than appearing to serve applicants only. Candidate copy,
+not production-final copy, is:
+
+- Hero: `You changed countries. What changed in you?` / `留学这件事，到底把你的哪套“默认设置”改了？`
+- Pre-Abroad: `Still comparing futures in 17 tabs?` / `还在十几个标签页里比较不同版本的未来？`
+- In-Abroad: `Deadlines, group chats, and ‘what’s next’ all running at once?` / `DDL、群聊和‘下一步怎么办’同时后台运行？`
+- Post-Abroad: `Came back, but some settings never switched back?` / `人回来了，但有些默认设置好像没切回来？`
+- Primary CTA: `See My Study-Abroad Type` / `看看我的留学人格`
+- Supporting line: `28 questions · Entertainment-first` / `28题 · 娱乐向测试`
+
+The landing page keeps one primary CTA, low text density, a mobile-first
+composition, and visible relevance to all three stages. The supporting concept
+is: before you go, while you are there, or after you come back, the assessment
+should feel relevant.
+
 ## 2. Fixed Library of 81 Results
 
 The model has exactly four result positions and exactly three possible values per position:
@@ -179,6 +197,22 @@ A future paid or unlocked entertainment result may additionally include:
 
 Both remain entertainment-oriented and non-advisory. Assessment mode and access
 status do not alter the underlying personality type or its fixed identity.
+
+### Natural transition into a future paid unlock
+
+After assessment completion, the product should move naturally from the free
+teaser into a future unlock: the result has already been generated and is
+waiting, while only the first half of one teaser sentence is readable for free.
+The continuation, personality code, personality name, full pixel avatar, full
+State reveal, and premium entertainment content remain locked.
+
+The intended feeling is: “You have already finished the interesting part. Your
+result is waiting.” Avoid aggressive sales language, claims such as “cheap” or
+“best value,” fake scarcity, countdowns, and false discounts. Exact pricing
+remains unresolved. “One-time unlock” and “no subscription” may appear only if
+those commercial rules are approved at the payment milestone. Payment and
+entitlement affect access only; they never affect scoring, personality identity,
+or State classification.
 
 ## 8. Questionnaire and Scoring Principles
 
@@ -415,6 +449,61 @@ does not mark any UI implementation complete.
 - Do not use another product’s trademark in the product name, domain, logo, or marketing
 - Maintain asset, font, icon, and code licence records
 - Conduct trademark and domain checks before public launch
+
+### Repository privacy and proprietary implementation
+
+The production and commercial repository remains private for now. Co-op
+applications do not imply publishing the complete repository. Before applying,
+deliberately choose whether to create a recruiter-safe showcase repository, a
+selectively published code sample, or another controlled technical
+demonstration. Never automatically expose the full commercial repository,
+proprietary content library, payment logic, restricted result content, or
+private infrastructure.
+
+Client-side code must not be described as impossible to copy through “frontend
+encryption.” Valuable implementation or content that does not need to exist on
+the client should remain server-side. Obfuscation is not a security boundary;
+at most, it is an optional inconvenience layer alongside copyright and Terms
+restrictions. Concrete protection mechanisms require later implementation and
+review.
+
+### Protect the product, expose the engineering
+
+Protecting proprietary product and content assets and showing genuine
+engineering ability to recruiters are complementary goals. The commercial
+repository remains private, while a future recruiter-facing experience should
+make the implemented engineering legible without exposing the complete source
+or protected content library.
+
+Recruiters must not have to complete all 28 questions to evaluate the project.
+A future fast path—such as `View Demo Result`, `View Technical Case Study`, or
+`How This Was Built`—should communicate product quality and engineering depth
+within roughly the first minute:
+
+- 0–10 seconds: understand the product;
+- 10–30 seconds: see real interaction or a concise assessment preview;
+- 30–45 seconds: open a representative demo result;
+- 45–60 seconds: see architecture, engineering decisions, tests, and technical
+  evidence.
+
+The exact route or format remains unresolved; candidates include `/recruiter`,
+`/engineering`, `/how-it-was-built`, a technical case study, or a recruiter-safe
+public code-sample repository. Where actually implemented, it should explain
+the deterministic 81-type system, Quick V2 composition, Study Abroad State
+Layer and scoring isolation, versioned assessment and content contracts,
+bilingual and shared-core architecture, automated testing, privacy and
+protected-content boundaries, and performance, accessibility, and deployment
+evidence. Entitlement, backend, payment, and usage evidence may be shown only
+after they genuinely exist; metrics must never be fabricated or frozen into
+permanent marketing copy when they will change.
+
+Future résumé and case-study positioning should present this as a full-stack
+engineered product—not merely an “MBTI website” or “personality quiz”—and should
+emphasize verified implementation: deterministic architecture, separate
+current-state personalization, validation and testing, deployment,
+privacy/security, protected commercial content, and cross-platform shared-core
+design where implemented. MBTI must not be used as the product brand, and final
+résumé claims wait until their underlying features exist.
 
 ### Claims
 
