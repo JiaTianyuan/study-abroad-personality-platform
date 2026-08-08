@@ -108,3 +108,10 @@ The current unpaid Result Gate remains unchanged and continues importing only
 the public teaser boundary. Both Quick and Advanced continue using the same 81
 canonical personality types, `binary-scoring-81-v1`, State taxonomy, and locked
 Result Gate. Entitlement changes access only; it never changes scoring or State.
+
+Product Rule 41 makes `SERVER_RESULT_ENTITLEMENT_V1.md` the canonical transport
+and enforcement design for these capabilities. Future services must recompute
+the canonical result from validated assessment evidence, derive capabilities
+from server-verified entitlement state, return capability-specific payloads,
+and authorize protected portrait/perler delivery. A result-session identifier,
+client selection, or client payment-success claim grants nothing by itself.

@@ -2,7 +2,7 @@
 
 ## 1. Purpose and authority
 
-This document defines the implementation architecture for the Web-only ROAMTYPE product. Product Rule 40 cancels the former simultaneous Website and WeChat Mini Program target. `WEB_PLATFORM_COMPATIBILITY_V1.md` is the compatibility authority.
+This document defines the implementation architecture for the Web-only ROAMTYPE product. Product Rule 40 cancels the former simultaneous Website and WeChat Mini Program target. `WEB_PLATFORM_COMPATIBILITY_V1.md` is the compatibility authority, and `SERVER_RESULT_ENTITLEMENT_V1.md` is the protected result-delivery authority.
 
 The governing documents are, in order:
 
@@ -114,9 +114,10 @@ means opening the normal HTTPS Web product and does not create a second client.
 
 ## 8. Versioned backend API
 
-One versioned backend API serves the Web client. It coordinates three conceptual modules:
+One versioned backend API serves the Web client. It coordinates four conceptual modules:
 
 - **Assessment:** consented session creation, idempotent answer writes, lifecycle updates, and result persistence;
+- **Result Delivery:** server-validated scoring recomputation, opaque result sessions, entitlement-aware payload projection, and protected asset authorization;
 - **Analytics:** consent-aware event ingestion and owner-only aggregate reporting;
 - **Share-Referral:** privacy-safe share records, referral attribution, and acquisition semantics.
 
@@ -147,7 +148,7 @@ The architecture must support:
 
 Raw Yes/No answers may be persistently stored only when anonymous assessment-storage consent has been granted. Analytics consent remains separate.
 
-The scoring engine consumes validated question-bank and answer data and must produce the same result regardless of platform or persistence state. See `SCORING_SYSTEM_V2.md` for scoring rules and `DATA_PRIVACY_ANALYTICS_V1.md` for lifecycle and persistence contracts.
+The scoring engine consumes validated question-bank and answer data and must produce the same result regardless of presentation or persistence state. Production protected-result issuance runs the shared deterministic core on the server after validating submitted completion evidence; a client-produced type code is never trusted. See `SCORING_SYSTEM_V2.md` for scoring rules, `DATA_PRIVACY_ANALYTICS_V1.md` for lifecycle and persistence contracts, and `SERVER_RESULT_ENTITLEMENT_V1.md` for result-session and payload boundaries.
 
 Quick V2 keeps personality and current Study Abroad State as sibling outputs.
 The first 24 screens reuse the frozen Quick RC personality bank; four factual,
@@ -231,15 +232,15 @@ commercial system and content library, not to promise that visible client
 content is impossible to copy. These controls are future architecture, not
 implemented by this documentation approval.
 
-## 12. Cross-platform consistency and testing
+## 12. Web/backend consistency and testing
 
 Given the same question-bank version, result-content version, validated answers, and scoring version, the system must produce the same type code and tie-break trace.
 
 Testing should cover:
 
-- shared domain invariants without requiring either UI framework;
-- contract compatibility between both clients and the backend API;
-- platform-adapter behavior for navigation, persistence queues, locale selection, and sharing;
+- shared domain invariants without requiring the UI framework;
+- contract compatibility between the Web client and backend API;
+- Web-adapter behavior for navigation, persistence queues, locale selection, and sharing;
 - consent enforcement and private/public boundary checks;
 - end-to-end Web assessment, incomplete-session, result, and referral flows.
 

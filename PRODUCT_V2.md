@@ -339,6 +339,19 @@ does not create a Mini Program. `WEB_PLATFORM_COMPATIBILITY_V1.md` defines the
 canonical device, browser, input, accessibility, network, performance, asset-
 delivery, release-matrix, and compatibility-severity contract.
 
+### Product Rule 41 — Server-Side Result Delivery & Entitlement Enforcement
+
+The Web client receives only the minimum result payload authorized for its
+current server-verified entitlement. Production result issuance uses the shared
+deterministic scorer, but the server validates the submitted assessment evidence
+and recomputes the canonical result; it never trusts a client-claimed
+PersonalityTypeCode, entitlement, or payment outcome. Opaque result-session IDs
+identify records but do not grant access. Public, Identity, Full, and Perler
+payloads are structurally separate, and protected portrait/perler references
+are delivered only after authorization. The canonical trust, payload, API,
+asset, privacy, and threat-control contract is
+`SERVER_RESULT_ENTITLEMENT_V1.md`.
+
 Deep questions may be indirect, but not deceptive, coercive, or clinically framed. Do not present close scores as unsupported scientific percentages.
 
 ## 9. Pixel Avatars, Customization, and Share Cards
