@@ -19,9 +19,9 @@ import {
 
 describe("shared platform contracts", () => {
   it("accepts only the approved platforms", () => {
-    expect(PLATFORMS).toEqual(["web", "wechat-mini-program"]);
+    expect(PLATFORMS).toEqual(["web"]);
     expect(isPlatform("web")).toBe(true);
-    expect(isPlatform("wechat-mini-program")).toBe(true);
+    expect(isPlatform("wechat-mini-program")).toBe(false);
     expect(isPlatform("wechat")).toBe(false);
     expect(isPlatform("ios")).toBe(false);
     expect(isPlatform(1)).toBe(false);

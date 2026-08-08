@@ -3,6 +3,9 @@
 > **Deprecated product direction:** This document preserves the original
 > eight-profile Version 1 plan for historical context. The approved V2 type-system
 > decisions are recorded in `PRODUCT_V2.md` and supersede its profile count,
+> and Product Rule 40 cancels every WeChat Mini Program plan below. Mini Program
+> references are superseded history and must not be implemented; the canonical
+> production client is Web only. See `WEB_PLATFORM_COMPATIBILITY_V1.md`.
 > assessment model, and positioning. Unapproved deployment, payment, and future
 > platform plans remain proposals.
 

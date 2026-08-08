@@ -2,7 +2,7 @@
 
 ## 1. Purpose and authority
 
-This document defines the implementation architecture for the simultaneous Website and WeChat Mini Program Beta targeted for August 12. It translates approved product, scoring, data, privacy, and analytics decisions into clear platform boundaries without selecting infrastructure vendors or duplicating canonical contracts.
+This document defines the implementation architecture for the Web-only ROAMTYPE product. Product Rule 40 cancels the former simultaneous Website and WeChat Mini Program target. `WEB_PLATFORM_COMPATIBILITY_V1.md` is the compatibility authority.
 
 The governing documents are, in order:
 
@@ -17,8 +17,8 @@ If this document conflicts with a higher authority, the higher authority takes p
 
 The architecture must:
 
-- support a simultaneous Website and WeChat Mini Program Beta;
-- keep one shared TypeScript domain and contract layer across both platforms;
+- support one responsive Web production client;
+- keep one framework-independent TypeScript domain and contract layer;
 - produce identical deterministic results from identical versioned inputs;
 - keep public clients separated from the private database;
 - support consented per-answer persistence and incomplete sessions;
@@ -31,7 +31,7 @@ The Beta architecture is intentionally minimal. It should establish durable shar
 ## 3. Approved Beta topology
 
 ```text
-Website / WeChat Mini Program
+ROAMTYPE Web
               ↓
       Versioned backend API
               ↓
@@ -40,11 +40,11 @@ Assessment / Analytics / Share-Referral modules
       Private relational database
 ```
 
-Both public clients use the same versioned backend contracts. They must never connect directly to the private relational database or receive database credentials. Database vendor selection is outside this document.
+The Web client uses versioned backend contracts. It must never connect directly to the private relational database or receive database credentials. Database vendor selection is outside this document.
 
-## 4. Shared cross-platform core
+## 4. Shared Web/backend core
 
-The Website and WeChat Mini Program must share the following authoritative TypeScript contracts and logic:
+The Web client and future backend services share the following authoritative TypeScript contracts and logic:
 
 - the four-dimension, 81-type `v3.0.0` type system;
 - the deterministic binary scoring engine;
@@ -57,7 +57,7 @@ The Website and WeChat Mini Program must share the following authoritative TypeS
 - versioned backend API contracts;
 - private database contracts.
 
-Shared domain code must remain independent of React, Next.js, WeChat APIs, browser APIs, database SDKs, and UI state libraries. Platform shells may adapt shared contracts to platform-specific navigation, storage, networking, and sharing APIs, but must not create independent scoring, question, result, analytics, consent, or referral systems.
+Shared domain code must remain independent of React, Next.js, browser APIs, payment-provider APIs, database SDKs, and UI state libraries. Web adapters may connect shared contracts to routing, storage, networking, and sharing APIs, but must not create independent scoring, question, result, analytics, consent, or referral systems.
 
 Scoring behavior is defined in `SCORING_SYSTEM_V2.md`. Data, privacy, consent, persistence, and analytics behavior is defined in `DATA_PRIVACY_ANALYTICS_V1.md`.
 
@@ -73,15 +73,14 @@ The implementation should maintain these conceptual boundaries:
 - bilingual content keys and locale-independent identifiers;
 - shared API, analytics, consent, privacy, referral, and data contracts.
 
-### Platform adapters
+### Web adapters
 
-- Website routing, browser persistence, networking, and web sharing;
-- Mini Program navigation, local persistence, networking, and native WeChat sharing;
-- platform-specific presentation and accessibility behavior.
+- Website routing, browser persistence, networking, and Web sharing;
+- responsive presentation and accessibility behavior across supported devices and browsers.
 
-Each platform shell owns its responsive presentation and native interaction
-adapter. Shared content and action priority remain consistent, but shells must
-reflow for phone, tablet, desktop, and Mini Program constraints rather than
+The Web shell owns responsive presentation and interaction adapters. Shared
+content and action priority remain consistent, and layouts must reflow for
+phone, tablet, laptop, desktop, and large-display constraints rather than
 depending on desktop dimensions, hover, precise pointers, or browser-only
 interaction as a critical path. See Product Rule 29 in `PRODUCT_V2.md`.
 
@@ -107,22 +106,15 @@ The Website uses Next.js and provides:
 
 The Website must not contain a separate scoring implementation or connect directly to the private database.
 
-## 7. WeChat Mini Program architecture
+## 7. Cancelled second-client direction
 
-The WeChat Mini Program provides:
-
-- a Simplified-Chinese-default, English-supported experience;
-- a platform-specific Mini Program UI and navigation shell;
-- platform-specific local queue and retry adapters;
-- a native WeChat sharing adapter;
-- API integration through the same versioned backend contracts used by the Website;
-- the same question-bank, scoring, result, consent, analytics, referral, and data semantics as the Website.
-
-The Mini Program must not contain a separate scoring or content system, connect directly to the private database, or require OpenID for the August 12 Beta unless a later approved specification explicitly changes that boundary.
+There is no planned Mini Program UI, navigation shell, adapter, assessment,
+result, payment flow, or separate roadmap. WeChat in-app WebView compatibility
+means opening the normal HTTPS Web product and does not create a second client.
 
 ## 8. Versioned backend API
 
-One versioned backend API serves both public clients. It coordinates three conceptual modules:
+One versioned backend API serves the Web client. It coordinates three conceptual modules:
 
 - **Assessment:** consented session creation, idempotent answer writes, lifecycle updates, and result persistence;
 - **Analytics:** consent-aware event ingestion and owner-only aggregate reporting;
@@ -184,7 +176,7 @@ Raw-session inspection should be read-only by default and limited to the minimum
 
 ## 11. Privacy and security boundaries
 
-Privacy and security requirements apply consistently across both platforms:
+Privacy and security requirements apply consistently across the Web client and backend:
 
 - no names, email addresses, phone numbers, school identity, OpenID, exact location, retained raw IP addresses, device fingerprinting, or hidden identity matching by default;
 - no raw answers, session identifiers, or sensitive metadata in public result pages, share cards, referral links, logs, or analytics payloads outside their approved purpose;
@@ -241,7 +233,7 @@ implemented by this documentation approval.
 
 ## 12. Cross-platform consistency and testing
 
-Given the same question-bank version, result-content version, validated answers, and scoring version, both platforms must produce the same type code and tie-break trace.
+Given the same question-bank version, result-content version, validated answers, and scoring version, the system must produce the same type code and tie-break trace.
 
 Testing should cover:
 
@@ -249,22 +241,22 @@ Testing should cover:
 - contract compatibility between both clients and the backend API;
 - platform-adapter behavior for navigation, persistence queues, locale selection, and sharing;
 - consent enforcement and private/public boundary checks;
-- end-to-end assessment, incomplete-session, result, and referral flows on both platforms.
+- end-to-end Web assessment, incomplete-session, result, and referral flows.
 
 Platform-specific tests supplement shared contract tests; they do not redefine shared behavior.
 
 ## 13. August 12 Beta scope
 
-The approved target is a simultaneous Website and WeChat Mini Program Beta. The Beta architecture includes:
+The approved target is one Web-only product. The architecture includes:
 
-- both bilingual platform shells;
+- the bilingual responsive Web shell;
 - the shared deterministic type and scoring core;
 - versioned question-bank and result-content contracts;
 - consented per-answer persistence and incomplete-session handling;
 - privacy-safe results, sharing, and referral attribution;
 - owner-only analytics and authorized raw-session inspection boundaries.
 
-Earlier proposals that sequenced the Website before the Mini Program, placed the Mini Program or referral tracking outside the Beta, or persisted assessment data only after completion are superseded.
+Earlier proposals for a Mini Program are superseded by Product Rule 40. Earlier persistence proposals that waited until completion are also superseded.
 
 The Beta should remain intentionally minimal. Pricing, payment, login, infrastructure vendor selection, and a fully designed administration dashboard require separate approval. Current implementation status is recorded in `PRODUCT_V2.md`; inclusion in this architecture does not imply that a feature is already implemented.
 

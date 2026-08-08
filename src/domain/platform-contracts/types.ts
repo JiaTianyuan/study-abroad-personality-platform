@@ -1,6 +1,6 @@
 import type { Locale } from "../type-system";
 
-export const PLATFORMS = ["web", "wechat-mini-program"] as const;
+export const PLATFORMS = ["web"] as const;
 export type Platform = (typeof PLATFORMS)[number];
 
 export const SUPPORTED_LOCALES = ["en", "zh-CN"] as const satisfies readonly Locale[];

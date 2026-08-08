@@ -1,4 +1,11 @@
-# Monetization and Two-Platform Specification
+# Monetization and Historical Two-Platform Specification
+
+> **Platform direction superseded.** Product Rule 40 cancels every WeChat Mini
+> Program plan, phase, UI, adapter, and platform-specific payment instruction in
+> this document. Those passages remain historical only and must not be
+> implemented. ROAMTYPE has one production Web client. WeChat Pay and Alipay
+> remain possible future Web payment directions subject to capability research
+> and legal/provider approval; neither is guaranteed.
 
 > **Superseded pricing proposal.** Product Rule 35 in
 > [`ENTITLEMENT_PAYWALL_V1.md`](ENTITLEMENT_PAYWALL_V1.md) is the canonical

@@ -292,8 +292,9 @@ the approved public Result Gate teaser. Quick personality identity unlock is
 add-on is exactly ¥1.00, making Quick full plus perler ¥8.99 total. Advanced
 personality identity unlock is ¥4.99; Advanced full entertainment result is
 ¥8.99 and includes its perler pattern. All prices are RMB. There is no
-subscription. WeChat Pay and Alipay are the only planned providers, but neither
-is integrated yet.
+subscription. WeChat Pay and Alipay remain possible future Web payment
+directions, subject to capability research and legal/provider review; neither
+is guaranteed or integrated.
 
 Entitlement controls content access only and cannot affect personality scoring
 or State classification. The paid identity includes the personality code, name,
@@ -327,6 +328,16 @@ and restricted focus identities must not be shipped to an unpaid client and
 then hidden visually. Personality identity remains independent. Secondary focus
 is reserved for a future short “Background Tab,” not a second full report.
 Long-form State copy remains un-authored.
+
+### Product Rule 40 — Web-Only Universal Compatibility
+
+ROAMTYPE has exactly one production frontend: the responsive Web application.
+The WeChat Mini Program roadmap, UI, adapters, assessment/result/payment flows,
+and parity requirement are cancelled. Normal HTTPS Web links should remain
+usable in the WeChat in-app WebView where modern standards are supported; this
+does not create a Mini Program. `WEB_PLATFORM_COMPATIBILITY_V1.md` defines the
+canonical device, browser, input, accessibility, network, performance, asset-
+delivery, release-matrix, and compatibility-severity contract.
 
 Deep questions may be indirect, but not deceptive, coercive, or clinically framed. Do not present close scores as unsupported scientific percentages.
 
@@ -389,8 +400,7 @@ Cards use original local assets and approved localized content. They may show pr
 
 ### Privacy-safe sharing and referral loop
 
-Sharing is an approved product-growth loop on both the website and WeChat Mini
-Program:
+Sharing is an approved product-growth loop on the Web product:
 
 1. A user completes a test and receives a fixed result name, code, description,
    and pixel avatar.
@@ -410,16 +420,17 @@ or hidden attribution metadata. The first clean 4:5 identity card contains no QR
 code. Any future acquisition-poster variant requires a separate template and
 review.
 
-## 10. Cross-Platform Beta, Localization, Privacy, and Engineering
+## 10. Web Product, Localization, Privacy, and Engineering
 
-The website and WeChat Mini Program are both targeted for the August 12 Beta.
-This simultaneous target supersedes earlier web-first sequencing proposals but
-does not mark either interface, deployment, privacy infrastructure, or platform
-review as complete.
+Product Rule 40 establishes ROAMTYPE as one Web-only production product. The
+former simultaneous Website and WeChat Mini Program target is cancelled. The
+Web interface, deployment, privacy infrastructure, and browser/device review
+remain subject to their applicable completion gates. See
+`WEB_PLATFORM_COMPATIBILITY_V1.md`.
 
 ### Shared
 
-Both platforms must use the same versioned:
+The Web product and future backend services use the same versioned:
 
 - Four-dimension type system and 81 fixed result codes
 - Deterministic `binary-scoring-81-v1` implementation
@@ -433,24 +444,22 @@ Both platforms must use the same versioned:
 - Backend data contracts and validation rules
 
 The same valid answer set, question-bank version, and scoring-rules version must
-produce the same result code on both platforms. Platform-specific presentation,
-navigation, local storage, sharing APIs, and accessibility adapters remain in
-separate shells and must not fork the shared product logic.
+always produce the same result code. Web presentation, navigation, storage,
+sharing, and accessibility adapters must not fork the domain logic.
 
 ### Product Rule 29 — Universal responsive presentation
 
-The product must treat phone, tablet, desktop website, and the future WeChat
-Mini Program as first-class presentation targets. Responsive behavior is not a
+The Web product must treat phone, tablet, laptop, desktop, and large-display
+viewports as first-class presentation targets. Responsive behavior is not a
 desktop layout scaled down: layouts must reflow and reprioritize for the
 available viewport while preserving every important action. Review at roughly
-320, 375–390, 430, 768, 1024, and 1440 CSS pixels.
+320, 360, 375, 390, 430, 768, 820, 1024, 1280, 1440, and 1920+ CSS pixels.
 
-No critical interaction may depend on hover, a precise mouse pointer, a wide
-viewport, or a browser-only capability without a platform-appropriate fallback.
+No critical interaction may depend on hover, a precise mouse pointer, or a wide
+viewport. Optional browser capabilities require a standards-based fallback.
 Touch targets must remain usable, text readable, and layouts free of horizontal
-overflow. Phone and future Mini Program presentation are product requirements,
-not secondary adaptations. The website and future Mini Program both default to
-Simplified Chinese and support English.
+overflow. Phone presentation is a product requirement, not a secondary
+adaptation. The Web product defaults to Simplified Chinese and supports English.
 
 ### Product Rule 31 — Consistent language-switch order
 
@@ -458,8 +467,8 @@ Every shared ROAMTYPE bilingual language control uses the fixed visual order
 `中文 / EN`: Chinese is on the left and English is on the right. The positions
 never swap when the selected language changes. Simplified Chinese remains the
 default locale, and English remains supported across website, assessment,
-future result, paywall, recruiter-facing, and Mini Program interfaces wherever
-this shared switch appears.
+future result, paywall, recruiter-facing, and legal interfaces wherever this
+shared switch appears.
 
 ### Product Rule 32 — One focus decision per screen
 
@@ -490,14 +499,6 @@ Website sharing uses the Web Share API when available, with copy-link and clean
 result-card download fallbacks. Referral URLs contain only the public opaque
 referral code and locale-safe public path data.
 
-### WeChat Mini Program-only
-
-The WeChat Mini Program defaults to Simplified Chinese and supports English. It
-uses native Mini Program navigation and sharing capabilities, a share path that
-contains only the opaque referral code, and Chinese-first share copy by default.
-It may generate the same clean result poster through a platform-specific
-adapter. Anonymous Beta use does not require WeChat OpenID.
-
 ### Concise public interface
 
 The public interface must remain simple, spacious, calm, and low-text:
@@ -512,9 +513,8 @@ The public interface must remain simple, spacious, calm, and low-text:
   weighted behavioral choices, and minimal Back/Exit/language navigation.
 - Pixel art supports identity and sharing without reducing reading clarity.
 
-The website uses a functional, keyboard-accessible globe-style selector in the
-header. The Mini Program uses a platform-appropriate accessible language
-control. Only one language is visible at a time. Questions, answers, results,
+The website uses a functional, keyboard-accessible language selector in the
+header. Only one language is visible at a time. Questions, answers, results,
 avatars, accessories, controls, and share cards follow the active locale.
 Automated checks require complete translations.
 
@@ -538,7 +538,7 @@ records, including incomplete tests. Public users and share visitors can never
 read private assessment records.
 
 Do not collect names, emails, phone numbers, school identity by default,
-WeChat OpenID, exact location, raw retained IP addresses, device fingerprints,
+exact location, raw retained IP addresses, device fingerprints,
 or hidden identity matches. Ordinary analytics events never contain raw answer
 sequences. Answer-level research is governed by the separate assessment-storage
 choice and the canonical privacy contract.
@@ -633,7 +633,7 @@ Future résumé and case-study positioning should present this as a full-stack
 engineered product—not merely an “MBTI website” or “personality quiz”—and should
 emphasize verified implementation: deterministic architecture, separate
 current-state personalization, validation and testing, deployment,
-privacy/security, protected commercial content, and cross-platform shared-core
+privacy/security, protected commercial content, and Web/backend shared-core
 design where implemented. MBTI must not be used as the product brand, and final
 résumé claims wait until their underlying features exist.
 
@@ -693,9 +693,8 @@ No specification or review can guarantee zero legal risk.
 
 The MVP includes:
 
-- Simultaneous website and WeChat Mini Program August 12 Beta targets
+- One Web-only production client
 - Simplified-Chinese-default, English-supported website presentation
-- Simplified-Chinese-default, English-supported Mini Program presentation
 - Functional locale switching with only one language visible at a time
 - 24-question binary quick test and 36-question binary deep test
 - Deterministic scoring and a fixed library of 81 records
@@ -710,8 +709,8 @@ The MVP includes:
 - Immediate idempotent persistence of every consented answer
 - Stored incomplete consented sessions and a deterministic 24-hour abandonment rule
 - Owner-only aggregate analytics and separately protected raw-session inspection
-- Privacy-safe website and Mini Program sharing and referral attribution
-- Anonymous use without login, OpenID, or unnecessary identity data
+- Privacy-safe Web sharing and referral attribution
+- Use without login or unnecessary identity data
 - Small beta with honestly reported feedback
 
 The MVP excludes:
@@ -756,7 +755,9 @@ The final product remains an 81-result system. Internal development and beta may
 - The framework-independent scoring data contract, validator, and deterministic engine implement `binary-scoring-81-v1` as documented in `SCORING_SYSTEM_V2.md`; fixed bilingual Quick bank `quick-81-v1-rc.1` remains the frozen baseline, `quick-81-v1-rc.2` is its explicit A/B presentation candidate, and `advanced-81-v1-candidate.1` is the separate 36-question Advanced bank used by the available 40-screen Advanced flow.
 - ROAMTYPE uses the approved field-guide editorial direction on the implemented
   landing prototype; broader page and component implementation has not begun.
-- The website and WeChat Mini Program now share an approved simultaneous August 12 Beta target, but neither platform shell or deployment has been implemented.
+- Product Rule 40 cancels the WeChat Mini Program roadmap. The responsive Web
+  application is the canonical and only production client; final deployment
+  and real-browser/device compatibility review remain incomplete.
 - `DATA_PRIVACY_ANALYTICS_V1.md` records the approved anonymous consent, per-answer persistence, partial-session, owner-access, analytics, sharing, referral, retention, and deletion contract; no database or API has been implemented and no database vendor is selected.
 - `src/content/results/` defines the platform-neutral public identity,
   disclaimer, and future premium entertainment contracts; no production

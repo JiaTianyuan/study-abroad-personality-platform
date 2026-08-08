@@ -9,8 +9,9 @@ Study Abroad Personality August 12 Beta target.
 
 It defines product and engineering requirements, not completed implementation or
 legal compliance. Database and hosting vendors remain unselected. Actual launch
-jurisdictions, hosting regions, processors, cross-border transfers, Mini Program
-policy, and public privacy notices require qualified review before release.
+jurisdictions, hosting regions, processors, cross-border transfers, and public
+privacy notices require qualified review before release. Product Rule 40 makes
+the Web application the only production client.
 
 [`SCORING_SYSTEM_V2.md`](SCORING_SYSTEM_V2.md) remains the sole scoring
 specification. Persistence, analytics, timing, quality hints, sharing, and
@@ -38,7 +39,6 @@ The anonymous Beta requires no login and does not collect or retain:
 - Email addresses
 - Phone numbers
 - School identity by default
-- WeChat OpenID
 - Exact location
 - Date of birth
 - Government identity
@@ -55,11 +55,11 @@ assessment records. Normal users and public share visitors may never access raw
 answers, incomplete sessions, consent records, response-quality flags, private
 timestamps, administrative analytics, or attribution internals.
 
-## 2. Cross-platform ownership
+## 2. Web/backend ownership
 
 ### Shared
 
-The website and WeChat Mini Program share one versioned contract for:
+The Web application and future backend services share one versioned contract for:
 
 - Identifier formats and token rules
 - Consent keys and notice versions
@@ -75,13 +75,13 @@ The website and WeChat Mini Program share one versioned contract for:
 - Small-cohort suppression
 - Privacy restrictions
 
-The shared contract must not depend on React, Next.js, browser APIs, WeChat APIs,
-or a specific database SDK. Platform shells adapt navigation, local pending
-storage, sharing, and presentation without changing the underlying semantics.
+The shared contract must not depend on React, Next.js, browser APIs, payment-
+provider APIs, or a specific database SDK. Web adapters connect navigation,
+local pending storage, sharing, and presentation without changing the semantics.
 
-### Website-only
+### Web client
 
-- English is the default public language; Simplified Chinese is supported.
+- Simplified Chinese is the default public language; English is supported.
 - Persistent locale routes are `/en/` and `/zh-CN/`.
 - A consented pending-answer queue may use private first-party web application
   storage.
@@ -89,18 +89,6 @@ storage, sharing, and presentation without changing the underlying semantics.
   fallback, and clean result-card download fallback.
 - Open Graph rendering reads only the public-safe share projection.
 - Referral URLs contain only an opaque referral code and locale-safe path data.
-
-### WeChat Mini Program-only
-
-- Simplified Chinese is the default public language; English is supported.
-- A consented pending-answer queue may use private Mini Program local storage.
-- Native sharing uses a public result-preview path containing only an opaque
-  referral code.
-- Chinese-first share copy is the default inside WeChat.
-- The clean result poster follows the shared 4:5 identity-card contract.
-- Anonymous Beta participation and attribution do not require OpenID.
-- Platform sharing APIs, privacy declarations, and review requirements must be
-  reverified before submission.
 
 ## 3. Concise public interface
 
@@ -127,16 +115,6 @@ Questionnaire screens prioritize:
 - `Both choices are optional.`
 - `Privacy`
 - Primary action: `Continue`
-
-### Mini Program consent summary
-
-- `无需登录即可测试。`
-- `保存匿名答案用于产品研究`
-- Helper: `每次作答后保存“是/否”答案。`
-- `允许匿名使用情况分析`
-- `两项均为自愿选择。`
-- `隐私说明`
-- Primary action: `继续`
 
 Both optional controls are off by default. The full layered notice identifies
 the operator, exact fields and purposes, processors, hosting region, cross-border
@@ -181,9 +159,8 @@ HMAC. Plaintext bearer values never appear in analytics, logs, error messages,
 admin tables, or exports.
 
 Create a persistent `installation_id` only when analytics consent is active. The
-website generates a random first-party value; the Mini Program generates a
-separate random local value. Neither derives from fingerprinting, IP address,
-OpenID, or device characteristics.
+website generates a random first-party value that does not derive from
+fingerprinting, IP address, account identity, or device characteristics.
 
 ## 5. Consent contract
 
@@ -204,7 +181,7 @@ A versioned consent receipt records:
 | `analytics_choice` | Required Boolean |
 | `referral_measurement_choice` | Required; normally follows analytics choice |
 | `locale` | Locale in which the notice appeared |
-| `platform` | Website or Mini Program |
+| `platform` | `web` |
 | `recorded_at` | Server UTC timestamp |
 | `withdrawn_at` | Nullable |
 | `supersedes_receipt_id` | Nullable prior receipt reference |
@@ -239,7 +216,7 @@ This record exists only with analytics consent.
 | Field | Requirement |
 | --- | --- |
 | `installation_id` | Random private ID |
-| `platform` | `web` or `wechat-mini-program` |
+| `platform` | `web` |
 | `created_at` | UTC timestamp |
 | `last_seen_at` | UTC timestamp |
 | `analytics_consent_receipt_id` | Required |
@@ -257,7 +234,7 @@ do not wait for completion.
 | `session_id` | Random private ID |
 | `installation_id` | Nullable and analytics-consent-gated |
 | `assessment_consent_receipt_id` | Required for persistent answers |
-| `platform` | `web` or `wechat-mini-program` |
+| `platform` | `web` |
 | `locale` | `en` or `zh-CN` |
 | `test_mode` | `quick` or `deep` |
 | `study_stage` | Approved stage enum when used |
@@ -540,8 +517,8 @@ completion-path defect.
 
 If a denominator is zero, report no value rather than zero percent.
 
-Apply the completion formula independently for Quick, Deep, website, Mini
-Program, English, Simplified Chinese, direct, referral, and each approved
+Apply the completion formula independently for Quick, Deep, browser/device,
+English, Simplified Chinese, direct, referral, and each approved
 campaign cohort.
 
 For abandoned sessions:
@@ -584,8 +561,8 @@ Use the last valid referral before test start:
 5. Direct visits do not erase a valid referral.
 6. One test session has at most one attributed share.
 
-Cross-platform attribution requires the referral code in the destination URL or
-Mini Program path. If the code is lost, attribution is lost rather than
+Web attribution requires the referral code in the destination URL. If the code
+is lost, attribution is lost rather than
 reconstructed through identity or fingerprinting.
 
 For reporting, count at most one unique referral open per share and referral
@@ -624,7 +601,7 @@ Requirements:
 - Separate administrator authentication with MFA
 - Reauthentication before raw-answer view or export
 - Server-side credentials only
-- No privileged secret in client bundles, Mini Program packages, source control,
+- No privileged secret in client bundles, source control,
   analytics, or logs
 - Encrypted transport
 - Encryption at rest and encrypted backups where supported
@@ -678,7 +655,7 @@ definitions in this document.
 ### Platform, language, and acquisition
 
 Break down started, active, completed, abandoned, completion rate, and median
-abandoned progress by website/Mini Program, English/Simplified Chinese, and
+abandoned progress by browser/device class, English/Simplified Chinese, and
 direct/referral/campaign source.
 
 ### Results
@@ -808,7 +785,7 @@ targets or external benchmarks.
 
 - A separately selected and approved private data platform that satisfies this
   contract; this document does not choose the vendor
-- Concise English website and Chinese Mini Program consent summaries
+- Concise bilingual Web consent summaries
 - Separate optional assessment-storage and analytics choices, off by default
 - Complete bilingual Privacy detail through progressive disclosure
 - Versioned consent receipt
@@ -825,7 +802,7 @@ targets or external benchmarks.
   locale, and source reporting
 - Core event allowlist
 - Opaque referral code and seven-day attribution
-- Public-safe website URL and Mini Program path
+- Public-safe website URL
 - Private API-only database boundary
 - Owner MFA, read-only analytics views, raw-answer separation, and audit logging
 - Retention and anonymous deletion workflow
@@ -851,14 +828,14 @@ must remain disabled for Beta and the storage opt-in must not be shown.
 - Referral incentives and leaderboards
 - Long-term resume after abandonment
 - Advanced campaign hierarchy
-- Acquisition-poster QR or Mini Program code
+- Acquisition-poster QR code
 - `share_completed` where honest platform semantics are unavailable
 
 ## 18. Consistency and release gates
 
-The website and Mini Program must produce the same result for the same answers,
-the same result code, result-content version, public-safe payload, attribution
-meaning, event meaning, consent meaning, and lifecycle state. Deployment rejects
+The Web application must produce the same result for the same versioned answers,
+with stable result-code, result-content, public-safe payload, attribution, event,
+consent, and lifecycle semantics. Deployment rejects
 incompatible client, bank, scoring, content, event, or payload versions rather
 than silently mixing them.
 
