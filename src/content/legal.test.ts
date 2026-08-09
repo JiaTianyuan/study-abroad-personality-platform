@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import {
   LEGAL_DOCUMENTS,
   LEGAL_DOCUMENT_SLUGS,
-  OPERATOR_INFORMATION_BLOCKER,
+  LEGAL_OPERATOR_CONTACT,
 } from "./legal";
 import { AVATAR_PRESENTATIONS } from "../domain/avatar-presentation";
 import { CONSENT_KEYS } from "../domain/platform-contracts";
@@ -20,9 +20,13 @@ describe("Legal Presentation V1", () => {
     }
   });
 
-  it("keeps the real operator identity as an explicit production blocker", () => {
-    expect(OPERATOR_INFORMATION_BLOCKER).toBe(
-      "PRODUCTION BLOCKER — REAL OPERATOR INFORMATION REQUIRED BEFORE REAL PAYMENT LAUNCH",
+  it("uses the verified individual operator and contact without inventing registration details", () => {
+    expect(LEGAL_OPERATOR_CONTACT).toEqual({
+      name: "Tianyuan Jia",
+      email: "clyde080215@gmail.com",
+    });
+    expect(JSON.stringify(LEGAL_DOCUMENTS)).not.toMatch(
+      /corporation|sole proprietorship|registered merchant|公司注册号|统一社会信用代码/i,
     );
   });
 
@@ -60,7 +64,9 @@ describe("Legal Presentation V1", () => {
     expect(serialized).not.toContain("支付宝");
     expect(serialized).toContain("当前服务不提供订阅或自动续费");
     expect(serialized).toContain("受限结果内容须在用户取得相应访问权益后");
-    expect(serialized).not.toMatch(/@[a-z0-9.-]+|\b1[3-9]\d{9}\b|许可证号|licen[cs]e number/i);
+    expect(serialized).toContain("Tianyuan Jia");
+    expect(serialized).toContain("clyde080215@gmail.com");
+    expect(serialized).not.toMatch(/\b1[3-9]\d{9}\b|许可证号|licen[cs]e number/i);
   });
 
   it("keeps the Privacy Policy precise, minimized, and session-accurate", () => {
@@ -119,10 +125,11 @@ describe("Legal Presentation V1", () => {
   it("does not introduce unnecessary identity collection or invented contacts", () => {
     const serialized = JSON.stringify(LEGAL_DOCUMENTS.minors);
     expect(serialized).toContain("默认不要求提供精确出生日期、身份证件、学校信息或监护人身份证件");
-    expect(serialized).not.toMatch(/mailto:|tel:|@[a-z0-9.-]+|\b1[3-9]\d{9}\b/i);
-    expect(serialized).toContain("提供可实际使用的监护人联系、个人信息权利申请、删除请求");
-    expect(serialized).toContain("经核实的运营者信息");
-    expect(serialized).toContain("合格的中华人民共和国法律审阅");
+    expect(serialized).toContain("Tianyuan Jia");
+    expect(serialized).toContain("clyde080215@gmail.com");
+    expect(serialized).not.toMatch(/tel:|\b1[3-9]\d{9}\b/i);
+    expect(serialized).toContain("监护人联系、个人信息权利申请、删除请求");
+    expect(serialized).toContain("经合格的法律顾问审阅");
   });
 
   it("uses cautious durable digital-delivery and refund wording", () => {
@@ -143,5 +150,17 @@ describe("Legal Presentation V1", () => {
     expect(serialized).toMatch(/扣款金额错误/);
     expect(serialized).toMatch(/经核实的未授权交易、错误交易或其他异常交易/);
     expect(serialized).toMatch(/核查，并视情况提供补交付、更正或退款/);
+    expect(serialized).toContain("Tianyuan Jia");
+    expect(serialized).toContain("clyde080215@gmail.com");
+  });
+
+  it("removes the missing-operator and missing-contact placeholders", () => {
+    const serialized = JSON.stringify(LEGAL_DOCUMENTS);
+    expect(serialized).not.toContain(
+      "PRODUCTION BLOCKER — REAL OPERATOR INFORMATION REQUIRED BEFORE REAL PAYMENT LAUNCH",
+    );
+    expect(serialized).not.toContain("运营主体确定后");
+    expect(serialized).not.toContain("运营者信息及客服和退款联系渠道须在上线前补齐");
+    expect(serialized).not.toContain("Verified operator information");
   });
 });

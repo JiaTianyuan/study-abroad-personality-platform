@@ -5,7 +5,7 @@ import { BrandMark } from "../../../components/brand-mark";
 import {
   LEGAL_DOCUMENTS,
   LEGAL_DOCUMENT_SLUGS,
-  OPERATOR_INFORMATION_BLOCKER,
+  LEGAL_OPERATOR_CONTACT,
   isLegalDocumentSlug,
   type LegalLocale,
 } from "../../../content/legal";
@@ -49,9 +49,16 @@ export default async function LegalDocumentPage({
         </p>
         <h1>{content.title[locale]}</h1>
         <p className="legal-document__summary">{content.summary[locale]}</p>
-        <aside className="legal-blocker" role="note">
-          <strong>{OPERATOR_INFORMATION_BLOCKER}</strong>
-          <span>{locale === "en" ? "Internal pre-production safeguard — not the intended consumer-facing operator presentation. Before live payment or persistent personal-information processing, replace it with verified operator information and real customer-service, refund, and user-rights contact channels. Production payment and persistent processing must remain blocked while unresolved." : "内部预上线保障提示，并非最终面向消费者的运营者信息展示。启用生产支付或持久化个人信息处理前，必须替换为经核实的真实运营主体信息及真实可用的客服、退款和用户权利联系渠道；未解决前必须阻止生产支付与持久化处理。"}</span>
+        <aside className="legal-operator" role="note">
+          <strong>{locale === "en" ? "Operator" : "运营者"}: {LEGAL_OPERATOR_CONTACT.name}</strong>
+          <span>
+            {locale === "en"
+              ? "Support, privacy and user-rights, digital-content and refund, and minors-related contact: "
+              : "客服、隐私与用户权利、数字内容与退款及未成年人相关联系："}
+            <a href={`mailto:${LEGAL_OPERATOR_CONTACT.email}`}>
+              {LEGAL_OPERATOR_CONTACT.email}
+            </a>
+          </span>
         </aside>
         {content.sections.map((item) => (
           <section key={item.heading.en}>

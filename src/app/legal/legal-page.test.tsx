@@ -67,13 +67,26 @@ describe("User Agreement legal page", () => {
     expect(html).toContain("/legal/terms?lang=en");
   });
 
-  it("keeps the unresolved operator safeguard and blocks production payment", async () => {
-    const html = await renderAgreement();
-    expect(html).toContain("PRODUCTION BLOCKER — REAL OPERATOR INFORMATION REQUIRED BEFORE REAL PAYMENT LAUNCH");
-    expect(html).toContain("未解决前必须阻止生产支付");
+  it("renders the verified operator and contact on every bilingual legal route", async () => {
+    const pages = await Promise.all([
+      renderAgreement(), renderAgreement("en"),
+      renderPrivacy(), renderPrivacy("en"),
+      renderRefundNotice(), renderRefundNotice("en"),
+      renderMinors(), renderMinors("en"),
+    ]);
+    for (const html of pages) {
+      expect(html).toContain("Tianyuan Jia");
+      expect(html).toContain("clyde080215@gmail.com");
+      expect(html).toContain("mailto:clyde080215@gmail.com");
+      expect(html).not.toContain(
+        "PRODUCTION BLOCKER — REAL OPERATOR INFORMATION REQUIRED BEFORE REAL PAYMENT LAUNCH",
+      );
+      expect(html).not.toContain("Internal pre-production safeguard");
+      expect(html).not.toContain("内部预上线保障提示");
+    }
     const directory = dirname(fileURLToPath(import.meta.url));
     const source = readFileSync(join(directory, "[document]/page.tsx"), "utf8");
-    expect(source).not.toMatch(/mailto:|tel:|许可证号|licen[cs]e number/i);
+    expect(source).not.toMatch(/tel:|许可证号|licen[cs]e number/i);
   });
 
   it("renders the bilingual Privacy Policy with the fixed-order language control", async () => {
@@ -86,7 +99,8 @@ describe("User Agreement legal page", () => {
     );
     expect(chineseHtml).toContain("/legal/privacy?lang=zh-CN");
     expect(chineseHtml).toContain("/legal/privacy?lang=en");
-    expect(chineseHtml).toContain("未解决前必须阻止生产支付与持久化处理");
+    expect(chineseHtml).toContain("Tianyuan Jia");
+    expect(chineseHtml).toContain("clyde080215@gmail.com");
   });
 
   it("renders the bilingual Minors Rules with fixed-order language controls", async () => {
@@ -99,7 +113,8 @@ describe("User Agreement legal page", () => {
     );
     expect(chineseHtml).toContain("<h2>十八周岁以下</h2>");
     expect(chineseHtml).toContain("<h2>不满十四周岁</h2>");
-    expect(chineseHtml).toContain("PRODUCTION BLOCKER — REAL OPERATOR INFORMATION REQUIRED BEFORE REAL PAYMENT LAUNCH");
+    expect(chineseHtml).toContain("Tianyuan Jia");
+    expect(chineseHtml).toContain("clyde080215@gmail.com");
   });
 
   it("renders the bilingual Refund Notice with fixed-order language controls", async () => {
@@ -111,6 +126,7 @@ describe("User Agreement legal page", () => {
       chineseHtml.indexOf(">EN</a>"),
     );
     expect(chineseHtml.match(/<section>/g)).toHaveLength(3);
-    expect(chineseHtml).toContain("PRODUCTION BLOCKER — REAL OPERATOR INFORMATION REQUIRED BEFORE REAL PAYMENT LAUNCH");
+    expect(chineseHtml).toContain("Tianyuan Jia");
+    expect(chineseHtml).toContain("clyde080215@gmail.com");
   });
 });
