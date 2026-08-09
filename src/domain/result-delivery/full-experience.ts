@@ -16,6 +16,12 @@ export type ResultDeliveryContext =
       mode: "development-preview";
     }>;
 
+export type ResultImageAsset = Readonly<{
+  src: `/${string}`;
+  width: 512;
+  height: 768;
+}>;
+
 /**
  * Authorized structured content consumed by the shared Full-result renderer.
  * The delivery context describes authorization origin without representing a
@@ -29,12 +35,13 @@ export type FullResultExperiencePayload = Readonly<{
   code: PersonalityTypeCode;
   contentVersion: string;
   avatarPresentation: AvatarPresentation;
+  portraitAsset: ResultImageAsset;
   identity: GoldResultIdentityContent;
   full: GoldResultFullContent;
   statePersonalization: Readonly<{ status: "not-authored" }>;
   perlerStatus:
     | Readonly<{ status: "not-simulated" }>
-    | Readonly<{ status: "included-asset-not-authored" }>;
+    | Readonly<{ status: "included-asset"; asset: ResultImageAsset }>;
 }>;
 
 export type DevelopmentPreviewResultPayload = FullResultExperiencePayload &

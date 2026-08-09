@@ -17,13 +17,25 @@ function payload(
     code: "NWGC",
     contentVersion: NWGC_GOLD_RESULT.version,
     avatarPresentation: "feminine",
+    portraitAsset: {
+      src: "/assets/portraits/v1/nwgc-feminine.png",
+      width: 512,
+      height: 768,
+    },
     identity: NWGC_GOLD_RESULT.identity,
     full: NWGC_GOLD_RESULT.full,
     statePersonalization: { status: "not-authored" },
     perlerStatus:
       assessmentMode === "quick"
         ? { status: "not-simulated" }
-        : { status: "included-asset-not-authored" },
+        : {
+            status: "included-asset",
+            asset: {
+              src: "/assets/perler/v1/nwgc-feminine-perler.png",
+              width: 512,
+              height: 768,
+            },
+          },
   };
 }
 
@@ -46,11 +58,14 @@ describe("Full result experience renderer", () => {
     expect(html).not.toContain("分享句");
     expect(html).not.toContain("开场：");
     expect(html).not.toContain("你的内置系统");
+    expect(html).toContain('/assets/portraits/v1/nwgc-feminine.png');
+    expect(html).not.toContain("正式画像尚未生成");
     expect(html).toContain("拼豆图尚未解锁");
+    expect(html).not.toContain('/assets/perler/v1/nwgc-feminine-perler.png');
     expect(html).toContain("返回锁定状态");
   });
 
-  it("renders English and the Advanced perler placeholder without claiming an asset", () => {
+  it("renders the mapped English portrait and Advanced perler asset", () => {
     const html = renderToStaticMarkup(
       <FullResultExperience
         locale="en"
@@ -60,8 +75,11 @@ describe("Full result experience renderer", () => {
     );
 
     expect(html).toContain("The Groupchat General");
-    expect(html).toContain("Advanced Full will include the matching perler pattern.");
-    expect(html).toContain("The final pattern has not been generated yet.");
+    expect(html).toContain("NWGC pixel portrait");
+    expect(html).toContain('/assets/portraits/v1/nwgc-feminine.png');
+    expect(html).toContain("Matching perler-bead pattern");
+    expect(html).toContain('/assets/perler/v1/nwgc-feminine-perler.png');
+    expect(html).not.toContain("not been generated");
     expect(html).toContain("Reset to locked state");
   });
 });

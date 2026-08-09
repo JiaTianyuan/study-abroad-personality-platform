@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 
 import { NWGC_GOLD_RESULT } from "../../../../content/results/restricted/nwgc-gold-result";
+import { ASSET_PRODUCTION_ENTRIES } from "../../../../content/results/restricted/asset-production-manifest-v1";
 import { isAvatarPresentation } from "../../../../domain/avatar-presentation";
 import { RESULT_DELIVERY_CONTRACT_VERSION } from "../../../../domain/result-delivery/contract";
 import type { DevelopmentPreviewResultPayload } from "../../../../domain/result-delivery/full-experience";
@@ -12,6 +13,13 @@ import { hashVisitorToken, visitorBindingSecret, visitorTokenFromCookie } from "
 type PreviewRequest = Readonly<{
   resultSessionId?: unknown;
 }>;
+
+function publicAssetPath(repositoryPath: string): `/${string}` {
+  if (!repositoryPath.startsWith("public/")) {
+    throw new Error("Development preview asset is not browser-addressable.");
+  }
+  return `/${repositoryPath.slice("public/".length)}`;
+}
 
 export async function POST(request: Request): Promise<NextResponse> {
   if (!isDevResultPreviewEnabled()) {
@@ -44,6 +52,22 @@ export async function POST(request: Request): Promise<NextResponse> {
   if (!session || !isAvatarPresentation(session.avatarPresentation)) {
     return new NextResponse(null, { status: 404 });
   }
+  const assetEntry = ASSET_PRODUCTION_ENTRIES.find(
+    ({ code, presentation }) =>
+      code === "NWGC" && presentation === session.avatarPresentation,
+  );
+  if (!assetEntry) return new NextResponse(null, { status: 404 });
+
+  const portraitAsset = {
+    src: publicAssetPath(assetEntry.portrait.planned_repo_path),
+    width: 512,
+    height: 768,
+  } as const;
+  const perlerAsset = {
+    src: publicAssetPath(assetEntry.perler.planned_png_repo_path),
+    width: 512,
+    height: 768,
+  } as const;
 
   const payload: DevelopmentPreviewResultPayload = {
     kind: "full-result-experience",
@@ -53,13 +77,14 @@ export async function POST(request: Request): Promise<NextResponse> {
     code: "NWGC",
     contentVersion: NWGC_GOLD_RESULT.version,
     avatarPresentation: session.avatarPresentation,
+    portraitAsset,
     identity: NWGC_GOLD_RESULT.identity,
     full: NWGC_GOLD_RESULT.full,
     statePersonalization: { status: "not-authored" },
     perlerStatus:
       session.assessmentMode === "quick"
         ? { status: "not-simulated" }
-        : { status: "included-asset-not-authored" },
+        : { status: "included-asset", asset: perlerAsset },
   };
 
   return NextResponse.json(payload, {

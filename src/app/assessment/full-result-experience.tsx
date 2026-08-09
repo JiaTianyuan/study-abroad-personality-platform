@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 import type { DevelopmentPreviewResultPayload } from "../../domain/result-delivery/full-experience";
 import type { AssessmentLocale } from "../../features/assessment/flow";
 
@@ -7,8 +9,7 @@ const uiCopy = {
     status: "DEV Preview: Full entitlement simulated",
     fixedResult:
       "This development preview is fixed to NWGC and does not represent the actual scored result of this assessment.",
-    portraitTitle: "NWGC portrait placeholder",
-    portraitBody: "Final pixel portrait not generated yet",
+    portraitTitle: "NWGC pixel portrait",
     portraitPresentation: "Portrait presentation",
     masculine: "Masculine",
     feminine: "Feminine",
@@ -17,17 +18,15 @@ const uiCopy = {
     quickPerlerTitle: "Perler pattern not unlocked",
     quickPerlerBody:
       "The +¥1 perler add-on is not simulated in this DEV Full preview.",
-    advancedPerlerTitle:
-      "Advanced Full will include the matching perler pattern.",
-    advancedPerlerBody: "The final pattern has not been generated yet.",
+    advancedPerlerTitle: "Matching perler-bead pattern",
+    advancedPerlerBody: "Included in this Advanced Full preview.",
     reset: "Reset to locked state",
   },
   zhCN: {
     badge: "DEV PREVIEW",
     status: "开发体验：已模拟 Full 权益",
     fixedResult: "当前开发预览固定展示 NWGC，不代表本次测试的真实评分结果。",
-    portraitTitle: "NWGC 像素画像占位",
-    portraitBody: "正式画像尚未生成",
+    portraitTitle: "NWGC 像素画像",
     portraitPresentation: "画像呈现",
     masculine: "男性形象",
     feminine: "女性形象",
@@ -35,8 +34,8 @@ const uiCopy = {
     lettersLabel: "四种风格如何组合",
     quickPerlerTitle: "拼豆图尚未解锁",
     quickPerlerBody: "当前 DEV Full 体验不包含 +¥1 拼豆附加项。",
-    advancedPerlerTitle: "Advanced Full 将包含对应拼豆图",
-    advancedPerlerBody: "正式图案尚未生成。",
+    advancedPerlerTitle: "对应拼豆图纸",
+    advancedPerlerBody: "当前 Advanced Full 预览已包含。",
     reset: "返回锁定状态",
   },
 } as const;
@@ -80,20 +79,19 @@ export function FullResultExperience({
           <h1 id="full-result-title" tabIndex={-1}>{identity.name[locale]}</h1>
           <p>{identity.viralTagline[locale]}</p>
         </div>
-        <div
-          className="dev-portrait-placeholder"
-          role="img"
-          aria-label={`${copy.portraitTitle}. ${copy.portraitBody}. ${copy.portraitPresentation}: ${presentation}`}
-        >
-          <div className="dev-portrait-placeholder__figure" aria-hidden="true">
-            <span />
-            <span />
-            <span />
-          </div>
-          <strong>{copy.portraitTitle}</strong>
-          <span>{copy.portraitBody}</span>
-          <small>{copy.portraitPresentation}: {presentation}</small>
-        </div>
+        <figure className="dev-result-portrait">
+          <Image
+            src={payload.portraitAsset.src}
+            width={payload.portraitAsset.width}
+            height={payload.portraitAsset.height}
+            alt={`${copy.portraitTitle}. ${copy.portraitPresentation}: ${presentation}`}
+            unoptimized
+          />
+          <figcaption>
+            <strong>{copy.portraitTitle}</strong>
+            <small>{copy.portraitPresentation}: {presentation}</small>
+          </figcaption>
+        </figure>
       </header>
 
       <section className="result-identity" aria-labelledby="result-identity-title">
@@ -155,10 +153,20 @@ export function FullResultExperience({
 
       </div>
 
-      <section className="dev-result-placeholder" aria-labelledby="dev-perler-title">
+      <section className="dev-result-perler-panel" aria-labelledby="dev-perler-title">
         <span>{copy.badge}</span>
         <h2 id="dev-perler-title">{perlerTitle}</h2>
         <p>{perlerBody}</p>
+        {payload.perlerStatus.status === "included-asset" ? (
+          <Image
+            className="dev-result-perler"
+            src={payload.perlerStatus.asset.src}
+            width={payload.perlerStatus.asset.width}
+            height={payload.perlerStatus.asset.height}
+            alt={`${perlerTitle}. ${copy.portraitPresentation}: ${presentation}`}
+            unoptimized
+          />
+        ) : null}
       </section>
 
       <button className="dev-preview-reset" type="button" onClick={onReset}>

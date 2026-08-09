@@ -68,14 +68,20 @@ describe("Legal Presentation V1", () => {
     const serialized = JSON.stringify(privacy);
     expect(privacy.title).toEqual({ zhCN: "隐私政策", en: "Privacy Policy" });
     expect(privacy.summary).toEqual({
-      zhCN: "最小化收集 · 存储与分析分别选择",
-      en: "Data minimization · Storage and analytics are separate choices",
+      zhCN: "最小化收集 · 原始答案与衍生结果分开处理",
+      en: "Data minimization · Raw answers and derived results are handled separately",
     });
     expect(serialized).not.toContain("默认可匿名使用");
     expect(serialized).not.toContain("匿名优先");
     expect(serialized).toContain("不要求你提供姓名、联系方式、精确生日或其他直接身份信息");
-    expect(serialized).toContain("刷新或关闭页面可能使当前进度丢失");
+    expect(serialized).toContain("刷新或关闭页面可能使未完成的进度丢失");
+    expect(serialized).toContain("不会保存为可恢复的逐题答题记录");
+    expect(serialized).toContain("衍生结果会话");
+    expect(serialized).toContain("最多保留30天");
+    expect(serialized).toContain("retained for up to 30 days");
+    expect(serialized).not.toContain("Assessment data is currently processed only within the current session");
     expect(serialized).toContain("两个独立、默认关闭的选择");
+    expect(serialized).toContain("这两项选择与完成测试后最长保留30天的衍生结果会话不同");
     expect(serialized).toContain("不用于推断、判断或记录你的法定性别、生理性别或性别身份");
     expect(serialized).not.toContain("支付尚未接入");
     expect(serialized).not.toMatch(/微信支付|支付宝|WeChat Pay|Alipay/);

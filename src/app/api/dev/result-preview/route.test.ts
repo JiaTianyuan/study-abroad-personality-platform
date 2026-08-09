@@ -66,6 +66,11 @@ describe("development-only result preview route", () => {
       avatarPresentation: "feminine",
       code: "NWGC",
       contentVersion: "nwgc-result-content-v1-candidate.3",
+      portraitAsset: {
+        src: "/assets/portraits/v1/nwgc-feminine.png",
+        width: 512,
+        height: 768,
+      },
       identity: { name: { zhCN: "人形留学项目经理", en: "The Groupchat General" } },
       statePersonalization: { status: "not-authored" },
       perlerStatus: { status: "not-simulated" },
@@ -75,6 +80,37 @@ describe("development-only result preview route", () => {
       "superpowerWithFinePrint",
       "dayInTheLife",
     ]);
+  });
+
+  it("returns the mapped presentation-specific Perler asset for Advanced Full", async () => {
+    vi.stubEnv("NODE_ENV", "development");
+    vi.stubEnv("ROAMTYPE_DEV_RESULT_PREVIEW", "1");
+    vi.mocked(postgresResultSessionRepository.findOwnedActive).mockResolvedValue({
+      id: resultSessionId, createdAt: new Date(), expiresAt: new Date(Date.now() + 60_000),
+      ownerBindingHash: "a".repeat(64), assessmentMode: "advanced",
+      questionBankVersion: "advanced-81-v1-candidate.1", scoringVersion: "binary-scoring-81-v1",
+      typeSystemVersion: "v3.0.0", assessmentEvidenceDigest: "b".repeat(64), typeCode: "DZLU",
+      studyAbroadState: { stateTaxonomyVersion: "study-abroad-state-v1", stage: "in-abroad", primaryFocus: "academics-coursework", secondaryFocus: null, activityPhase: "active" },
+      stateTaxonomyVersion: "study-abroad-state-v1", avatarPresentation: "masculine",
+    });
+
+    const response = await POST(previewRequest({ resultSessionId }));
+    const payload = await response.json();
+
+    expect(response.status).toBe(200);
+    expect(payload.portraitAsset).toEqual({
+      src: "/assets/portraits/v1/nwgc-masculine.png",
+      width: 512,
+      height: 768,
+    });
+    expect(payload.perlerStatus).toEqual({
+      status: "included-asset",
+      asset: {
+        src: "/assets/perler/v1/nwgc-masculine-perler.png",
+        width: 512,
+        height: 768,
+      },
+    });
   });
 
   it("ignores arbitrary personality input and remains fixed to NWGC", async () => {
