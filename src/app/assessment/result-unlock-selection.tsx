@@ -30,10 +30,10 @@ const unlockCopy = {
     ],
     fullFeatures: [
       "Everything in Personality",
-      "Complete Study Abroad State interpretation",
-      "Inner OS",
+      "How the four styles combine",
+      "Four familiar scenes",
+      "Your Superpower, With Fine Print",
       "A day in your study-abroad life",
-      "Relatable moments and playful closing",
     ],
     perler: "Add the matching perler-bead pattern",
     perlerIncluded: "Perler-bead pattern included",
@@ -46,6 +46,7 @@ const unlockCopy = {
     refundLink: "Digital Content Delivery & Refund Notice",
     terms: "User Agreement",
     privacy: "Privacy",
+    minors: "Minors Rules",
   },
   zhCN: {
     eyebrow: "选择解锁内容",
@@ -61,10 +62,10 @@ const unlockCopy = {
     ],
     fullFeatures: [
       "包含全部人格身份内容",
-      "完整留学状态解析",
-      "Inner OS",
-      "留学生活的一天",
-      "那些很像你的瞬间与轻松收尾",
+      "四种风格如何组合",
+      "现实里的你：四个熟悉现场",
+      "你的超能力（请同时阅读小字）",
+      "你的一天",
     ],
     perler: "加上对应拼豆图纸",
     perlerIncluded: "拼豆图纸已包含",
@@ -77,6 +78,7 @@ const unlockCopy = {
     refundLink: "《数字内容交付与退款说明》",
     terms: "用户协议",
     privacy: "隐私政策",
+    minors: "未成年人个人信息保护规则",
   },
 } as const;
 
@@ -218,6 +220,7 @@ export function ResultUnlockSelection({
             <Link href={`/legal/terms?lang=${legalLang}`} target="_blank">{content.terms}</Link>
             <Link href={`/legal/privacy?lang=${legalLang}`} target="_blank">{content.privacy}</Link>
             <Link href={`/legal/digital-content-refund?lang=${legalLang}`} target="_blank">{content.refundLink}</Link>
+            <Link href={`/legal/minors?lang=${legalLang}`} target="_blank">{content.minors}</Link>
           </p>
           <label className="unlock-acknowledgement">
             <input

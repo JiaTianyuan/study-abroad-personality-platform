@@ -24,6 +24,11 @@ describe("Result Unlock Selection UI V1", () => {
     expect(html).toContain(formatRmbFromFen(UNLOCK_OFFERS["quick-base"].amountFen));
     expect(html).toContain("解锁完整结果");
     expect(html).toContain(formatRmbFromFen(UNLOCK_OFFERS["quick-full"].amountFen));
+    expect(html).toContain("四种风格如何组合");
+    expect(html).toContain("现实里的你：四个熟悉现场");
+    expect(html).toContain("你的超能力（请同时阅读小字）");
+    expect(html).not.toContain("完整留学状态解析");
+    expect(html).not.toContain("Inner OS");
     expect(html).toContain(
       `+ ${formatRmbFromFen(UNLOCK_OFFERS["quick-perler-addon"].amountFen)} 加上对应拼豆图纸`,
     );
@@ -74,6 +79,11 @@ describe("Result Unlock Selection UI V1", () => {
     expect(html).toContain("Your result is ready.");
     expect(html).toContain("Unlock Personality");
     expect(html).toContain("Unlock Full Result");
+    expect(html).toContain("How the four styles combine");
+    expect(html).toContain("Four familiar scenes");
+    expect(html).toContain("Your Superpower, With Fine Print");
+    expect(html).not.toContain("Complete Study Abroad State interpretation");
+    expect(html).not.toContain("Inner OS");
     expect(html).toContain("Perler-bead pattern included");
     expect(html).toContain("Continue to unlock");
     expect(html).not.toContain("Payment is not connected yet.");
@@ -101,10 +111,12 @@ describe("Result Unlock Selection UI V1", () => {
     expect(chinese).toContain('/legal/terms?lang=zh-CN');
     expect(chinese).toContain('/legal/privacy?lang=zh-CN');
     expect(chinese).toContain('/legal/digital-content-refund?lang=zh-CN');
+    expect(chinese).toContain('/legal/minors?lang=zh-CN');
     expect(english).toContain("I agree that digital delivery may begin immediately");
     expect(english).toContain("subject to applicable law");
     expect(english).toContain(">User Agreement</a>");
     expect(english).toContain('/legal/digital-content-refund?lang=en');
+    expect(english).toContain('/legal/minors?lang=en');
     const acknowledgement = chinese.match(/<input type="checkbox"[^>]*>/g)?.at(-1) ?? "";
     expect(acknowledgement).not.toContain("checked");
     expect(chinese).toContain('type="submit" disabled=""');

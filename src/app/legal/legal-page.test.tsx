@@ -44,6 +44,7 @@ describe("User Agreement legal page", () => {
     expect(html).toContain('lang="zh-CN"');
     expect(html).toContain("ROAMTYPE 用户协议");
     expect(html).toContain("<h1>用户协议</h1>");
+    expect(html).toContain('aria-label="ROAMTYPE 首页"');
   });
 
   it("supports English through the existing lang query", async () => {
@@ -51,6 +52,7 @@ describe("User Agreement legal page", () => {
     expect(html).toContain('lang="en"');
     expect(html).toContain("ROAMTYPE User Agreement");
     expect(html).toContain("<h1>User Agreement</h1>");
+    expect(html).toContain('aria-label="ROAMTYPE home"');
   });
 
   it("keeps the visible fixed-order Chinese and English controls", async () => {

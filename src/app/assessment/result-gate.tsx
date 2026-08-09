@@ -19,6 +19,7 @@ import { FullResultExperience } from "./full-result-experience";
 
 const resultGateCopy = {
   en: {
+    navigationLabel: "Result navigation",
     teaserLabel: "Your life right now",
     personalityReady: "Your personality result is ready — unlock it to see more.",
     portraitLabel: "Personality portrait placeholder",
@@ -27,6 +28,7 @@ const resultGateCopy = {
     home: "Return home",
   },
   zhCN: {
+    navigationLabel: "结果页导航",
     teaserLabel: "你此刻的留学生活",
     personalityReady: "人格结果已生成，快去解锁吧！",
     portraitLabel: "人格像素画占位轮廓",
@@ -199,7 +201,7 @@ export function ResultGate({
         </section>
       ) : null}
 
-      <nav className="result-gate__navigation" aria-label="Result navigation">
+      <nav className="result-gate__navigation" aria-label={content.navigationLabel}>
         <Link href="/">{content.home}</Link>
         {onBack ? (
           <button type="button" onClick={onBack}>

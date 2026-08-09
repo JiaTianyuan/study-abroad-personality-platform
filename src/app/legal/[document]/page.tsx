@@ -28,11 +28,12 @@ export default async function LegalDocumentPage({
   const locale: LegalLocale = query.lang === "en" ? "en" : "zhCN";
   const content = LEGAL_DOCUMENTS[document];
   const lang = locale === "en" ? "en" : "zh-CN";
+  const homeLabel = locale === "en" ? "ROAMTYPE home" : "ROAMTYPE 首页";
 
   return (
     <main className="legal-shell" lang={lang}>
       <header className="legal-header">
-        <Link className="brand" href="/" aria-label="ROAMTYPE home">
+        <Link className="brand" href="/" aria-label={homeLabel}>
           <BrandMark /><span>ROAMTYPE</span>
         </Link>
         <nav className="locale-switch" aria-label="Language / 语言">

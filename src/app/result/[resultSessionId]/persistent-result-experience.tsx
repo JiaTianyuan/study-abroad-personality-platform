@@ -19,6 +19,7 @@ export function PersistentResultExperience({
   const [locale, setLocale] = useState(initialLocale);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const router = useRouter();
+  const homeLabel = locale === "en" ? "ROAMTYPE home" : "ROAMTYPE 首页";
 
   function selectLocale(next: AssessmentLocale) {
     setLocale(next);
@@ -29,7 +30,7 @@ export function PersistentResultExperience({
   return (
     <main className="assessment-shell" lang={locale === "en" ? "en" : "zh-CN"}>
       <header className="assessment-header">
-        <Link className="brand" href="/" aria-label="ROAMTYPE home"><BrandMark /><span>ROAMTYPE</span></Link>
+        <Link className="brand" href="/" aria-label={homeLabel}><BrandMark /><span>ROAMTYPE</span></Link>
         <div className="assessment-header__tools">
           <div className="locale-switch" aria-label="Language / 语言">
             <button type="button" aria-pressed={locale === "zhCN"} onClick={() => selectLocale("zhCN")}>中文</button>

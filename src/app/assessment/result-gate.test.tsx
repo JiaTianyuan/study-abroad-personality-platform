@@ -58,6 +58,8 @@ describe("Result Gate V1", () => {
     expect(english).toContain(
       "Your personality result is ready — unlock it to see more.",
     );
+    expect(chinese).toContain('aria-label="结果页导航"');
+    expect(english).toContain('aria-label="Result navigation"');
     expect(english).not.toContain("You're done. Your result is ready.");
     expect(english).not.toContain("Here's a small preview.");
     expect(english).not.toContain("Inside your sealed result");

@@ -8,6 +8,7 @@ import { BrandMark } from "../components/brand-mark";
 
 const copy = {
   en: {
+    homeLabel: "ROAMTYPE home",
     hero: "You changed countries. What changed in you?",
     supporting:
       "Before you go, while you're there, or after you come back — see how you actually operate through it.",
@@ -25,6 +26,7 @@ const copy = {
       "Illustrative full-body pixel portrait of a traveler with a backpack, headphones, notebook, and red sneakers",
   },
   zhCN: {
+    homeLabel: "ROAMTYPE 首页",
     hero: "留学这件事，到底把你的哪套“默认设置”改了？",
     supporting:
       "还没出发、正在海外，或者已经回来——看看这段经历里的你到底是怎么运行的。",
@@ -107,7 +109,7 @@ export default function Home() {
   return (
     <main className="landing" lang={locale === "en" ? "en" : "zh-CN"}>
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="ROAMTYPE home">
+        <a className="brand" href="#top" aria-label={content.homeLabel}>
           <BrandMark />
           <span>ROAMTYPE</span>
         </a>

@@ -30,6 +30,7 @@ import type { ResultSessionCreationResponse } from "../../domain/result-delivery
 
 const interfaceCopy = {
   en: {
+    homeLabel: "ROAMTYPE home",
     exit: "Exit",
     progressLabel: "Assessment progress",
     personalitySection: "Personality questions",
@@ -51,6 +52,7 @@ const interfaceCopy = {
     submitError: "We couldn't create your result. Please try again.",
   },
   zhCN: {
+    homeLabel: "ROAMTYPE 首页",
     exit: "退出",
     progressLabel: "测试进度",
     personalitySection: "人格问题",
@@ -325,7 +327,7 @@ export function AssessmentExperience({
       ref={shellRef}
     >
       <header className="assessment-header">
-        <Link className="brand" href="/" aria-label="ROAMTYPE home">
+        <Link className="brand" href="/" aria-label={content.homeLabel}>
           <BrandMark />
           <span>ROAMTYPE</span>
         </Link>
