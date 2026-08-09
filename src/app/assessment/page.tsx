@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 
 import { localeFromParam, modeFromParam } from "../../features/assessment/flow";
-import { isDevResultPreviewEnabled } from "../../server/dev-result-preview";
 import { AssessmentExperience } from "./assessment-experience";
 import "./assessment.css";
 
@@ -20,7 +19,6 @@ export default async function AssessmentPage({ searchParams }: AssessmentPagePro
     <AssessmentExperience
       initialLocale={localeFromParam(lang)}
       initialMode={modeFromParam(mode)}
-      devResultPreviewEnabled={isDevResultPreviewEnabled()}
     />
   );
 }

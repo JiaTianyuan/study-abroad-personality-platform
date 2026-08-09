@@ -5,9 +5,11 @@ import Link from "next/link";
 import { useState } from "react";
 
 import { getPublicStateTeaser } from "../../content/results/state-content/public";
-import type { AvatarPresentation } from "../../domain/avatar-presentation";
 import type { DevelopmentPreviewResultPayload } from "../../domain/result-delivery/full-experience";
+import type { ResultSessionId } from "../../domain/result-delivery/contract";
 import type { StudyAbroadStateSnapshot } from "../../domain/study-abroad-state";
+import type { LocalizedText } from "../../domain/type-system";
+import type { AvatarPresentation } from "../../domain/avatar-presentation";
 import type {
   AssessmentLocale,
   AssessmentMode,
@@ -80,15 +82,19 @@ export function ResultGate({
   locale,
   mode,
   state,
-  avatarPresentation,
+  stateTeaser,
+  resultSessionId,
   devResultPreviewEnabled = false,
   headingRef,
   onBack,
 }: Readonly<{
   locale: AssessmentLocale;
   mode: AssessmentMode;
-  state: StudyAbroadStateSnapshot;
-  avatarPresentation: AvatarPresentation;
+  state?: StudyAbroadStateSnapshot;
+  stateTeaser?: LocalizedText;
+  resultSessionId?: ResultSessionId;
+  /** Legacy render-only prop; DEV authorization now resolves this server-side. */
+  avatarPresentation?: AvatarPresentation;
   devResultPreviewEnabled?: boolean;
   headingRef: RefObject<HTMLHeadingElement | null>;
   onBack?: () => void;
@@ -98,7 +104,7 @@ export function ResultGate({
   const [previewStatus, setPreviewStatus] =
     useState<"idle" | "loading" | "error">("idle");
   const content = resultGateCopy[locale];
-  const teaser = getPublicStateTeaser(state.stage, state.primaryFocus);
+  const teaser = stateTeaser ?? (state ? getPublicStateTeaser(state.stage, state.primaryFocus).teaserHook : undefined);
   const devCopy = devPreviewCopy[locale];
 
   if (previewPayload) {
@@ -121,7 +127,7 @@ export function ResultGate({
       const response = await fetch("/api/dev/result-preview", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ assessmentMode: mode, avatarPresentation }),
+        body: JSON.stringify({ resultSessionId }),
       });
       if (!response.ok) throw new Error("Preview authorization failed.");
       const payload = (await response.json()) as DevelopmentPreviewResultPayload;
@@ -148,7 +154,7 @@ export function ResultGate({
         <h1 id="assessment-heading" ref={headingRef} tabIndex={-1}>
           {content.teaserLabel}
         </h1>
-        <p>{teaser.teaserHook[locale]}</p>
+        <p>{teaser?.[locale] ?? ""}</p>
       </section>
 
       <section className="locked-personality" aria-labelledby="locked-personality-title">
@@ -173,7 +179,7 @@ export function ResultGate({
 
       <ResultUnlockSelection locale={locale} mode={mode} />
 
-      {devResultPreviewEnabled ? (
+      {devResultPreviewEnabled && resultSessionId ? (
         <section className="dev-preview-panel" aria-labelledby="dev-preview-title">
           <span className="dev-preview-panel__badge">{devCopy.badge}</span>
           <h2 id="dev-preview-title">{devCopy.heading}</h2>

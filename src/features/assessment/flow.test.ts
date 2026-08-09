@@ -10,7 +10,7 @@ import {
   assessmentHref,
   canCompleteAssessment,
   completeAssessment,
-  continueToResultGate,
+  createResultSessionInput,
   continueToStateQuestions,
   createAssessmentSession,
   goBack,
@@ -39,7 +39,7 @@ function addRequiredState(initial: AssessmentSession): AssessmentSession {
   session = answerStateQuestion(session, 27, null);
   session = answerStateQuestion(session, 28, "active");
   session = selectAvatarPresentation(session, "masculine");
-  return continueToResultGate(session);
+  return session;
 }
 
 describe("Assessment Flow V1", () => {
@@ -101,7 +101,7 @@ describe("Assessment Flow V1", () => {
 
   it("keeps State changes outside the personality result", () => {
     const personalityOnly = answerAllPersonality();
-    const firstCompletion = addRequiredState(personalityOnly).completion!;
+    const firstInput = createResultSessionInput(addRequiredState(personalityOnly))!;
 
     let alternative = continueToStateQuestions(personalityOnly);
     alternative = answerStateQuestion(alternative, 25, "post-abroad");
@@ -113,12 +113,10 @@ describe("Assessment Flow V1", () => {
     );
     alternative = answerStateQuestion(alternative, 28, "transitioning");
     alternative = selectAvatarPresentation(alternative, "feminine");
-    alternative = continueToResultGate(alternative);
+    const alternativeInput = createResultSessionInput(alternative)!;
 
-    expect(alternative.completion?.personality).toEqual(firstCompletion.personality);
-    expect(alternative.completion?.studyAbroadState).not.toEqual(
-      firstCompletion.studyAbroadState,
-    );
+    expect(alternativeInput.personalityAnswers).toEqual(firstInput.personalityAnswers);
+    expect(alternativeInput.studyAbroadState).not.toEqual(firstInput.studyAbroadState);
   });
 
   it("supports no secondary focus and rejects a duplicate of primary focus", () => {
@@ -145,9 +143,9 @@ describe("Assessment Flow V1", () => {
     expect(canCompleteAssessment(personalityOnly)).toBe(false);
 
     const complete = addRequiredState(personalityOnly);
-    expect(complete.step).toEqual({ kind: "complete" });
-    expect(complete.completion?.personality.scoredQuestionCount).toBe(24);
-    expect(complete.completion?.studyAbroadState.stateTaxonomyVersion).toBe(
+    expect(complete.step).toEqual({ kind: "avatar-presentation" });
+    expect(createResultSessionInput(complete)?.personalityAnswers).toHaveLength(24);
+    expect(createResultSessionInput(complete)?.studyAbroadState.stateTaxonomyVersion).toBe(
       "study-abroad-state-v1",
     );
   });
@@ -161,14 +159,13 @@ describe("Assessment Flow V1", () => {
 
     expect(session.step).toEqual({ kind: "avatar-presentation" });
     expect(session.avatarPresentation).toBeUndefined();
-    expect(session.completion).toBeUndefined();
-    expect(continueToResultGate(session)).toBe(session);
+    expect(createResultSessionInput(session)).toBeUndefined();
 
     const selected = selectAvatarPresentation(session, "feminine");
-    const completed = continueToResultGate(selected);
+    const resultInput = createResultSessionInput(selected);
     expect(selected.avatarPresentation).toBe("feminine");
-    expect(completed.step).toEqual({ kind: "complete" });
-    expect(completed.completion?.personality).toEqual(completeAssessment(selected)?.personality);
+    expect(resultInput?.assessmentMode).toBe("quick");
+    expect(resultInput?.studyAbroadState).toEqual(completeAssessment(selected));
   });
 
   it("keeps protected identity and premium modules out of the completion UI", () => {
@@ -196,17 +193,12 @@ describe("Assessment Flow V1", () => {
     expect(english.stateAnswers).toEqual(session.stateAnswers);
   });
 
-  it("switches result-gate language without changing either completed result", () => {
+  it("switches language without changing completion evidence", () => {
     const completed = addRequiredState(answerAllPersonality());
     const english = setAssessmentLocale(completed, "en");
 
-    expect(completed.step).toEqual({ kind: "complete" });
+    expect(completed.step).toEqual({ kind: "avatar-presentation" });
     expect(english.step).toEqual(completed.step);
-    expect(english.completion?.personality).toEqual(
-      completed.completion?.personality,
-    );
-    expect(english.completion?.studyAbroadState).toEqual(
-      completed.completion?.studyAbroadState,
-    );
+    expect(createResultSessionInput(english)).toEqual(createResultSessionInput(completed));
   });
 });

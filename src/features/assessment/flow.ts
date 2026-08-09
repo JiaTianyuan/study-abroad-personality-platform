@@ -8,12 +8,11 @@ import {
   type BilingualStateQuestion,
 } from "../../content/assessment";
 import {
-  scoreAssessment,
   type AssessmentAnswer,
-  type AssessmentScoreResult,
   type BinaryAnswerValue,
   type QuestionId,
 } from "../../domain/scoring";
+import type { ResultSessionCreationInput } from "../../domain/result-delivery/contract";
 import {
   createStudyAbroadStateSnapshot,
   isStudyAbroadActivityPhase,
@@ -35,19 +34,13 @@ export type BehavioralAssessmentQuestion =
 export type AssessmentStep =
   | Readonly<{ kind: "question"; sequence: number }>
   | Readonly<{ kind: "state-transition" }>
-  | Readonly<{ kind: "avatar-presentation" }>
-  | Readonly<{ kind: "complete" }>;
+  | Readonly<{ kind: "avatar-presentation" }>;
 
 export type StateAnswerDraft = Readonly<{
   stage?: StudyAbroadStage;
   primaryFocus?: StudyAbroadFocus;
   secondaryFocus?: StudyAbroadFocus | null;
   activityPhase?: StudyAbroadActivityPhase;
-}>;
-
-export type AssessmentCompletion = Readonly<{
-  personality: AssessmentScoreResult;
-  studyAbroadState: StudyAbroadStateSnapshot;
 }>;
 
 export type AssessmentSession = Readonly<{
@@ -57,7 +50,6 @@ export type AssessmentSession = Readonly<{
   personalityAnswers: Readonly<Partial<Record<QuestionId, BinaryAnswerValue>>>;
   stateAnswers: StateAnswerDraft;
   avatarPresentation?: AvatarPresentation;
-  completion?: AssessmentCompletion;
 }>;
 
 export function localeFromParam(value: string | undefined): AssessmentLocale {
@@ -120,7 +112,6 @@ export function answerPersonalityQuestion(
 
   return {
     ...session,
-    completion: undefined,
     personalityAnswers: { ...session.personalityAnswers, [questionId]: value },
     step:
       sequence === personalityQuestionCount
@@ -205,7 +196,7 @@ export function answerStateQuestion(
     return session;
   }
 
-  const updated = { ...session, completion: undefined, stateAnswers };
+  const updated = { ...session, stateAnswers };
   if (sequence < definition.totalScreenCount) {
     return { ...updated, step: { kind: "question", sequence: sequence + 1 } };
   }
@@ -220,35 +211,31 @@ export function selectAvatarPresentation(
   avatarPresentation: AvatarPresentation,
 ): AssessmentSession {
   if (session.step.kind !== "avatar-presentation") return session;
-  return { ...session, avatarPresentation, completion: undefined };
+  return { ...session, avatarPresentation };
 }
 
-export function continueToResultGate(
+export function createResultSessionInput(
   session: AssessmentSession,
-): AssessmentSession {
+): ResultSessionCreationInput | undefined {
   if (session.step.kind !== "avatar-presentation" || !session.avatarPresentation) {
-    return session;
+    return undefined;
   }
-  const completion = completeAssessment(session);
-  return completion
-    ? { ...session, completion, step: { kind: "complete" } }
-    : session;
+  const studyAbroadState = completeAssessment(session);
+  if (!studyAbroadState) return undefined;
+  return {
+    assessmentMode: session.mode,
+    personalityAnswers: personalityAnswerList(session),
+    studyAbroadState,
+    avatarPresentation: session.avatarPresentation,
+  };
 }
 
 export function goBack(session: AssessmentSession): AssessmentSession {
   const definition = assessmentDefinition(session.mode);
-  if (session.step.kind === "complete") {
-    return {
-      ...session,
-      completion: undefined,
-      step: { kind: "avatar-presentation" },
-    };
-  }
   if (session.step.kind === "avatar-presentation") {
     return {
       ...session,
       avatarPresentation: undefined,
-      completion: undefined,
       step: { kind: "question", sequence: definition.totalScreenCount },
     };
   }
@@ -294,22 +281,13 @@ export function canCompleteAssessment(session: AssessmentSession): boolean {
 
 export function completeAssessment(
   session: AssessmentSession,
-): AssessmentCompletion | undefined {
+): StudyAbroadStateSnapshot | undefined {
   if (!canCompleteAssessment(session)) return undefined;
-
-  const personality = scoreAssessment(
-    assessmentDefinition(session.mode).personalityQuestionBank,
-    {
-      mode: session.mode === "advanced" ? "deep" : "quick",
-      answers: personalityAnswerList(session),
-    },
-  );
-  const studyAbroadState = createStudyAbroadStateSnapshot({
+  return createStudyAbroadStateSnapshot({
     stage: session.stateAnswers.stage!,
     primaryFocus: session.stateAnswers.primaryFocus!,
     secondaryFocus: session.stateAnswers.secondaryFocus ?? null,
     activityPhase: session.stateAnswers.activityPhase!,
   });
 
-  return { personality, studyAbroadState };
 }

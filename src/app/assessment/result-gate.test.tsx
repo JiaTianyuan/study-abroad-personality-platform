@@ -9,6 +9,9 @@ import { getPublicStateTeaser } from "../../content/results/state-content/public
 import { getLockedStateReveal } from "../../content/results/state-content/restricted-index";
 import { createStudyAbroadStateSnapshot } from "../../domain/study-abroad-state";
 import { ResultGate } from "./result-gate";
+import type { ResultSessionId } from "../../domain/result-delivery/contract";
+
+const resultSessionId = "018f47a2-91ab-7abc-8def-1234567890ab" as ResultSessionId;
 
 const state = createStudyAbroadStateSnapshot({
   stage: "pre-abroad",
@@ -125,6 +128,7 @@ describe("Result Gate V1", () => {
         mode="quick"
         state={state}
         avatarPresentation="feminine"
+        resultSessionId={resultSessionId}
         devResultPreviewEnabled
         headingRef={createRef()}
       />,
@@ -135,6 +139,7 @@ describe("Result Gate V1", () => {
         mode="advanced"
         state={state}
         avatarPresentation="masculine"
+        resultSessionId={resultSessionId}
         devResultPreviewEnabled
         headingRef={createRef()}
       />,
@@ -153,17 +158,16 @@ describe("Result Gate V1", () => {
     expect(english).not.toContain("The Groupchat General");
   });
 
-  it("is the only completion UI reached by the assessment experience", () => {
+  it("is reached only through an opaque persistent result route", () => {
     const directory = dirname(fileURLToPath(import.meta.url));
     const experience = readFileSync(
       join(directory, "assessment-experience.tsx"),
       "utf8",
     );
 
-    expect(experience).toContain('session.step.kind === "complete" && session.completion');
-    expect(experience).toContain("<ResultGate");
-    expect(experience).toContain("mode={session.mode}");
-    expect(experience).toContain("state={session.completion.studyAbroadState}");
-    expect(experience).not.toContain("completion.personality");
+    expect(experience).toContain('fetch("/api/result-sessions"');
+    expect(experience).toContain("window.location.assign(`/result/${payload.resultSessionId}");
+    expect(experience).not.toContain("<ResultGate");
+    expect(experience).not.toMatch(/scoreAssessment|typeCode|completion[.]personality/);
   });
 });

@@ -21,13 +21,15 @@ export type ResultSessionId = string & {
  * A claimed PersonalityTypeCode or entitlement is deliberately not accepted.
  */
 export type ResultSessionCreationInput = Readonly<{
-  mode: EntitlementAssessmentMode;
-  locale: "zh-CN" | "en";
-  questionBankVersion: string;
-  scoringRulesVersion: string;
-  answers: readonly AssessmentAnswer[];
+  assessmentMode: EntitlementAssessmentMode;
+  personalityAnswers: readonly AssessmentAnswer[];
   studyAbroadState: StudyAbroadStateSnapshot;
   avatarPresentation: AvatarPresentation;
+}>;
+
+export type ResultSessionCreationResponse = Readonly<{
+  resultSessionId: ResultSessionId;
+  publicResult: PublicResultPayload;
 }>;
 
 export type PublicUnlockOffer = Readonly<{
@@ -40,6 +42,7 @@ export type PublicResultPayload = Readonly<{
   kind: "public";
   contractVersion: typeof RESULT_DELIVERY_CONTRACT_VERSION;
   resultSessionId: ResultSessionId;
+  assessmentMode: EntitlementAssessmentMode;
   stateTeaser: LocalizedText;
   resultGate: Readonly<{
     portraitPlaceholder: "abstract-locked-silhouette";

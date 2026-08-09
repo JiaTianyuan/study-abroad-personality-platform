@@ -1,0 +1,2368 @@
+{
+  "globalRules": {
+    "project": "ROAMTYPE",
+    "version": "visual-dna-v1",
+    "portrait_output": "512x768 transparent PNG",
+    "design_grid": "32x48",
+    "scale": "nearest-neighbor x16",
+    "body_style": "full-body, slightly big-head but not chibi, premium low-pixel collectible",
+    "outline": "1 px dark outline on key silhouette areas only",
+    "shading": "base + one shadow layer maximum",
+    "palette": "8-12 effective colors per character",
+    "background": "transparent; no scenery",
+    "gender_rule": "masculine/feminine presentation only; same personality DNA; no stereotype shortcuts",
+    "differentiation_rule": "Every type must differ in silhouette + pose + primary prop + clothing DNA + color DNA + micro-behavior. Do not make 81 phone-holding recolors.",
+    "perler_rule": "Portrait is the source of truth; perler pattern is derived from the approved 32x48 bead-safe portrait, not separately re-invented."
+  },
+  "records": [
+    {
+      "code": "NWGC",
+      "name": {
+        "zhCN": "人形留学项目经理",
+        "en": "The Groupchat General"
+      },
+      "status": "frozen-gold",
+      "visualHook": {
+        "zhCN": "人形留学项目经理的视觉核心：定向清晰、先找正确版本，有秩序、能把多人节奏排起来，同时带着向外组人、让局真正启动和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Groupchat General: directional, anchored, finds the reliable version first; coordinated and visibly organized; with outward-facing and group-starting and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; one deliberate step, shoulders squared; open chest / outward cue; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "phone",
+      "secondaryProp": "keycard",
+      "outfitDna": "short jacket over hoodie, straight-leg trousers, sneakers, crossbody strap",
+      "paletteDna": "base=navy; secondary=cream; social accent=teal; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, straight-leg trousers, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NWGR",
+      "name": {
+        "zhCN": "Plan B总指挥",
+        "en": "The Backup Plan Dealer"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "Plan B总指挥的视觉核心：定向清晰、先找正确版本，有秩序、能把多人节奏排起来，同时带着向外组人、让局真正启动和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Backup Plan Dealer: directional, anchored, finds the reliable version first; coordinated and visibly organized; with outward-facing and group-starting and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; one deliberate step, shoulders squared; open chest / outward cue; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "phone",
+      "secondaryProp": "lanyard",
+      "outfitDna": "short jacket over hoodie, straight-leg trousers, sneakers, crossbody strap",
+      "paletteDna": "base=navy; secondary=cream; social accent=teal; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, straight-leg trousers, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NWGU",
+      "name": {
+        "zhCN": "行程表压舱石",
+        "en": "The Itinerary Anchor"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "行程表压舱石的视觉核心：定向清晰、先找正确版本，有秩序、能把多人节奏排起来，同时带着向外组人、让局真正启动和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Itinerary Anchor: directional, anchored, finds the reliable version first; coordinated and visibly organized; with outward-facing and group-starting and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; one deliberate step, shoulders squared; open chest / outward cue; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "crossbody tote",
+      "secondaryProp": "water bottle",
+      "outfitDna": "short jacket over hoodie, straight-leg trousers, sneakers, crossbody strap",
+      "paletteDna": "base=navy; secondary=cream; social accent=teal; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, straight-leg trousers, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: crossbody tote, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NWKC",
+      "name": {
+        "zhCN": "破冰环节课代表",
+        "en": "The Icebreaker-in-Chief"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "破冰环节课代表的视觉核心：定向清晰、先找正确版本，有秩序、能把多人节奏排起来，同时带着点火、制造气氛和第一步和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Icebreaker-in-Chief: directional, anchored, finds the reliable version first; coordinated and visibly organized; with spark-like, animated, starts momentum and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; one deliberate step, shoulders squared; small animated gesture / lifted elbow; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "mini speaker",
+      "secondaryProp": "mini umbrella",
+      "outfitDna": "short jacket over hoodie, straight-leg trousers, sneakers, open outer layer",
+      "paletteDna": "base=navy; secondary=cream; social accent=orange; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, straight-leg trousers, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: mini speaker, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NWKR",
+      "name": {
+        "zhCN": "计划崩了还能主持",
+        "en": "The Pivot Party Host"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "计划崩了还能主持的视觉核心：定向清晰、先找正确版本，有秩序、能把多人节奏排起来，同时带着点火、制造气氛和第一步和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Pivot Party Host: directional, anchored, finds the reliable version first; coordinated and visibly organized; with spark-like, animated, starts momentum and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; one deliberate step, shoulders squared; small animated gesture / lifted elbow; asymmetrical diagonal detail.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "phone",
+      "secondaryProp": "water bottle",
+      "outfitDna": "short jacket over hoodie, straight-leg trousers, sneakers, open outer layer",
+      "paletteDna": "base=navy; secondary=cream; social accent=orange; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, straight-leg trousers, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NWKU",
+      "name": {
+        "zhCN": "冷场缓冲带",
+        "en": "The Awkward-Silence Whisperer"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "冷场缓冲带的视觉核心：定向清晰、先找正确版本，有秩序、能把多人节奏排起来，同时带着点火、制造气氛和第一步和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Awkward-Silence Whisperer: directional, anchored, finds the reliable version first; coordinated and visibly organized; with spark-like, animated, starts momentum and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; one deliberate step, shoulders squared; small animated gesture / lifted elbow; soft rounded detail.",
+      "pose": "身体略侧，重心收住，像正在听完别人最后一句再接话。",
+      "primaryProp": "earbuds case",
+      "secondaryProp": "mini umbrella",
+      "outfitDna": "short jacket over hoodie, straight-leg trousers, sneakers, open outer layer",
+      "paletteDna": "base=navy; secondary=cream; social accent=orange; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, straight-leg trousers, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "耳机盒只作为社交电量/倾听节奏的暗示，不做音乐人设。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: earbuds case, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NWLC",
+      "name": {
+        "zhCN": "群聊上下文考古王",
+        "en": "The Receipts Librarian"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "群聊上下文考古王的视觉核心：定向清晰、先找正确版本，有秩序、能把多人节奏排起来，同时带着接球、观察、让别人舒服和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Receipts Librarian: directional, anchored, finds the reliable version first; coordinated and visibly organized; with listener-responder energy, tuned to others and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; one deliberate step, shoulders squared; half-turn / listening angle; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "notebook",
+      "secondaryProp": "lanyard",
+      "outfitDna": "short jacket over hoodie, straight-leg trousers, sneakers, small shoulder bag",
+      "paletteDna": "base=navy; secondary=cream; social accent=sage; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, straight-leg trousers, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: notebook, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NWLR",
+      "name": {
+        "zhCN": "温柔版Plan B",
+        "en": "The Soft-Pivot Friend"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "温柔版Plan B的视觉核心：定向清晰、先找正确版本，有秩序、能把多人节奏排起来，同时带着接球、观察、让别人舒服和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Soft-Pivot Friend: directional, anchored, finds the reliable version first; coordinated and visibly organized; with listener-responder energy, tuned to others and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; one deliberate step, shoulders squared; half-turn / listening angle; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "folded transit map",
+      "secondaryProp": "water bottle",
+      "outfitDna": "short jacket over hoodie, straight-leg trousers, sneakers, small shoulder bag",
+      "paletteDna": "base=navy; secondary=cream; social accent=sage; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, straight-leg trousers, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: folded transit map, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NWLU",
+      "name": {
+        "zhCN": "大家都先别慌",
+        "en": "The Human Deep Breath"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "大家都先别慌的视觉核心：定向清晰、先找正确版本，有秩序、能把多人节奏排起来，同时带着接球、观察、让别人舒服和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Human Deep Breath: directional, anchored, finds the reliable version first; coordinated and visibly organized; with listener-responder energy, tuned to others and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; one deliberate step, shoulders squared; half-turn / listening angle; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "phone",
+      "secondaryProp": "transit card",
+      "outfitDna": "short jacket over hoodie, straight-leg trousers, sneakers, small shoulder bag",
+      "paletteDna": "base=navy; secondary=cream; social accent=sage; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, straight-leg trousers, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NXGC",
+      "name": {
+        "zhCN": "攻略模板批发商",
+        "en": "The Spreadsheet Matchmaker"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "攻略模板批发商的视觉核心：定向清晰、先找正确版本，动作简洁、少废步骤，同时带着向外组人、让局真正启动和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Spreadsheet Matchmaker: directional, anchored, finds the reliable version first; streamlined and minimal; with outward-facing and group-starting and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; compact stance, efficient hand placement; open chest / outward cue; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "phone",
+      "secondaryProp": "transit card",
+      "outfitDna": "short jacket over hoodie, clean tapered pants, sneakers, crossbody strap",
+      "paletteDna": "base=navy; secondary=stone; social accent=teal; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, clean tapered pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NXGR",
+      "name": {
+        "zhCN": "一键建群外挂",
+        "en": "The Shortcut Ringleader"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "一键建群外挂的视觉核心：定向清晰、先找正确版本，动作简洁、少废步骤，同时带着向外组人、让局真正启动和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Shortcut Ringleader: directional, anchored, finds the reliable version first; streamlined and minimal; with outward-facing and group-starting and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; compact stance, efficient hand placement; open chest / outward cue; asymmetrical diagonal detail.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "phone",
+      "secondaryProp": "transit card",
+      "outfitDna": "short jacket over hoodie, clean tapered pants, sneakers, crossbody strap",
+      "paletteDna": "base=navy; secondary=stone; social accent=teal; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, clean tapered pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NXGU",
+      "name": {
+        "zhCN": "一条消息就成局",
+        "en": "The Low-Key Ringleader"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "一条消息就成局的视觉核心：定向清晰、先找正确版本，动作简洁、少废步骤，同时带着向外组人、让局真正启动和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Low-Key Ringleader: directional, anchored, finds the reliable version first; streamlined and minimal; with outward-facing and group-starting and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; compact stance, efficient hand placement; open chest / outward cue; soft rounded detail.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "phone",
+      "secondaryProp": "snack pouch",
+      "outfitDna": "short jacket over hoodie, clean tapered pants, sneakers, crossbody strap",
+      "paletteDna": "base=navy; secondary=stone; social accent=teal; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, clean tapered pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NXKC",
+      "name": {
+        "zhCN": "话题快捷键本键",
+        "en": "The Conversation Cheat Code"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "话题快捷键本键的视觉核心：定向清晰、先找正确版本，动作简洁、少废步骤，同时带着点火、制造气氛和第一步和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Conversation Cheat Code: directional, anchored, finds the reliable version first; streamlined and minimal; with spark-like, animated, starts momentum and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; compact stance, efficient hand placement; small animated gesture / lifted elbow; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "mini speaker",
+      "secondaryProp": "sticky-note strip",
+      "outfitDna": "short jacket over hoodie, clean tapered pants, sneakers, open outer layer",
+      "paletteDna": "base=navy; secondary=stone; social accent=orange; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, clean tapered pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: mini speaker, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NXKR",
+      "name": {
+        "zhCN": "冷场刷新键",
+        "en": "The Vibe Reset Button"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "冷场刷新键的视觉核心：定向清晰、先找正确版本，动作简洁、少废步骤，同时带着点火、制造气氛和第一步和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Vibe Reset Button: directional, anchored, finds the reliable version first; streamlined and minimal; with spark-like, animated, starts momentum and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; compact stance, efficient hand placement; small animated gesture / lifted elbow; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "phone",
+      "secondaryProp": "sticky-note strip",
+      "outfitDna": "short jacket over hoodie, clean tapered pants, sneakers, open outer layer",
+      "paletteDna": "base=navy; secondary=stone; social accent=orange; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, clean tapered pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NXKU",
+      "name": {
+        "zhCN": "三句话破冰流",
+        "en": "The Soft-Launch Charmer"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "三句话破冰流的视觉核心：定向清晰、先找正确版本，动作简洁、少废步骤，同时带着点火、制造气氛和第一步和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Soft-Launch Charmer: directional, anchored, finds the reliable version first; streamlined and minimal; with spark-like, animated, starts momentum and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; compact stance, efficient hand placement; small animated gesture / lifted elbow; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "phone",
+      "secondaryProp": "sticky-note strip",
+      "outfitDna": "short jacket over hoodie, clean tapered pants, sneakers, open outer layer",
+      "paletteDna": "base=navy; secondary=stone; social accent=orange; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, clean tapered pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NXLC",
+      "name": {
+        "zhCN": "人际信号说明书",
+        "en": "The Social Decoder Ring"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "人际信号说明书的视觉核心：定向清晰、先找正确版本，动作简洁、少废步骤，同时带着接球、观察、让别人舒服和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Social Decoder Ring: directional, anchored, finds the reliable version first; streamlined and minimal; with listener-responder energy, tuned to others and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; compact stance, efficient hand placement; half-turn / listening angle; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "notebook",
+      "secondaryProp": "transit card",
+      "outfitDna": "short jacket over hoodie, clean tapered pants, sneakers, small shoulder bag",
+      "paletteDna": "base=navy; secondary=stone; social accent=sage; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, clean tapered pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: notebook, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NXLR",
+      "name": {
+        "zhCN": "聊不动就换频道",
+        "en": "The Quiet Pivot"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "聊不动就换频道的视觉核心：定向清晰、先找正确版本，动作简洁、少废步骤，同时带着接球、观察、让别人舒服和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Quiet Pivot: directional, anchored, finds the reliable version first; streamlined and minimal; with listener-responder energy, tuned to others and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; compact stance, efficient hand placement; half-turn / listening angle; asymmetrical diagonal detail.",
+      "pose": "身体略侧，重心收住，像正在听完别人最后一句再接话。",
+      "primaryProp": "earbuds case",
+      "secondaryProp": "keycard",
+      "outfitDna": "short jacket over hoodie, clean tapered pants, sneakers, small shoulder bag",
+      "paletteDna": "base=navy; secondary=stone; social accent=sage; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, clean tapered pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "耳机盒只作为社交电量/倾听节奏的暗示，不做音乐人设。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: earbuds case, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NXLU",
+      "name": {
+        "zhCN": "社交省电常驻户",
+        "en": "The Social Battery Saver"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "社交省电常驻户的视觉核心：定向清晰、先找正确版本，动作简洁、少废步骤，同时带着接球、观察、让别人舒服和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Social Battery Saver: directional, anchored, finds the reliable version first; streamlined and minimal; with listener-responder energy, tuned to others and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; compact stance, efficient hand placement; half-turn / listening angle; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "earbuds case",
+      "secondaryProp": "keycard",
+      "outfitDna": "short jacket over hoodie, clean tapered pants, sneakers, small shoulder bag",
+      "paletteDna": "base=navy; secondary=stone; social accent=sage; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, clean tapered pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "耳机盒只作为社交电量/倾听节奏的暗示，不做音乐人设。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: earbuds case, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NZGC",
+      "name": {
+        "zhCN": "DDL饭局双开王",
+        "en": "The Deadline Dinner Diplomat"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "DDL饭局双开王的视觉核心：定向清晰、先找正确版本，节奏松弛、但不掉线，同时带着向外组人、让局真正启动和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Deadline Dinner Diplomat: directional, anchored, finds the reliable version first; relaxed pacing without losing the thread; with outward-facing and group-starting and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; looser stance with weight on one leg; open chest / outward cue; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "digital timer",
+      "secondaryProp": "snack pouch",
+      "outfitDna": "short jacket over hoodie, relaxed straight pants, sneakers, crossbody strap",
+      "paletteDna": "base=navy; secondary=dusty blue; social accent=teal; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, relaxed straight pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: digital timer, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NZGR",
+      "name": {
+        "zhCN": "说改期就改期的局长",
+        "en": "The Rain-Check Ringleader"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "说改期就改期的局长的视觉核心：定向清晰、先找正确版本，节奏松弛、但不掉线，同时带着向外组人、让局真正启动和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Rain-Check Ringleader: directional, anchored, finds the reliable version first; relaxed pacing without losing the thread; with outward-facing and group-starting and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; looser stance with weight on one leg; open chest / outward cue; asymmetrical diagonal detail.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "phone",
+      "secondaryProp": "keycard",
+      "outfitDna": "short jacket over hoodie, relaxed straight pants, sneakers, crossbody strap",
+      "paletteDna": "base=navy; secondary=dusty blue; social accent=teal; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, relaxed straight pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NZGU",
+      "name": {
+        "zhCN": "行程松但人不散",
+        "en": "The Loose-Plan Anchor"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "行程松但人不散的视觉核心：定向清晰、先找正确版本，节奏松弛、但不掉线，同时带着向外组人、让局真正启动和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Loose-Plan Anchor: directional, anchored, finds the reliable version first; relaxed pacing without losing the thread; with outward-facing and group-starting and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; looser stance with weight on one leg; open chest / outward cue; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "crossbody tote",
+      "secondaryProp": "keycard",
+      "outfitDna": "short jacket over hoodie, relaxed straight pants, sneakers, crossbody strap",
+      "paletteDna": "base=navy; secondary=dusty blue; social accent=teal; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, relaxed straight pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: crossbody tote, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NZKC",
+      "name": {
+        "zhCN": "卡点出现显眼包",
+        "en": "The Perfect-Timing Menace"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "卡点出现显眼包的视觉核心：定向清晰、先找正确版本，节奏松弛、但不掉线，同时带着点火、制造气氛和第一步和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Perfect-Timing Menace: directional, anchored, finds the reliable version first; relaxed pacing without losing the thread; with spark-like, animated, starts momentum and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; looser stance with weight on one leg; small animated gesture / lifted elbow; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "digital timer",
+      "secondaryProp": "folded note",
+      "outfitDna": "short jacket over hoodie, relaxed straight pants, sneakers, open outer layer",
+      "paletteDna": "base=navy; secondary=dusty blue; social accent=orange; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, relaxed straight pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: digital timer, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NZKR",
+      "name": {
+        "zhCN": "转场比翻书还快",
+        "en": "The Plot-Twist Host"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "转场比翻书还快的视觉核心：定向清晰、先找正确版本，节奏松弛、但不掉线，同时带着点火、制造气氛和第一步和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Plot-Twist Host: directional, anchored, finds the reliable version first; relaxed pacing without losing the thread; with spark-like, animated, starts momentum and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; looser stance with weight on one leg; small animated gesture / lifted elbow; asymmetrical diagonal detail.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "phone",
+      "secondaryProp": "mini umbrella",
+      "outfitDna": "short jacket over hoodie, relaxed straight pants, sneakers, open outer layer",
+      "paletteDna": "base=navy; secondary=dusty blue; social accent=orange; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, relaxed straight pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NZKU",
+      "name": {
+        "zhCN": "慢热但负责热场",
+        "en": "The Slow-Burn Hype Friend"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "慢热但负责热场的视觉核心：定向清晰、先找正确版本，节奏松弛、但不掉线，同时带着点火、制造气氛和第一步和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Slow-Burn Hype Friend: directional, anchored, finds the reliable version first; relaxed pacing without losing the thread; with spark-like, animated, starts momentum and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; looser stance with weight on one leg; small animated gesture / lifted elbow; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "mini speaker",
+      "secondaryProp": "water bottle",
+      "outfitDna": "short jacket over hoodie, relaxed straight pants, sneakers, open outer layer",
+      "paletteDna": "base=navy; secondary=dusty blue; social accent=orange; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, relaxed straight pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: mini speaker, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NZLC",
+      "name": {
+        "zhCN": "回消息自带节拍器",
+        "en": "The Perfect-Timing Texter"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "回消息自带节拍器的视觉核心：定向清晰、先找正确版本，节奏松弛、但不掉线，同时带着接球、观察、让别人舒服和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Perfect-Timing Texter: directional, anchored, finds the reliable version first; relaxed pacing without losing the thread; with listener-responder energy, tuned to others and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; looser stance with weight on one leg; half-turn / listening angle; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "phone",
+      "secondaryProp": "folded note",
+      "outfitDna": "short jacket over hoodie, relaxed straight pants, sneakers, small shoulder bag",
+      "paletteDna": "base=navy; secondary=dusty blue; social accent=sage; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, relaxed straight pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NZLR",
+      "name": {
+        "zhCN": "计划变了我都在",
+        "en": "The Go-With-It Wingmate"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "计划变了我都在的视觉核心：定向清晰、先找正确版本，节奏松弛、但不掉线，同时带着接球、观察、让别人舒服和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Go-With-It Wingmate: directional, anchored, finds the reliable version first; relaxed pacing without losing the thread; with listener-responder energy, tuned to others and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; looser stance with weight on one leg; half-turn / listening angle; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "crossbody tote",
+      "secondaryProp": "transit card",
+      "outfitDna": "short jacket over hoodie, relaxed straight pants, sneakers, small shoulder bag",
+      "paletteDna": "base=navy; secondary=dusty blue; social accent=sage; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, relaxed straight pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: crossbody tote, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "NZLU",
+      "name": {
+        "zhCN": "人群里的软着陆",
+        "en": "The Soft-Landing Plus-One"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "人群里的软着陆的视觉核心：定向清晰、先找正确版本，节奏松弛、但不掉线，同时带着接球、观察、让别人舒服和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Soft-Landing Plus-One: directional, anchored, finds the reliable version first; relaxed pacing without losing the thread; with listener-responder energy, tuned to others and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "upright directional silhouette; looser stance with weight on one leg; half-turn / listening angle; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "crossbody tote",
+      "secondaryProp": "snack pouch",
+      "outfitDna": "short jacket over hoodie, relaxed straight pants, sneakers, small shoulder bag",
+      "paletteDna": "base=navy; secondary=dusty blue; social accent=sage; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and short jacket over hoodie, relaxed straight pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: crossbody tote, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BWGC",
+      "name": {
+        "zhCN": "选项表格建群王",
+        "en": "The Poll-and-Plan Captain"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "选项表格建群王的视觉核心：好奇试逛、边看边选，有秩序、能把多人节奏排起来，同时带着向外组人、让局真正启动和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Poll-and-Plan Captain: curious, exploratory, samples before committing; coordinated and visibly organized; with outward-facing and group-starting and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; one deliberate step, shoulders squared; open chest / outward cue; crisp vertical details.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "phone",
+      "secondaryProp": "lanyard",
+      "outfitDna": "overshirt over tee, straight-leg trousers, sneakers, crossbody strap",
+      "paletteDna": "base=denim; secondary=cream; social accent=teal; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, straight-leg trousers, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BWGR",
+      "name": {
+        "zhCN": "试完三家立刻开团",
+        "en": "The Taste-Test Ringleader"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "试完三家立刻开团的视觉核心：好奇试逛、边看边选，有秩序、能把多人节奏排起来，同时带着向外组人、让局真正启动和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Taste-Test Ringleader: curious, exploratory, samples before committing; coordinated and visibly organized; with outward-facing and group-starting and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; one deliberate step, shoulders squared; open chest / outward cue; asymmetrical diagonal detail.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "phone",
+      "secondaryProp": "keycard",
+      "outfitDna": "overshirt over tee, straight-leg trousers, sneakers, crossbody strap",
+      "paletteDna": "base=denim; secondary=cream; social accent=teal; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, straight-leg trousers, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BWGU",
+      "name": {
+        "zhCN": "大家慢慢选别急",
+        "en": "The No-Rush Organizer"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "大家慢慢选别急的视觉核心：好奇试逛、边看边选，有秩序、能把多人节奏排起来，同时带着向外组人、让局真正启动和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The No-Rush Organizer: curious, exploratory, samples before committing; coordinated and visibly organized; with outward-facing and group-starting and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; one deliberate step, shoulders squared; open chest / outward cue; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "crossbody tote",
+      "secondaryProp": "snack pouch",
+      "outfitDna": "overshirt over tee, straight-leg trousers, sneakers, crossbody strap",
+      "paletteDna": "base=denim; secondary=cream; social accent=teal; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, straight-leg trousers, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: crossbody tote, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BWKC",
+      "name": {
+        "zhCN": "好玩的都要试一圈",
+        "en": "The Vibe Scout"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "好玩的都要试一圈的视觉核心：好奇试逛、边看边选，有秩序、能把多人节奏排起来，同时带着点火、制造气氛和第一步和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Vibe Scout: curious, exploratory, samples before committing; coordinated and visibly organized; with spark-like, animated, starts momentum and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; one deliberate step, shoulders squared; small animated gesture / lifted elbow; crisp vertical details.",
+      "pose": "身体微转，头和视线先朝下一处有趣目标过去，步子轻。",
+      "primaryProp": "compact camera",
+      "secondaryProp": "mini umbrella",
+      "outfitDna": "overshirt over tee, straight-leg trousers, sneakers, open outer layer",
+      "paletteDna": "base=denim; secondary=cream; social accent=orange; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, straight-leg trousers, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: compact camera, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BWKR",
+      "name": {
+        "zhCN": "哪里好玩往哪拐",
+        "en": "The Good-Time Scout"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "哪里好玩往哪拐的视觉核心：好奇试逛、边看边选，有秩序、能把多人节奏排起来，同时带着点火、制造气氛和第一步和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Good-Time Scout: curious, exploratory, samples before committing; coordinated and visibly organized; with spark-like, animated, starts momentum and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; one deliberate step, shoulders squared; small animated gesture / lifted elbow; asymmetrical diagonal detail.",
+      "pose": "身体微转，头和视线先朝下一处有趣目标过去，步子轻。",
+      "primaryProp": "compact camera",
+      "secondaryProp": "transit card",
+      "outfitDna": "overshirt over tee, straight-leg trousers, sneakers, open outer layer",
+      "paletteDna": "base=denim; secondary=cream; social accent=orange; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, straight-leg trousers, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: compact camera, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BWKU",
+      "name": {
+        "zhCN": "先逛熟了再开麦",
+        "en": "The Warm-Up Wanderer"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "先逛熟了再开麦的视觉核心：好奇试逛、边看边选，有秩序、能把多人节奏排起来，同时带着点火、制造气氛和第一步和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Warm-Up Wanderer: curious, exploratory, samples before committing; coordinated and visibly organized; with spark-like, animated, starts momentum and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; one deliberate step, shoulders squared; small animated gesture / lifted elbow; soft rounded detail.",
+      "pose": "身体微转，头和视线先朝下一处有趣目标过去，步子轻。",
+      "primaryProp": "phone",
+      "secondaryProp": "transit card",
+      "outfitDna": "overshirt over tee, straight-leg trousers, sneakers, open outer layer",
+      "paletteDna": "base=denim; secondary=cream; social accent=orange; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, straight-leg trousers, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BWLC",
+      "name": {
+        "zhCN": "全群意见拼图王",
+        "en": "The Groupchat Anthropologist"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "全群意见拼图王的视觉核心：好奇试逛、边看边选，有秩序、能把多人节奏排起来，同时带着接球、观察、让别人舒服和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Groupchat Anthropologist: curious, exploratory, samples before committing; coordinated and visibly organized; with listener-responder energy, tuned to others and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; one deliberate step, shoulders squared; half-turn / listening angle; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "phone",
+      "secondaryProp": "folded note",
+      "outfitDna": "overshirt over tee, straight-leg trousers, sneakers, small shoulder bag",
+      "paletteDna": "base=denim; secondary=cream; social accent=sage; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, straight-leg trousers, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BWLR",
+      "name": {
+        "zhCN": "看完反馈再换台",
+        "en": "The Read-the-Room Reroute"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "看完反馈再换台的视觉核心：好奇试逛、边看边选，有秩序、能把多人节奏排起来，同时带着接球、观察、让别人舒服和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Read-the-Room Reroute: curious, exploratory, samples before committing; coordinated and visibly organized; with listener-responder energy, tuned to others and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; one deliberate step, shoulders squared; half-turn / listening angle; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "folded transit map",
+      "secondaryProp": "snack pouch",
+      "outfitDna": "overshirt over tee, straight-leg trousers, sneakers, small shoulder bag",
+      "paletteDna": "base=denim; secondary=cream; social accent=sage; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, straight-leg trousers, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: folded transit map, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BWLU",
+      "name": {
+        "zhCN": "角落观察常驻嘉宾",
+        "en": "The Quiet Corner Regular"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "角落观察常驻嘉宾的视觉核心：好奇试逛、边看边选，有秩序、能把多人节奏排起来，同时带着接球、观察、让别人舒服和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Quiet Corner Regular: curious, exploratory, samples before committing; coordinated and visibly organized; with listener-responder energy, tuned to others and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; one deliberate step, shoulders squared; half-turn / listening angle; soft rounded detail.",
+      "pose": "身体略侧，重心收住，像正在听完别人最后一句再接话。",
+      "primaryProp": "earbuds case",
+      "secondaryProp": "keycard",
+      "outfitDna": "overshirt over tee, straight-leg trousers, sneakers, small shoulder bag",
+      "paletteDna": "base=denim; secondary=cream; social accent=sage; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, straight-leg trousers, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "耳机盒只作为社交电量/倾听节奏的暗示，不做音乐人设。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: earbuds case, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BXGC",
+      "name": {
+        "zhCN": "攻略看十篇群建三个",
+        "en": "The Tab-Hoarding Host"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "攻略看十篇群建三个的视觉核心：好奇试逛、边看边选，动作简洁、少废步骤，同时带着向外组人、让局真正启动和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Tab-Hoarding Host: curious, exploratory, samples before committing; streamlined and minimal; with outward-facing and group-starting and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; compact stance, efficient hand placement; open chest / outward cue; crisp vertical details.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "phone",
+      "secondaryProp": "lanyard",
+      "outfitDna": "overshirt over tee, clean tapered pants, sneakers, crossbody strap",
+      "paletteDna": "base=denim; secondary=stone; social accent=teal; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, clean tapered pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BXGR",
+      "name": {
+        "zhCN": "好用就拉群本群",
+        "en": "The Find-It-Share-It Friend"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "好用就拉群本群的视觉核心：好奇试逛、边看边选，动作简洁、少废步骤，同时带着向外组人、让局真正启动和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Find-It-Share-It Friend: curious, exploratory, samples before committing; streamlined and minimal; with outward-facing and group-starting and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; compact stance, efficient hand placement; open chest / outward cue; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "crossbody tote",
+      "secondaryProp": "mini umbrella",
+      "outfitDna": "overshirt over tee, clean tapered pants, sneakers, crossbody strap",
+      "paletteDna": "base=denim; secondary=stone; social accent=teal; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, clean tapered pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: crossbody tote, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BXGU",
+      "name": {
+        "zhCN": "随缘搭子匹配成功",
+        "en": "The Zero-Pressure Plus-One"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "随缘搭子匹配成功的视觉核心：好奇试逛、边看边选，动作简洁、少废步骤，同时带着向外组人、让局真正启动和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Zero-Pressure Plus-One: curious, exploratory, samples before committing; streamlined and minimal; with outward-facing and group-starting and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; compact stance, efficient hand placement; open chest / outward cue; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "crossbody tote",
+      "secondaryProp": "sticky-note strip",
+      "outfitDna": "overshirt over tee, clean tapered pants, sneakers, crossbody strap",
+      "paletteDna": "base=denim; secondary=stone; social accent=teal; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, clean tapered pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: crossbody tote, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BXKC",
+      "name": {
+        "zhCN": "新鲜事自动播报",
+        "en": "The “You Have to See This” Friend"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "新鲜事自动播报的视觉核心：好奇试逛、边看边选，动作简洁、少废步骤，同时带着点火、制造气氛和第一步和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The “You Have to See This” Friend: curious, exploratory, samples before committing; streamlined and minimal; with spark-like, animated, starts momentum and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; compact stance, efficient hand placement; small animated gesture / lifted elbow; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "crossbody tote",
+      "secondaryProp": "sticky-note strip",
+      "outfitDna": "overshirt over tee, clean tapered pants, sneakers, open outer layer",
+      "paletteDna": "base=denim; secondary=stone; social accent=orange; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, clean tapered pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: crossbody tote, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BXKR",
+      "name": {
+        "zhCN": "话题热哪儿往哪儿",
+        "en": "The Topic-Hopping Gremlin"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "话题热哪儿往哪儿的视觉核心：好奇试逛、边看边选，动作简洁、少废步骤，同时带着点火、制造气氛和第一步和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Topic-Hopping Gremlin: curious, exploratory, samples before committing; streamlined and minimal; with spark-like, animated, starts momentum and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; compact stance, efficient hand placement; small animated gesture / lifted elbow; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "mini speaker",
+      "secondaryProp": "mini umbrella",
+      "outfitDna": "overshirt over tee, clean tapered pants, sneakers, open outer layer",
+      "paletteDna": "base=denim; secondary=stone; social accent=orange; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, clean tapered pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: mini speaker, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BXKU",
+      "name": {
+        "zhCN": "小声试麦大成功",
+        "en": "The Low-Key Icebreaker"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "小声试麦大成功的视觉核心：好奇试逛、边看边选，动作简洁、少废步骤，同时带着点火、制造气氛和第一步和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Low-Key Icebreaker: curious, exploratory, samples before committing; streamlined and minimal; with spark-like, animated, starts momentum and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; compact stance, efficient hand placement; small animated gesture / lifted elbow; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "mini speaker",
+      "secondaryProp": "mini umbrella",
+      "outfitDna": "overshirt over tee, clean tapered pants, sneakers, open outer layer",
+      "paletteDna": "base=denim; secondary=stone; social accent=orange; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, clean tapered pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: mini speaker, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BXLC",
+      "name": {
+        "zhCN": "人群细节收藏家",
+        "en": "The People-Watching Archivist"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "人群细节收藏家的视觉核心：好奇试逛、边看边选，动作简洁、少废步骤，同时带着接球、观察、让别人舒服和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The People-Watching Archivist: curious, exploratory, samples before committing; streamlined and minimal; with listener-responder energy, tuned to others and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; compact stance, efficient hand placement; half-turn / listening angle; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "notebook",
+      "secondaryProp": "mini umbrella",
+      "outfitDna": "overshirt over tee, clean tapered pants, sneakers, small shoulder bag",
+      "paletteDna": "base=denim; secondary=stone; social accent=sage; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, clean tapered pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: notebook, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BXLR",
+      "name": {
+        "zhCN": "看脸色自动换台",
+        "en": "The Read-the-Room Surfer"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "看脸色自动换台的视觉核心：好奇试逛、边看边选，动作简洁、少废步骤，同时带着接球、观察、让别人舒服和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Read-the-Room Surfer: curious, exploratory, samples before committing; streamlined and minimal; with listener-responder energy, tuned to others and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; compact stance, efficient hand placement; half-turn / listening angle; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "phone",
+      "secondaryProp": "keycard",
+      "outfitDna": "overshirt over tee, clean tapered pants, sneakers, small shoulder bag",
+      "paletteDna": "base=denim; secondary=stone; social accent=sage; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, clean tapered pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BXLU",
+      "name": {
+        "zhCN": "角落位也能聊整晚",
+        "en": "The Corner-Seat Confidant"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "角落位也能聊整晚的视觉核心：好奇试逛、边看边选，动作简洁、少废步骤，同时带着接球、观察、让别人舒服和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Corner-Seat Confidant: curious, exploratory, samples before committing; streamlined and minimal; with listener-responder energy, tuned to others and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; compact stance, efficient hand placement; half-turn / listening angle; soft rounded detail.",
+      "pose": "身体略侧，重心收住，像正在听完别人最后一句再接话。",
+      "primaryProp": "earbuds case",
+      "secondaryProp": "snack pouch",
+      "outfitDna": "overshirt over tee, clean tapered pants, sneakers, small shoulder bag",
+      "paletteDna": "base=denim; secondary=stone; social accent=sage; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, clean tapered pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "耳机盒只作为社交电量/倾听节奏的暗示，不做音乐人设。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: earbuds case, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BZGC",
+      "name": {
+        "zhCN": "周末局投票发起人",
+        "en": "The Weekend Poll Starter"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "周末局投票发起人的视觉核心：好奇试逛、边看边选，节奏松弛、但不掉线，同时带着向外组人、让局真正启动和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Weekend Poll Starter: curious, exploratory, samples before committing; relaxed pacing without losing the thread; with outward-facing and group-starting and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; looser stance with weight on one leg; open chest / outward cue; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "phone",
+      "secondaryProp": "transit card",
+      "outfitDna": "overshirt over tee, relaxed straight pants, sneakers, crossbody strap",
+      "paletteDna": "base=denim; secondary=dusty blue; social accent=teal; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, relaxed straight pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BZGR",
+      "name": {
+        "zhCN": "临时起意也能成团",
+        "en": "The Pop-Up Plan Magnet"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "临时起意也能成团的视觉核心：好奇试逛、边看边选，节奏松弛、但不掉线，同时带着向外组人、让局真正启动和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Pop-Up Plan Magnet: curious, exploratory, samples before committing; relaxed pacing without losing the thread; with outward-facing and group-starting and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; looser stance with weight on one leg; open chest / outward cue; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "phone",
+      "secondaryProp": "transit card",
+      "outfitDna": "overshirt over tee, relaxed straight pants, sneakers, crossbody strap",
+      "paletteDna": "base=denim; secondary=dusty blue; social accent=teal; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, relaxed straight pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BZGU",
+      "name": {
+        "zhCN": "松弛感组局代表",
+        "en": "The Casual Hangout MVP"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "松弛感组局代表的视觉核心：好奇试逛、边看边选，节奏松弛、但不掉线，同时带着向外组人、让局真正启动和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Casual Hangout MVP: curious, exploratory, samples before committing; relaxed pacing without losing the thread; with outward-facing and group-starting and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; looser stance with weight on one leg; open chest / outward cue; soft rounded detail.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "phone",
+      "secondaryProp": "snack pouch",
+      "outfitDna": "overshirt over tee, relaxed straight pants, sneakers, crossbody strap",
+      "paletteDna": "base=denim; secondary=dusty blue; social accent=teal; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, relaxed straight pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BZKC",
+      "name": {
+        "zhCN": "人多的地方有信号",
+        "en": "The Scene-Seeking Satellite"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "人多的地方有信号的视觉核心：好奇试逛、边看边选，节奏松弛、但不掉线，同时带着点火、制造气氛和第一步和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Scene-Seeking Satellite: curious, exploratory, samples before committing; relaxed pacing without losing the thread; with spark-like, animated, starts momentum and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; looser stance with weight on one leg; small animated gesture / lifted elbow; crisp vertical details.",
+      "pose": "身体微转，头和视线先朝下一处有趣目标过去，步子轻。",
+      "primaryProp": "compact camera",
+      "secondaryProp": "snack pouch",
+      "outfitDna": "overshirt over tee, relaxed straight pants, sneakers, open outer layer",
+      "paletteDna": "base=denim; secondary=dusty blue; social accent=orange; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, relaxed straight pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: compact camera, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BZKR",
+      "name": {
+        "zhCN": "气氛一到立刻转场",
+        "en": "The Vibe-Chasing Wildcard"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "气氛一到立刻转场的视觉核心：好奇试逛、边看边选，节奏松弛、但不掉线，同时带着点火、制造气氛和第一步和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Vibe-Chasing Wildcard: curious, exploratory, samples before committing; relaxed pacing without losing the thread; with spark-like, animated, starts momentum and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; looser stance with weight on one leg; small animated gesture / lifted elbow; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "folded transit map",
+      "secondaryProp": "keycard",
+      "outfitDna": "overshirt over tee, relaxed straight pants, sneakers, open outer layer",
+      "paletteDna": "base=denim; secondary=dusty blue; social accent=orange; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, relaxed straight pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: folded transit map, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BZKU",
+      "name": {
+        "zhCN": "混熟之前先热机",
+        "en": "The Slow-Burn Plus-One"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "混熟之前先热机的视觉核心：好奇试逛、边看边选，节奏松弛、但不掉线，同时带着点火、制造气氛和第一步和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Slow-Burn Plus-One: curious, exploratory, samples before committing; relaxed pacing without losing the thread; with spark-like, animated, starts momentum and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; looser stance with weight on one leg; small animated gesture / lifted elbow; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "crossbody tote",
+      "secondaryProp": "keycard",
+      "outfitDna": "overshirt over tee, relaxed straight pants, sneakers, open outer layer",
+      "paletteDna": "base=denim; secondary=dusty blue; social accent=orange; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, relaxed straight pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: crossbody tote, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BZLC",
+      "name": {
+        "zhCN": "八个群同时接得住",
+        "en": "The Multi-Chat Listener"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "八个群同时接得住的视觉核心：好奇试逛、边看边选，节奏松弛、但不掉线，同时带着接球、观察、让别人舒服和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Multi-Chat Listener: curious, exploratory, samples before committing; relaxed pacing without losing the thread; with listener-responder energy, tuned to others and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; looser stance with weight on one leg; half-turn / listening angle; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "phone",
+      "secondaryProp": "transit card",
+      "outfitDna": "overshirt over tee, relaxed straight pants, sneakers, small shoulder bag",
+      "paletteDna": "base=denim; secondary=dusty blue; social accent=sage; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, relaxed straight pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BZLR",
+      "name": {
+        "zhCN": "搭子换了也能接上",
+        "en": "The Social Shape-Shifter"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "搭子换了也能接上的视觉核心：好奇试逛、边看边选，节奏松弛、但不掉线，同时带着接球、观察、让别人舒服和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Social Shape-Shifter: curious, exploratory, samples before committing; relaxed pacing without losing the thread; with listener-responder energy, tuned to others and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; looser stance with weight on one leg; half-turn / listening angle; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "folded transit map",
+      "secondaryProp": "keycard",
+      "outfitDna": "overshirt over tee, relaxed straight pants, sneakers, small shoulder bag",
+      "paletteDna": "base=denim; secondary=dusty blue; social accent=sage; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, relaxed straight pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: folded transit map, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "BZLU",
+      "name": {
+        "zhCN": "边缘位最佳陪聊",
+        "en": "The Side-Seat Bestie"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "边缘位最佳陪聊的视觉核心：好奇试逛、边看边选，节奏松弛、但不掉线，同时带着接球、观察、让别人舒服和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Side-Seat Bestie: curious, exploratory, samples before committing; relaxed pacing without losing the thread; with listener-responder energy, tuned to others and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "open exploratory silhouette; looser stance with weight on one leg; half-turn / listening angle; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "crossbody tote",
+      "secondaryProp": "lanyard",
+      "outfitDna": "overshirt over tee, relaxed straight pants, sneakers, small shoulder bag",
+      "paletteDna": "base=denim; secondary=dusty blue; social accent=sage; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and overshirt over tee, relaxed straight pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: crossbody tote, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DWGC",
+      "name": {
+        "zhCN": "落地即开工总指挥",
+        "en": "The Day-One Ringleader"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "落地即开工总指挥的视觉核心：直接上手、边做边修，有秩序、能把多人节奏排起来，同时带着向外组人、让局真正启动和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Day-One Ringleader: hands-on, kinetic, solves while moving; coordinated and visibly organized; with outward-facing and group-starting and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; one deliberate step, shoulders squared; open chest / outward cue; crisp vertical details.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "phone",
+      "secondaryProp": "keycard",
+      "outfitDna": "utility jacket over tee, straight-leg trousers, sneakers, crossbody strap",
+      "paletteDna": "base=charcoal; secondary=cream; social accent=teal; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, straight-leg trousers, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DWGR",
+      "name": {
+        "zhCN": "边走边改路线王",
+        "en": "The Moving-Target Captain"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "边走边改路线王的视觉核心：直接上手、边做边修，有秩序、能把多人节奏排起来，同时带着向外组人、让局真正启动和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Moving-Target Captain: hands-on, kinetic, solves while moving; coordinated and visibly organized; with outward-facing and group-starting and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; one deliberate step, shoulders squared; open chest / outward cue; asymmetrical diagonal detail.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "folded transit map",
+      "secondaryProp": "transit card",
+      "outfitDna": "utility jacket over tee, straight-leg trousers, sneakers, crossbody strap",
+      "paletteDna": "base=charcoal; secondary=cream; social accent=teal; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, straight-leg trousers, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: folded transit map, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DWGU",
+      "name": {
+        "zhCN": "现场越乱我越稳",
+        "en": "The Chaos-Proof Captain"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "现场越乱我越稳的视觉核心：直接上手、边做边修，有秩序、能把多人节奏排起来，同时带着向外组人、让局真正启动和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Chaos-Proof Captain: hands-on, kinetic, solves while moving; coordinated and visibly organized; with outward-facing and group-starting and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; one deliberate step, shoulders squared; open chest / outward cue; soft rounded detail.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "crossbody tote",
+      "secondaryProp": "lanyard",
+      "outfitDna": "utility jacket over tee, straight-leg trousers, sneakers, crossbody strap",
+      "paletteDna": "base=charcoal; secondary=cream; social accent=teal; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, straight-leg trousers, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: crossbody tote, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DWKC",
+      "name": {
+        "zhCN": "开场三分钟显眼包",
+        "en": "The Instant Main Character"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "开场三分钟显眼包的视觉核心：直接上手、边做边修，有秩序、能把多人节奏排起来，同时带着点火、制造气氛和第一步和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Instant Main Character: hands-on, kinetic, solves while moving; coordinated and visibly organized; with spark-like, animated, starts momentum and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; one deliberate step, shoulders squared; small animated gesture / lifted elbow; crisp vertical details.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "mini speaker",
+      "secondaryProp": "water bottle",
+      "outfitDna": "utility jacket over tee, straight-leg trousers, sneakers, open outer layer",
+      "paletteDna": "base=charcoal; secondary=cream; social accent=orange; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, straight-leg trousers, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: mini speaker, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DWKR",
+      "name": {
+        "zhCN": "计划崩了接着嗨",
+        "en": "The Improv Party MVP"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "计划崩了接着嗨的视觉核心：直接上手、边做边修，有秩序、能把多人节奏排起来，同时带着点火、制造气氛和第一步和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Improv Party MVP: hands-on, kinetic, solves while moving; coordinated and visibly organized; with spark-like, animated, starts momentum and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; one deliberate step, shoulders squared; small animated gesture / lifted elbow; asymmetrical diagonal detail.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "mini speaker",
+      "secondaryProp": "transit card",
+      "outfitDna": "utility jacket over tee, straight-leg trousers, sneakers, open outer layer",
+      "paletteDna": "base=charcoal; secondary=cream; social accent=orange; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, straight-leg trousers, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: mini speaker, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DWKU",
+      "name": {
+        "zhCN": "热场但绝不炸场",
+        "en": "The Responsible Hype Friend"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "热场但绝不炸场的视觉核心：直接上手、边做边修，有秩序、能把多人节奏排起来，同时带着点火、制造气氛和第一步和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Responsible Hype Friend: hands-on, kinetic, solves while moving; coordinated and visibly organized; with spark-like, animated, starts momentum and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; one deliberate step, shoulders squared; small animated gesture / lifted elbow; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "mini speaker",
+      "secondaryProp": "keycard",
+      "outfitDna": "utility jacket over tee, straight-leg trousers, sneakers, open outer layer",
+      "paletteDna": "base=charcoal; secondary=cream; social accent=orange; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, straight-leg trousers, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: mini speaker, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DWLC",
+      "name": {
+        "zhCN": "现场谁缺手我补位",
+        "en": "The First to Pitch In"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "现场谁缺手我补位的视觉核心：直接上手、边做边修，有秩序、能把多人节奏排起来，同时带着接球、观察、让别人舒服和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The First to Pitch In: hands-on, kinetic, solves while moving; coordinated and visibly organized; with listener-responder energy, tuned to others and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; one deliberate step, shoulders squared; half-turn / listening angle; crisp vertical details.",
+      "pose": "袖口/手臂处于行动状态，身体前倾，像随时准备补上缺口。",
+      "primaryProp": "power bank",
+      "secondaryProp": "transit card",
+      "outfitDna": "utility jacket over tee, straight-leg trousers, sneakers, small shoulder bag",
+      "paletteDna": "base=charcoal; secondary=cream; social accent=sage; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, straight-leg trousers, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: power bank, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DWLR",
+      "name": {
+        "zhCN": "边接话边救场",
+        "en": "The Live-Fix Friend"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "边接话边救场的视觉核心：直接上手、边做边修，有秩序、能把多人节奏排起来，同时带着接球、观察、让别人舒服和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Live-Fix Friend: hands-on, kinetic, solves while moving; coordinated and visibly organized; with listener-responder energy, tuned to others and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; one deliberate step, shoulders squared; half-turn / listening angle; asymmetrical diagonal detail.",
+      "pose": "袖口/手臂处于行动状态，身体前倾，像随时准备补上缺口。",
+      "primaryProp": "power bank",
+      "secondaryProp": "lanyard",
+      "outfitDna": "utility jacket over tee, straight-leg trousers, sneakers, small shoulder bag",
+      "paletteDna": "base=charcoal; secondary=cream; social accent=sage; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, straight-leg trousers, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: power bank, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DWLU",
+      "name": {
+        "zhCN": "默默把全场接住",
+        "en": "The Human Safety Net"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "默默把全场接住的视觉核心：直接上手、边做边修，有秩序、能把多人节奏排起来，同时带着接球、观察、让别人舒服和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Human Safety Net: hands-on, kinetic, solves while moving; coordinated and visibly organized; with listener-responder energy, tuned to others and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; one deliberate step, shoulders squared; half-turn / listening angle; soft rounded detail.",
+      "pose": "袖口/手臂处于行动状态，身体前倾，像随时准备补上缺口。",
+      "primaryProp": "power bank",
+      "secondaryProp": "snack pouch",
+      "outfitDna": "utility jacket over tee, straight-leg trousers, sneakers, small shoulder bag",
+      "paletteDna": "base=charcoal; secondary=cream; social accent=sage; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, straight-leg trousers, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: power bank, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DXGC",
+      "name": {
+        "zhCN": "一上手就建流程",
+        "en": "The “There’s an Easier Way” Friend"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "一上手就建流程的视觉核心：直接上手、边做边修，动作简洁、少废步骤，同时带着向外组人、让局真正启动和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The “There’s an Easier Way” Friend: hands-on, kinetic, solves while moving; streamlined and minimal; with outward-facing and group-starting and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; compact stance, efficient hand placement; open chest / outward cue; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "power bank",
+      "secondaryProp": "water bottle",
+      "outfitDna": "utility jacket over tee, clean tapered pants, sneakers, crossbody strap",
+      "paletteDna": "base=charcoal; secondary=stone; social accent=teal; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, clean tapered pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: power bank, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DXGR",
+      "name": {
+        "zhCN": "现做现改还能组队",
+        "en": "The Live-Edit Ringleader"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "现做现改还能组队的视觉核心：直接上手、边做边修，动作简洁、少废步骤，同时带着向外组人、让局真正启动和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Live-Edit Ringleader: hands-on, kinetic, solves while moving; streamlined and minimal; with outward-facing and group-starting and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; compact stance, efficient hand placement; open chest / outward cue; asymmetrical diagonal detail.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "phone",
+      "secondaryProp": "snack pouch",
+      "outfitDna": "utility jacket over tee, clean tapered pants, sneakers, crossbody strap",
+      "paletteDna": "base=charcoal; secondary=stone; social accent=teal; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, clean tapered pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DXGU",
+      "name": {
+        "zhCN": "少说两句直接搭把手",
+        "en": "The No-Fuss Teammate"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "少说两句直接搭把手的视觉核心：直接上手、边做边修，动作简洁、少废步骤，同时带着向外组人、让局真正启动和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The No-Fuss Teammate: hands-on, kinetic, solves while moving; streamlined and minimal; with outward-facing and group-starting and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; compact stance, efficient hand placement; open chest / outward cue; soft rounded detail.",
+      "pose": "袖口/手臂处于行动状态，身体前倾，像随时准备补上缺口。",
+      "primaryProp": "power bank",
+      "secondaryProp": "keycard",
+      "outfitDna": "utility jacket over tee, clean tapered pants, sneakers, crossbody strap",
+      "paletteDna": "base=charcoal; secondary=stone; social accent=teal; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, clean tapered pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: power bank, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DXKC",
+      "name": {
+        "zhCN": "边做边把全场聊热",
+        "en": "The Hands-On Hype Machine"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "边做边把全场聊热的视觉核心：直接上手、边做边修，动作简洁、少废步骤，同时带着点火、制造气氛和第一步和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Hands-On Hype Machine: hands-on, kinetic, solves while moving; streamlined and minimal; with spark-like, animated, starts momentum and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; compact stance, efficient hand placement; small animated gesture / lifted elbow; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "mini speaker",
+      "secondaryProp": "sticky-note strip",
+      "outfitDna": "utility jacket over tee, clean tapered pants, sneakers, open outer layer",
+      "paletteDna": "base=charcoal; secondary=stone; social accent=orange; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, clean tapered pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: mini speaker, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DXKR",
+      "name": {
+        "zhCN": "当场换梗救场王",
+        "en": "The Improv Reset Button"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "当场换梗救场王的视觉核心：直接上手、边做边修，动作简洁、少废步骤，同时带着点火、制造气氛和第一步和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Improv Reset Button: hands-on, kinetic, solves while moving; streamlined and minimal; with spark-like, animated, starts momentum and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; compact stance, efficient hand placement; small animated gesture / lifted elbow; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "phone",
+      "secondaryProp": "water bottle",
+      "outfitDna": "utility jacket over tee, clean tapered pants, sneakers, open outer layer",
+      "paletteDna": "base=charcoal; secondary=stone; social accent=orange; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, clean tapered pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DXKU",
+      "name": {
+        "zhCN": "低音量行动派",
+        "en": "The Quiet Spark Plug"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "低音量行动派的视觉核心：直接上手、边做边修，动作简洁、少废步骤，同时带着点火、制造气氛和第一步和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Quiet Spark Plug: hands-on, kinetic, solves while moving; streamlined and minimal; with spark-like, animated, starts momentum and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; compact stance, efficient hand placement; small animated gesture / lifted elbow; soft rounded detail.",
+      "pose": "身体略侧，重心收住，像正在听完别人最后一句再接话。",
+      "primaryProp": "earbuds case",
+      "secondaryProp": "folded note",
+      "outfitDna": "utility jacket over tee, clean tapered pants, sneakers, open outer layer",
+      "paletteDna": "base=charcoal; secondary=stone; social accent=orange; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, clean tapered pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "耳机盒只作为社交电量/倾听节奏的暗示，不做音乐人设。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: earbuds case, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DXLC",
+      "name": {
+        "zhCN": "手上不停嘴上接球",
+        "en": "The Multitasking Listener"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "手上不停嘴上接球的视觉核心：直接上手、边做边修，动作简洁、少废步骤，同时带着接球、观察、让别人舒服和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Multitasking Listener: hands-on, kinetic, solves while moving; streamlined and minimal; with listener-responder energy, tuned to others and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; compact stance, efficient hand placement; half-turn / listening angle; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "earbuds case",
+      "secondaryProp": "snack pouch",
+      "outfitDna": "utility jacket over tee, clean tapered pants, sneakers, small shoulder bag",
+      "paletteDna": "base=charcoal; secondary=stone; social accent=sage; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, clean tapered pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "耳机盒只作为社交电量/倾听节奏的暗示，不做音乐人设。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: earbuds case, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DXLR",
+      "name": {
+        "zhCN": "哪里缺人往哪补",
+        "en": "The Gap-Filling Wildcard"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "哪里缺人往哪补的视觉核心：直接上手、边做边修，动作简洁、少废步骤，同时带着接球、观察、让别人舒服和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Gap-Filling Wildcard: hands-on, kinetic, solves while moving; streamlined and minimal; with listener-responder energy, tuned to others and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; compact stance, efficient hand placement; half-turn / listening angle; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "folded transit map",
+      "secondaryProp": "keycard",
+      "outfitDna": "utility jacket over tee, clean tapered pants, sneakers, small shoulder bag",
+      "paletteDna": "base=charcoal; secondary=stone; social accent=sage; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, clean tapered pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: folded transit map, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DXLU",
+      "name": {
+        "zhCN": "默默上手不抢麦",
+        "en": "The Quiet Ground Crew"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "默默上手不抢麦的视觉核心：直接上手、边做边修，动作简洁、少废步骤，同时带着接球、观察、让别人舒服和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Quiet Ground Crew: hands-on, kinetic, solves while moving; streamlined and minimal; with listener-responder energy, tuned to others and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; compact stance, efficient hand placement; half-turn / listening angle; soft rounded detail.",
+      "pose": "身体略侧，重心收住，像正在听完别人最后一句再接话。",
+      "primaryProp": "earbuds case",
+      "secondaryProp": "mini umbrella",
+      "outfitDna": "utility jacket over tee, clean tapered pants, sneakers, small shoulder bag",
+      "paletteDna": "base=charcoal; secondary=stone; social accent=sage; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, clean tapered pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "耳机盒只作为社交电量/倾听节奏的暗示，不做音乐人设。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: earbuds case, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DZGC",
+      "name": {
+        "zhCN": "冲刺期自动成团",
+        "en": "The Sprint-Week Ringleader"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "冲刺期自动成团的视觉核心：直接上手、边做边修，节奏松弛、但不掉线，同时带着向外组人、让局真正启动和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Sprint-Week Ringleader: hands-on, kinetic, solves while moving; relaxed pacing without losing the thread; with outward-facing and group-starting and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; looser stance with weight on one leg; open chest / outward cue; crisp vertical details.",
+      "pose": "身体朝前但不摆领导姿势，一只脚已经迈出去，像刚把下一步说清楚。",
+      "primaryProp": "phone",
+      "secondaryProp": "folded note",
+      "outfitDna": "utility jacket over tee, relaxed straight pants, sneakers, crossbody strap",
+      "paletteDna": "base=charcoal; secondary=dusty blue; social accent=teal; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, relaxed straight pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: phone, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DZGR",
+      "name": {
+        "zhCN": "说走就走改道团",
+        "en": "The Detour Magnet"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "说走就走改道团的视觉核心：直接上手、边做边修，节奏松弛、但不掉线，同时带着向外组人、让局真正启动和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Detour Magnet: hands-on, kinetic, solves while moving; relaxed pacing without losing the thread; with outward-facing and group-starting and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; looser stance with weight on one leg; open chest / outward cue; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "folded transit map",
+      "secondaryProp": "lanyard",
+      "outfitDna": "utility jacket over tee, relaxed straight pants, sneakers, crossbody strap",
+      "paletteDna": "base=charcoal; secondary=dusty blue; social accent=teal; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, relaxed straight pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: folded transit map, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DZGU",
+      "name": {
+        "zhCN": "全队电量我来配",
+        "en": "The Pace-Setting Plus-One"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "全队电量我来配的视觉核心：直接上手、边做边修，节奏松弛、但不掉线，同时带着向外组人、让局真正启动和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Pace-Setting Plus-One: hands-on, kinetic, solves while moving; relaxed pacing without losing the thread; with outward-facing and group-starting and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; looser stance with weight on one leg; open chest / outward cue; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "digital timer",
+      "secondaryProp": "folded note",
+      "outfitDna": "utility jacket over tee, relaxed straight pants, sneakers, crossbody strap",
+      "paletteDna": "base=charcoal; secondary=dusty blue; social accent=teal; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, relaxed straight pants, sneakers, crossbody strap without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: digital timer, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DZKC",
+      "name": {
+        "zhCN": "卡点出现气氛王",
+        "en": "The Perfect-Timing Spark"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "卡点出现气氛王的视觉核心：直接上手、边做边修，节奏松弛、但不掉线，同时带着点火、制造气氛和第一步和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Perfect-Timing Spark: hands-on, kinetic, solves while moving; relaxed pacing without losing the thread; with spark-like, animated, starts momentum and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; looser stance with weight on one leg; small animated gesture / lifted elbow; crisp vertical details.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "digital timer",
+      "secondaryProp": "sticky-note strip",
+      "outfitDna": "utility jacket over tee, relaxed straight pants, sneakers, open outer layer",
+      "paletteDna": "base=charcoal; secondary=dusty blue; social accent=orange; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, relaxed straight pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: digital timer, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DZKR",
+      "name": {
+        "zhCN": "临场加戏永动机",
+        "en": "The Plot-Twist Machine"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "临场加戏永动机的视觉核心：直接上手、边做边修，节奏松弛、但不掉线，同时带着点火、制造气氛和第一步和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Plot-Twist Machine: hands-on, kinetic, solves while moving; relaxed pacing without losing the thread; with spark-like, animated, starts momentum and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; looser stance with weight on one leg; small animated gesture / lifted elbow; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "folded transit map",
+      "secondaryProp": "keycard",
+      "outfitDna": "utility jacket over tee, relaxed straight pants, sneakers, open outer layer",
+      "paletteDna": "base=charcoal; secondary=dusty blue; social accent=orange; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, relaxed straight pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: folded transit map, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DZKU",
+      "name": {
+        "zhCN": "慢启动但超长待机",
+        "en": "The Slow-Burn Marathoner"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "慢启动但超长待机的视觉核心：直接上手、边做边修，节奏松弛、但不掉线，同时带着点火、制造气氛和第一步和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Slow-Burn Marathoner: hands-on, kinetic, solves while moving; relaxed pacing without losing the thread; with spark-like, animated, starts momentum and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; looser stance with weight on one leg; small animated gesture / lifted elbow; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "digital timer",
+      "secondaryProp": "transit card",
+      "outfitDna": "utility jacket over tee, relaxed straight pants, sneakers, open outer layer",
+      "paletteDna": "base=charcoal; secondary=dusty blue; social accent=orange; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, relaxed straight pants, sneakers, open outer layer without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: digital timer, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DZLC",
+      "name": {
+        "zhCN": "接话永远正好",
+        "en": "The Timing Whisperer"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "接话永远正好的视觉核心：直接上手、边做边修，节奏松弛、但不掉线，同时带着接球、观察、让别人舒服和精确确认、把问号变成答案的微动作。",
+        "en": "Visual core for The Timing Whisperer: hands-on, kinetic, solves while moving; relaxed pacing without losing the thread; with listener-responder energy, tuned to others and clarifying and exact encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; looser stance with weight on one leg; half-turn / listening angle; crisp vertical details.",
+      "pose": "身体略侧，重心收住，像正在听完别人最后一句再接话。",
+      "primaryProp": "earbuds case",
+      "secondaryProp": "mini umbrella",
+      "outfitDna": "utility jacket over tee, relaxed straight pants, sneakers, small shoulder bag",
+      "paletteDna": "base=charcoal; secondary=dusty blue; social accent=sage; uncertainty accent=emerald",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, relaxed straight pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "耳机盒只作为社交电量/倾听节奏的暗示，不做音乐人设。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: earbuds case, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DZLR",
+      "name": {
+        "zhCN": "路线变了照样陪跑",
+        "en": "The Detour-Proof Wingmate"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "路线变了照样陪跑的视觉核心：直接上手、边做边修，节奏松弛、但不掉线，同时带着接球、观察、让别人舒服和灵活换轨、计划变了也能接的微动作。",
+        "en": "Visual core for The Detour-Proof Wingmate: hands-on, kinetic, solves while moving; relaxed pacing without losing the thread; with listener-responder energy, tuned to others and rerouting and adaptive encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; looser stance with weight on one leg; half-turn / listening angle; asymmetrical diagonal detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "folded transit map",
+      "secondaryProp": "transit card",
+      "outfitDna": "utility jacket over tee, relaxed straight pants, sneakers, small shoulder bag",
+      "paletteDna": "base=charcoal; secondary=dusty blue; social accent=sage; uncertainty accent=coral",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, relaxed straight pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: folded transit map, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    },
+    {
+      "code": "DZLU",
+      "name": {
+        "zhCN": "默契型续航搭子",
+        "en": "The Long-Haul Bestie"
+      },
+      "status": "visual-production-candidate-v1",
+      "visualHook": {
+        "zhCN": "默契型续航搭子的视觉核心：直接上手、边做边修，节奏松弛、但不掉线，同时带着接球、观察、让别人舒服和稳住现场、给别人缓冲的微动作。",
+        "en": "Visual core for The Long-Haul Bestie: hands-on, kinetic, solves while moving; relaxed pacing without losing the thread; with listener-responder energy, tuned to others and stabilizing and grounding encoded in the pose."
+      },
+      "silhouette": "forward kinetic silhouette; looser stance with weight on one leg; half-turn / listening angle; soft rounded detail.",
+      "pose": "自然站姿中带一个可读的小动作，避免证件照感。",
+      "primaryProp": "crossbody tote",
+      "secondaryProp": "mini umbrella",
+      "outfitDna": "utility jacket over tee, relaxed straight pants, sneakers, small shoulder bag",
+      "paletteDna": "base=charcoal; secondary=dusty blue; social accent=sage; uncertainty accent=warm cream",
+      "variants": {
+        "masculine": "Masculine: keep the same personality DNA; use a slightly straighter torso silhouette, shorter or medium-short hair, and utility jacket over tee, relaxed straight pants, sneakers, small shoulder bag without formalwear.",
+        "feminine": "Feminine: keep the same personality DNA; use a slightly softer torso silhouette, medium-short hair / low ponytail where readable, and the same outfit logic without using skirts as a gender shortcut."
+      },
+      "microBehavior": "让主道具处于“正在使用”而不是摆拍状态；动作要像留学日常里的真实一秒。",
+      "perler": {
+        "grid": "32×48",
+        "colors": "8–12 colors",
+        "preserve": "recognizable head/hair silhouette, primary prop: crossbody tote, one clear social/uncertainty accent block, shoe direction / stance",
+        "avoid": "micro-text, more than one dominant prop, anti-aliased shading, dense background elements"
+      }
+    }
+  ]
+}

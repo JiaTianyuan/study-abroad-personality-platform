@@ -15,7 +15,7 @@ import {
   answerStateQuestion,
   assessmentDefinition,
   continueToStateQuestions,
-  continueToResultGate,
+  createResultSessionInput,
   createAssessmentSession,
   goBack,
   selectAvatarPresentation,
@@ -26,7 +26,7 @@ import {
   type AssessmentMode,
   type AssessmentSession,
 } from "../../features/assessment/flow";
-import { ResultGate } from "./result-gate";
+import type { ResultSessionCreationResponse } from "../../domain/result-delivery/contract";
 
 const interfaceCopy = {
   en: {
@@ -47,6 +47,8 @@ const interfaceCopy = {
     avatarFeminine: "Feminine portrait",
     avatarSupport: "This only changes your portrait presentation. It does not affect your personality result.",
     avatarContinue: "Continue to your result",
+    submitting: "Creating your result…",
+    submitError: "We couldn't create your result. Please try again.",
   },
   zhCN: {
     exit: "退出",
@@ -65,6 +67,8 @@ const interfaceCopy = {
     avatarFeminine: "女性形象",
     avatarSupport: "只影响画像呈现，不影响人格结果。",
     avatarContinue: "继续查看结果",
+    submitting: "正在生成结果…",
+    submitError: "结果暂时无法生成，请重试。",
   },
 } as const;
 
@@ -111,9 +115,7 @@ function Progress({ session }: Readonly<{ session: AssessmentSession }>) {
   const sequence =
     session.step.kind === "question"
       ? session.step.sequence
-      : session.step.kind === "complete"
-      ? definition.totalScreenCount
-        : definition.personalityQuestionCount;
+      : definition.personalityQuestionCount;
   const section =
     sequence <= definition.personalityQuestionCount
       ? content.personalitySection
@@ -196,12 +198,16 @@ function AvatarPresentationStep({
   onSelect,
   onContinue,
   onBack,
+  submitting,
+  submitError,
 }: Readonly<{
   session: AssessmentSession;
   headingRef: React.RefObject<HTMLHeadingElement | null>;
   onSelect: (value: AvatarPresentation) => void;
   onContinue: () => void;
   onBack: () => void;
+  submitting: boolean;
+  submitError: string | null;
 }>) {
   const content = interfaceCopy[session.locale];
   const options: ReadonlyArray<Readonly<{ value: AvatarPresentation; label: string }>> = [
@@ -233,11 +239,12 @@ function AvatarPresentationStep({
       <button
         className="assessment-primary-action"
         type="button"
-        disabled={!session.avatarPresentation}
+        disabled={!session.avatarPresentation || submitting}
         onClick={onContinue}
       >
-        {content.avatarContinue}<span aria-hidden="true">→</span>
+        {submitting ? content.submitting : content.avatarContinue}<span aria-hidden="true">→</span>
       </button>
+      <p className="assessment-submit-status" role="status" aria-live="polite">{submitError ?? ""}</p>
       <button className="assessment-back" type="button" onClick={onBack}>
         <span aria-hidden="true">←</span> {content.back}
       </button>
@@ -248,17 +255,17 @@ function AvatarPresentationStep({
 export function AssessmentExperience({
   initialLocale,
   initialMode = "quick",
-  devResultPreviewEnabled = false,
 }: Readonly<{
   initialLocale: AssessmentLocale;
   initialMode?: AssessmentMode;
-  devResultPreviewEnabled?: boolean;
 }>) {
   const [session, setSession] = useState(() =>
     createAssessmentSession(initialLocale, initialMode),
   );
   const shellRef = useRef<HTMLElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const content = interfaceCopy[session.locale];
 
   const stepKey =
@@ -268,7 +275,7 @@ export function AssessmentExperience({
     return focusAssessmentStep(
       headingRef.current,
       shellRef.current,
-      session.step.kind === "complete",
+      false,
       (callback) => window.requestAnimationFrame(callback),
       (frameId) => window.cancelAnimationFrame(frameId),
       (callback, delay) => window.setTimeout(callback, delay),
@@ -279,6 +286,25 @@ export function AssessmentExperience({
   function selectLocale(locale: AssessmentLocale) {
     setSession((current) => setAssessmentLocale(current, locale));
     document.documentElement.lang = locale === "en" ? "en" : "zh-CN";
+  }
+
+  async function submitResultSession() {
+    const input = createResultSessionInput(session);
+    if (!input || submitting) return;
+    setSubmitting(true);
+    setSubmitError(null);
+    try {
+      const response = await fetch("/api/result-sessions", {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(input),
+      });
+      if (!response.ok) throw new Error("Result session creation failed.");
+      const payload = await response.json() as ResultSessionCreationResponse;
+      if (!payload.resultSessionId) throw new Error("Missing result session id.");
+      window.location.assign(`/result/${payload.resultSessionId}?lang=${session.locale === "en" ? "en" : "zh-CN"}`);
+    } catch {
+      setSubmitting(false);
+      setSubmitError(interfaceCopy[session.locale].submitError);
+    }
   }
 
   const definition = assessmentDefinition(session.mode);
@@ -326,7 +352,7 @@ export function AssessmentExperience({
       </header>
 
       <div
-        className={`assessment-workspace${session.step.kind === "complete" ? " assessment-workspace--result" : ""}`}
+        className="assessment-workspace"
       >
         {session.step.kind === "question" || session.step.kind === "state-transition" ? (
           <Progress session={session} />
@@ -436,20 +462,10 @@ export function AssessmentExperience({
             session={session}
             headingRef={headingRef}
             onSelect={(value) => setSession((current) => selectAvatarPresentation(current, value))}
-            onContinue={() => setSession((current) => continueToResultGate(current))}
+            onContinue={submitResultSession}
             onBack={() => setSession((current) => goBack(current))}
-          />
-        ) : null}
-
-        {session.step.kind === "complete" && session.completion ? (
-          <ResultGate
-            locale={session.locale}
-            mode={session.mode}
-            state={session.completion.studyAbroadState}
-            avatarPresentation={session.avatarPresentation!}
-            devResultPreviewEnabled={devResultPreviewEnabled}
-            headingRef={headingRef}
-            onBack={() => setSession((current) => goBack(current))}
+            submitting={submitting}
+            submitError={submitError}
           />
         ) : null}
       </div>

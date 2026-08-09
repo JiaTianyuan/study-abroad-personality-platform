@@ -136,6 +136,49 @@ Detailed schemas, consent rules, event definitions, retention behavior, and dele
 
 ## 9. Assessment persistence and scoring independence
 
+### Result-session persistence V1
+
+Completed assessments now cross a server-authoritative boundary at
+`POST /api/result-sessions`. The browser submits only the selected assessment
+mode, canonical personality answers, normalized Study Abroad State input, and
+avatar presentation. The server validates the exact frozen bank, orders the
+evidence canonically, recomputes the shared deterministic score, and stores a
+30-day result session. The browser is then routed by opaque UUID to
+`/result/{id}`; refresh and retrieval require the same anonymous owner binding.
+
+Persistence uses PostgreSQL through the server-only `postgres` driver and
+`DATABASE_URL`. The target is Supabase Postgres, but no Supabase browser SDK,
+service-role key, ORM, or provider-specific database API is used. Postgres.js is
+configured with prepared statements disabled so the same adapter supports a
+Supabase transaction-mode pooler URL; direct database URLs remain appropriate
+for migrations. The adapter also exposes an explicit transaction wrapper for
+future payment/order/entitlement work.
+
+Apply `supabase/migrations/20260809000000_create_result_sessions.sql` with the
+normal Supabase migration workflow before enabling the route. The table is in
+the non-public `roamtype_private` schema, has RLS enabled with no public
+policies, and revokes access from `public`, `anon`, and `authenticated`. The
+runtime database role in `DATABASE_URL` must have access to that private table.
+
+Required server-only environment variables:
+
+- `DATABASE_URL`: PostgreSQL connection URL. For a serverless deployment on
+  Supabase, use the transaction pooler URL and retain TLS settings supplied by
+  Supabase.
+- `ROAMTYPE_VISITOR_BINDING_SECRET`: a private HMAC secret with at least 32
+  high-entropy characters (use 32 or more random bytes in production). Rotate
+  only with an explicit session-invalidation plan.
+- `ROAMTYPE_DEV_RESULT_PREVIEW=1`: optional non-production-only Full-result
+  preview gate. It is hard-disabled when `NODE_ENV=production` and still
+  requires a valid, unexpired, owner-bound result session.
+
+None of these variables may use a `NEXT_PUBLIC_` prefix. The anonymous browser
+cookie contains a random 256-bit token; only its keyed HMAC is stored. The
+result-session record stores the computed type code server-side but stores no
+raw answers, payment/order data, or entitlements. Public creation and retrieval
+responses omit the type code, identity, protected copy, protected assets,
+scoring traces, and raw evidence.
+
 The architecture must support:
 
 - creation of a consented assessment session when a test starts;

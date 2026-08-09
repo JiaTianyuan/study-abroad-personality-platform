@@ -9,14 +9,12 @@ import {
   ADVANCED_36_QUESTION_BANK,
   QUICK_V2_ASSESSMENT,
 } from "../../content/assessment";
-import { scoreAssessment } from "../../domain/scoring";
-import { isPersonalityTypeCode } from "../../domain/type-system";
 import {
   answerBehavioralQuestion,
   answerStateQuestion,
   assessmentDefinition,
   continueToStateQuestions,
-  continueToResultGate,
+  createResultSessionInput,
   createAssessmentSession,
   goBack,
   personalityAnswerList,
@@ -44,7 +42,7 @@ function completeAdvanced(initial: AssessmentSession): AssessmentSession {
   session = answerStateQuestion(session, 39, null);
   session = answerStateQuestion(session, 40, "active");
   session = selectAvatarPresentation(session, "feminine");
-  return continueToResultGate(session);
+  return session;
 }
 
 describe("Advanced Assessment Flow V1", () => {
@@ -202,21 +200,16 @@ describe("Advanced Assessment Flow V1", () => {
     expect(session.step).toEqual({ kind: "question", sequence: 40 });
   });
 
-  it("serializes exactly the same 36 answers as the direct domain scorer", () => {
+  it("serializes exactly 36 answers for server-side scoring", () => {
     const personalityComplete = answerAdvancedPersonality();
     const answers = personalityAnswerList(personalityComplete);
-    const direct = scoreAssessment(ADVANCED_36_QUESTION_BANK, {
-      mode: "deep",
-      answers,
-    });
     const completed = completeAdvanced(personalityComplete);
+    const input = createResultSessionInput(completed);
 
     expect(answers).toHaveLength(36);
-    expect(completed.step).toEqual({ kind: "complete" });
-    expect(completed.completion?.personality).toEqual(direct);
-    expect(isPersonalityTypeCode(direct.typeCode)).toBe(true);
-    expect(direct.scoredQuestionCount).toBe(36);
-    expect(completed.completion?.studyAbroadState.secondaryFocus).toBeNull();
+    expect(completed.step).toEqual({ kind: "avatar-presentation" });
+    expect(input?.personalityAnswers).toEqual(answers);
+    expect(input?.studyAbroadState.secondaryFocus).toBeNull();
   });
 
   it("places the uncounted portrait presentation after Advanced Q40", () => {
@@ -226,15 +219,14 @@ describe("Advanced Assessment Flow V1", () => {
     session = answerStateQuestion(session, 39, null);
     session = answerStateQuestion(session, 40, "active");
     expect(session.step).toEqual({ kind: "avatar-presentation" });
-    expect(session.completion).toBeUndefined();
     expect(session.avatarPresentation).toBeUndefined();
   });
 
-  it("preserves language and completed evidence through the shared Result Gate", () => {
+  it("preserves language and completed evidence for the server handoff", () => {
     const complete = completeAdvanced(answerAdvancedPersonality());
     const english = setAssessmentLocale(complete, "en");
     expect(english.locale).toBe("en");
-    expect(english.step).toEqual({ kind: "complete" });
-    expect(english.completion).toEqual(complete.completion);
+    expect(english.step).toEqual({ kind: "avatar-presentation" });
+    expect(createResultSessionInput(english)).toEqual(createResultSessionInput(complete));
   });
 });

@@ -21,6 +21,31 @@ export {
   NWGC_GOLD_RESULT_VERSION,
 } from "./nwgc-gold-result";
 export {
+  ROAMTYPE_VISUAL_DNA,
+  VISUAL_DNA_BY_CODE,
+  VISUAL_DNA_VERSION,
+} from "./visual-dna-v1";
+export type {
+  VisualDnaRecord,
+  VisualDnaRegistry,
+  VisualDnaStatus,
+} from "./visual-dna-v1";
+export {
+  PRODUCTION_CANDIDATE_BY_CODE,
+  PRODUCTION_CANDIDATE_CONTENT_VERSION,
+  PRODUCTION_CANDIDATE_EDITORIAL_STATUS,
+  ROAMTYPE_PRODUCTION_CANDIDATES,
+  ROAMTYPE_PRODUCTION_CONTENT_PACKS,
+} from "./production-candidates-v1";
+export type {
+  ProductionCandidateContentPack,
+  ProductionCandidateDaypart,
+  ProductionCandidateFamiliarScene,
+  ProductionCandidateResult,
+  ProductionCandidateStyleInteraction,
+  ProductionCandidateSuperpower,
+} from "./production-candidates-v1";
+export {
   BWKC_RESULT,
   BWKC_RESULT_VERSION,
   BZLU_RESULT,

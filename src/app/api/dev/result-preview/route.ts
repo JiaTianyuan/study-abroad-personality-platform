@@ -5,10 +5,12 @@ import { isAvatarPresentation } from "../../../../domain/avatar-presentation";
 import { RESULT_DELIVERY_CONTRACT_VERSION } from "../../../../domain/result-delivery/contract";
 import type { DevelopmentPreviewResultPayload } from "../../../../domain/result-delivery/full-experience";
 import { isDevResultPreviewEnabled } from "../../../../server/dev-result-preview";
+import { postgresResultSessionRepository } from "../../../../server/result-sessions/postgres-repository";
+import { findOwnedResultSession } from "../../../../server/result-sessions/service";
+import { hashVisitorToken, visitorBindingSecret, visitorTokenFromCookie } from "../../../../server/result-sessions/visitor-binding";
 
 type PreviewRequest = Readonly<{
-  assessmentMode?: unknown;
-  avatarPresentation?: unknown;
+  resultSessionId?: unknown;
 }>;
 
 export async function POST(request: Request): Promise<NextResponse> {
@@ -23,26 +25,39 @@ export async function POST(request: Request): Promise<NextResponse> {
     return NextResponse.json({ error: "Invalid request." }, { status: 400 });
   }
 
-  if (
-    (input.assessmentMode !== "quick" && input.assessmentMode !== "advanced") ||
-    !isAvatarPresentation(input.avatarPresentation)
-  ) {
+  if (typeof input.resultSessionId !== "string") {
     return NextResponse.json({ error: "Invalid request." }, { status: 400 });
+  }
+
+  const token = visitorTokenFromCookie(request.headers.get("cookie"));
+  if (!token) return new NextResponse(null, { status: 404 });
+  let session;
+  try {
+    session = await findOwnedResultSession(
+      input.resultSessionId,
+      hashVisitorToken(token, visitorBindingSecret()),
+      postgresResultSessionRepository,
+    );
+  } catch {
+    return new NextResponse(null, { status: 404 });
+  }
+  if (!session || !isAvatarPresentation(session.avatarPresentation)) {
+    return new NextResponse(null, { status: 404 });
   }
 
   const payload: DevelopmentPreviewResultPayload = {
     kind: "full-result-experience",
     contractVersion: RESULT_DELIVERY_CONTRACT_VERSION,
     deliveryContext: { mode: "development-preview" },
-    assessmentMode: input.assessmentMode,
+    assessmentMode: session.assessmentMode,
     code: "NWGC",
     contentVersion: NWGC_GOLD_RESULT.version,
-    avatarPresentation: input.avatarPresentation,
+    avatarPresentation: session.avatarPresentation,
     identity: NWGC_GOLD_RESULT.identity,
     full: NWGC_GOLD_RESULT.full,
     statePersonalization: { status: "not-authored" },
     perlerStatus:
-      input.assessmentMode === "quick"
+      session.assessmentMode === "quick"
         ? { status: "not-simulated" }
         : { status: "included-asset-not-authored" },
   };

@@ -1,17 +1,32 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { POST } from "./route";
+import { postgresResultSessionRepository } from "../../../../server/result-sessions/postgres-repository";
 
-afterEach(() => vi.unstubAllEnvs());
+const resultSessionId = "018f47a2-91ab-7abc-8def-1234567890ab";
+const visitorToken = "A".repeat(43);
+
+beforeEach(() => {
+  vi.stubEnv("ROAMTYPE_VISITOR_BINDING_SECRET", "s".repeat(32));
+  vi.spyOn(postgresResultSessionRepository, "findOwnedActive").mockResolvedValue({
+    id: resultSessionId, createdAt: new Date(), expiresAt: new Date(Date.now() + 60_000),
+    ownerBindingHash: "a".repeat(64), assessmentMode: "quick",
+    questionBankVersion: "quick-81-v1-rc.3", scoringVersion: "binary-scoring-81-v1",
+    typeSystemVersion: "v3.0.0", assessmentEvidenceDigest: "b".repeat(64), typeCode: "DZLU",
+    studyAbroadState: { stateTaxonomyVersion: "study-abroad-state-v1", stage: "in-abroad", primaryFocus: "academics-coursework", secondaryFocus: null, activityPhase: "active" },
+    stateTaxonomyVersion: "study-abroad-state-v1", avatarPresentation: "feminine",
+  });
+});
+afterEach(() => { vi.unstubAllEnvs(); vi.restoreAllMocks(); });
 
 function previewRequest(body: object): Request {
   return new Request("http://localhost/api/dev/result-preview", {
     method: "POST",
     body: JSON.stringify(body),
-    headers: { "Content-Type": "application/json" },
+    headers: { "Content-Type": "application/json", Cookie: `roamtype_visitor=${visitorToken}` },
   });
 }
 
@@ -20,7 +35,7 @@ describe("development-only result preview route", () => {
     vi.stubEnv("NODE_ENV", "production");
     vi.stubEnv("ROAMTYPE_DEV_RESULT_PREVIEW", "1");
     const response = await POST(
-      previewRequest({ assessmentMode: "quick", avatarPresentation: "masculine" }),
+      previewRequest({ resultSessionId }),
     );
     expect(response.status).toBe(404);
   });
@@ -29,7 +44,7 @@ describe("development-only result preview route", () => {
     vi.stubEnv("NODE_ENV", "development");
     vi.stubEnv("ROAMTYPE_DEV_RESULT_PREVIEW", "");
     const response = await POST(
-      previewRequest({ assessmentMode: "quick", avatarPresentation: "masculine" }),
+      previewRequest({ resultSessionId }),
     );
     expect(response.status).toBe(404);
   });
@@ -38,7 +53,7 @@ describe("development-only result preview route", () => {
     vi.stubEnv("NODE_ENV", "development");
     vi.stubEnv("ROAMTYPE_DEV_RESULT_PREVIEW", "1");
     const response = await POST(
-      previewRequest({ assessmentMode: "quick", avatarPresentation: "feminine" }),
+      previewRequest({ resultSessionId }),
     );
     const payload = await response.json();
 
@@ -68,16 +83,13 @@ describe("development-only result preview route", () => {
     for (const code of ["NWGR", "NXLU", "BWKC", "arbitrary"]) {
       const response = await POST(
         previewRequest({
-          assessmentMode: "advanced",
-          avatarPresentation: "masculine",
+          resultSessionId,
           code,
         }),
       );
       const payload = await response.json();
       expect(payload.code).toBe("NWGC");
-      expect(payload.perlerStatus).toEqual({
-        status: "included-asset-not-authored",
-      });
+      expect(payload.perlerStatus).toEqual({ status: "not-simulated" });
     }
   });
 
@@ -86,6 +98,14 @@ describe("development-only result preview route", () => {
     const source = readFileSync(join(directory, "route.ts"), "utf8");
     expect(source).not.toMatch(/paymentStatus|paymentVerified|orderStatus|transactionId/);
     expect(source).not.toMatch(/createOrder|writeEntitlement|grantEntitlement/);
-    expect(source).not.toMatch(/query|searchParams|localStorage|sessionStorage|cookie/i);
+    expect(source).not.toMatch(/query|searchParams|localStorage|sessionStorage/i);
+    expect(source).toContain("findOwnedResultSession");
+  });
+
+  it("returns the same 404 for a missing, expired, or foreign-owned session", async () => {
+    vi.stubEnv("NODE_ENV", "development");
+    vi.stubEnv("ROAMTYPE_DEV_RESULT_PREVIEW", "1");
+    vi.mocked(postgresResultSessionRepository.findOwnedActive).mockResolvedValue(null);
+    expect((await POST(previewRequest({ resultSessionId }))).status).toBe(404);
   });
 });
