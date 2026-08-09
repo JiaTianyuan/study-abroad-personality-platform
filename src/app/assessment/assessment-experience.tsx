@@ -248,9 +248,11 @@ function AvatarPresentationStep({
 export function AssessmentExperience({
   initialLocale,
   initialMode = "quick",
+  devResultPreviewEnabled = false,
 }: Readonly<{
   initialLocale: AssessmentLocale;
   initialMode?: AssessmentMode;
+  devResultPreviewEnabled?: boolean;
 }>) {
   const [session, setSession] = useState(() =>
     createAssessmentSession(initialLocale, initialMode),
@@ -444,6 +446,8 @@ export function AssessmentExperience({
             locale={session.locale}
             mode={session.mode}
             state={session.completion.studyAbroadState}
+            avatarPresentation={session.avatarPresentation!}
+            devResultPreviewEnabled={devResultPreviewEnabled}
             headingRef={headingRef}
             onBack={() => setSession((current) => goBack(current))}
           />

@@ -6,11 +6,17 @@ The product is a humorous, entertainment-first personality test themed around st
 
 It is not a serious study-abroad planning, counselling, or analysis service. It is not a psychological test, mental-health assessment, or diagnosis. It is not affiliated with MBTI, The Myers-Briggs Company, SBTI, or any other personality-test brand.
 
-Recommended tone balance:
+For the Identity layer, the approved editorial-feel balance is:
 
-- Approximately 70% entertainment and jokes
-- Approximately 20% relatable emotional resonance
-- Approximately 10% affectionate teasing and shareable surprise
+- Approximately 40% behavioral truth and personality mechanism
+- Approximately 30% dramatic, playful, internet-native characterization
+- Approximately 30% highly specific study-abroad and international-student texture
+
+These percentages describe the overall editorial feel, not mechanical sentence
+or word quotas. The target is high-specificity behavioral recognition—an
+entertaining, surveillance-like familiarity that makes a reader feel closely
+observed without implying surveillance, personal-data collection, diagnosis,
+or scientific accuracy.
 
 Do not use SBTI as the product name or copy any SBTI questions, wording, result names, report structure, artwork, interface, code, or branding. The same originality boundary applies to MBTI and every other personality-test product.
 
@@ -60,9 +66,10 @@ The product uses exactly 81 fixed, pre-authored personality-result records. This
 - A reference to the shared entertainment disclaimer
 
 Future paid or unlocked entertainment copy is versioned separately from this
-minimal public identity. It may add a state reveal, day-in-the-life timeline,
-inner-OS lines, relatable moments, and a playful closing observation. Access or
-payment state is not stored in either personality-content record.
+minimal public identity. Its canonical structure is Identity, four familiar
+real-life scenes, Superpower With Fine Print, Day in the Life, and the
+commercially applicable perler area/status. Access or payment state is not
+stored in either personality-content record.
 
 ### Result naming and editorial voice
 
@@ -76,10 +83,12 @@ protected-class stereotypes, diagnosis, humiliation, or imitation of another
 personality project. `PERSONALITY_IDENTITIES_V1.md` and its restricted candidate
 registry define all 81 final-candidate names, hooks, and internal rationales;
 NWGC is anchored to `人形留学项目经理` / `The Groupchat General`. NWGC alone now
-has a restricted `nwgc-result-content-v1-candidate.2` Identity and Full editorial
-candidate serving as the gold-standard review benchmark. The other 80 Full
-interpretations remain unauthored, and no candidate is production-approved
-before bilingual editorial review.
+has a restricted `nwgc-result-content-v1-candidate.3` Identity and Full editorial
+candidate frozen as the current gold-standard editorial benchmark. Six additional
+restricted calibration candidates (`NWGR`, `NXLU`, `BWKC`, `BZLU`, `DWKR`, and
+`DZGC`) stress-test that benchmark across distinct behavioral combinations. The
+remaining 74 Full interpretations remain unauthored, and calibration candidates
+require bilingual editorial review before they can be frozen.
 
 Runtime behavior is:
 
@@ -835,3 +844,33 @@ The future production target is 81 personality types × 2 presentations = 162
 portraits and 162 matching perler-bead patterns. No production portrait or
 perler assets are introduced by this rule, and the locked silhouette remains
 generic.
+
+## 19. Rule 42 — High-Specificity Result Editorial Contract
+
+The approved canonical unlocked personality result contains exactly:
+
+1. Personality Identity: name, punchy short description, and four-style interaction
+2. Four Familiar Scenes: exactly four observed behavioral situations
+3. Superpower With Fine Print: useful side and annoying or costly side
+4. Day in the Life: Morning, Daytime, and Evening micro-behaviors
+5. Perler area/status where commercially applicable
+
+The previous standalone Cold Open, Inner OS, Things That Drain You, Groupchat
+Mode or signature module, Plan Break, What Others Notice, Plot Twist, Closing,
+and shareable quote are removed. Strong observations from those modules may be
+rewritten into the retained sections only when they increase personality
+density; the old essay sequence must not survive indirectly.
+
+Each result should feel shorter but more exposing: contemporary, playful,
+emotionally legible, and grounded in the specific routines of international
+student life. “Surveillance-like familiarity” is an editorial metaphor for
+recognizing small behaviors such as checking the last train, rereading an
+administrative deadline, switching languages, or watching a shared-document
+cursor. It never represents actual surveillance, hidden collection, diagnosis,
+or a scientific claim. Chinese and English should produce equivalent emotional
+impact through native writing rather than literal slang translation.
+
+Four Familiar Scenes and Day in the Life are the core high-recognition modules;
+the perler commercial area remains part of the experience. Study Abroad State
+questions, normalization, public teaser, and future architecture remain intact,
+but the unlocked Full result currently renders no State placeholder.

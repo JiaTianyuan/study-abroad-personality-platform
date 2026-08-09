@@ -23,6 +23,7 @@ function render(locale: "en" | "zhCN" = "zhCN"): string {
       locale={locale}
       mode="quick"
       state={state}
+      avatarPresentation="masculine"
       headingRef={createRef()}
     />,
   );
@@ -106,6 +107,50 @@ describe("Result Gate V1", () => {
     expect(source).toContain("state-content/public");
     expect(source).not.toMatch(/restricted|premium|result-content\/index/);
     expect(source).not.toMatch(/getResultByCode|ResultIdentity|publicAvatarAssetReference/);
+  });
+
+  it("keeps the development control absent by default", () => {
+    const html = render();
+
+    expect(html).not.toContain("开发体验模式");
+    expect(html).not.toContain("DEV Preview — Unlock Full Result");
+    expect(html).not.toContain("人形留学项目经理");
+    expect(html).not.toContain("The Groupchat General");
+  });
+
+  it("shows a clearly separated development control only when server-enabled", () => {
+    const chinese = renderToStaticMarkup(
+      <ResultGate
+        locale="zhCN"
+        mode="quick"
+        state={state}
+        avatarPresentation="feminine"
+        devResultPreviewEnabled
+        headingRef={createRef()}
+      />,
+    );
+    const english = renderToStaticMarkup(
+      <ResultGate
+        locale="en"
+        mode="advanced"
+        state={state}
+        avatarPresentation="masculine"
+        devResultPreviewEnabled
+        headingRef={createRef()}
+      />,
+    );
+
+    expect(chinese).toContain("开发体验模式");
+    expect(chinese).toContain("开发模式：免费体验完整结果");
+    expect(chinese).toContain(
+      "当前开发预览固定展示 NWGC，不代表本次测试的真实评分结果。",
+    );
+    expect(english).toContain("DEV Preview — Unlock Full Result");
+    expect(english).toContain(
+      "This development preview is fixed to NWGC and does not represent the actual scored result of this assessment.",
+    );
+    expect(chinese).not.toContain("人形留学项目经理");
+    expect(english).not.toContain("The Groupchat General");
   });
 
   it("is the only completion UI reached by the assessment experience", () => {

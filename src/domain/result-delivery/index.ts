@@ -17,3 +17,8 @@ export type {
   ResultSessionCreationInput,
   ResultSessionId,
 } from "./contract";
+export type {
+  DevelopmentPreviewResultPayload,
+  FullResultExperiencePayload,
+  ResultDeliveryContext,
+} from "./full-experience";

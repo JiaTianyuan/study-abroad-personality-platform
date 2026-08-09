@@ -42,11 +42,11 @@ function expectLocalizedContentToBeComplete(value: unknown): void {
 }
 
 describe("NWGC gold result candidate", () => {
-  it("is the only authored gold result and preserves the frozen identity", () => {
+  it("is the only authored gold result and preserves the approved identity", () => {
     const authoredCodes = new Set<string>([NWGC_GOLD_RESULT.code]);
 
     expect(NWGC_GOLD_RESULT_VERSION).toBe(
-      "nwgc-result-content-v1-candidate.2",
+      "nwgc-result-content-v1-candidate.3",
     );
     expect([...authoredCodes]).toEqual(["NWGC"]);
     expect(NWGC_GOLD_RESULT.identity.name).toEqual({
@@ -70,14 +70,20 @@ describe("NWGC gold result candidate", () => {
     expect(Object.keys(NWGC_GOLD_RESULT.full)).toEqual(
       GOLD_RESULT_REQUIRED_SECTION_KEYS,
     );
-    expect(NWGC_GOLD_RESULT.full.inRealLife.scenes.length).toBeGreaterThanOrEqual(4);
+    expect(NWGC_GOLD_RESULT.full.inRealLife.scenes).toHaveLength(4);
     expect(
       NWGC_GOLD_RESULT.full.superpowerWithFinePrint.tensions.length,
     ).toBeGreaterThanOrEqual(3);
     expect(NWGC_GOLD_RESULT.full.dayInTheLife.moments.map(({ daypart }) => daypart)).toEqual(
       ["morning", "daytime", "evening"],
     );
-    expect(NWGC_GOLD_RESULT.full.groupchatMode.sampleMessages.length).toBeGreaterThanOrEqual(2);
+    expect(NWGC_GOLD_RESULT.identity).not.toHaveProperty("shareableQuote");
+    for (const removed of [
+      "coldOpen", "innerOs", "secretDrains", "groupchatMode",
+      "whenThePlanBreaks", "whatOthersNotice", "plotTwist", "closing",
+    ]) {
+      expect(NWGC_GOLD_RESULT.full).not.toHaveProperty(removed);
+    }
   });
 
   it("documents the future State attachment and visual-production boundaries", () => {

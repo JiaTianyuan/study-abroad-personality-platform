@@ -1,18 +1,13 @@
 import type { LocalizedText, PersonalityTypeCode } from "../../../domain/type-system";
 
 export const GOLD_RESULT_REQUIRED_SECTION_KEYS = [
-  "coldOpen",
-  "innerOs",
   "inRealLife",
   "superpowerWithFinePrint",
-  "secretDrains",
   "dayInTheLife",
-  "groupchatMode",
-  "whenThePlanBreaks",
-  "whatOthersNotice",
-  "plotTwist",
-  "closing",
 ] as const;
+
+export const CALIBRATION_RESULT_REQUIRED_SECTION_KEYS =
+  GOLD_RESULT_REQUIRED_SECTION_KEYS;
 
 export type GoldResultSectionKey =
   (typeof GOLD_RESULT_REQUIRED_SECTION_KEYS)[number];
@@ -30,7 +25,6 @@ export type GoldResultIdentityContent = Readonly<{
   viralTagline: LocalizedText;
   shortSummary: LocalizedText;
   letterInterpretation: readonly GoldResultLetterInterpretation[];
-  shareableQuote: LocalizedText;
 }>;
 
 export type GoldResultTitledCopy = Readonly<{
@@ -51,8 +45,6 @@ export type GoldResultDayMoment = Readonly<{
 }>;
 
 export type GoldResultFullContent = Readonly<{
-  coldOpen: GoldResultTitledCopy;
-  innerOs: GoldResultTitledCopy;
   inRealLife: Readonly<{
     heading: LocalizedText;
     scenes: readonly GoldResultTitledCopy[];
@@ -62,25 +54,13 @@ export type GoldResultFullContent = Readonly<{
     intro: LocalizedText;
     tensions: readonly GoldResultFinePrintTension[];
   }>;
-  secretDrains: Readonly<{
-    heading: LocalizedText;
-    intro: LocalizedText;
-    items: readonly LocalizedText[];
-  }>;
   dayInTheLife: Readonly<{
     heading: LocalizedText;
     moments: readonly GoldResultDayMoment[];
   }>;
-  groupchatMode: Readonly<{
-    heading: LocalizedText;
-    body: LocalizedText;
-    sampleMessages: readonly LocalizedText[];
-  }>;
-  whenThePlanBreaks: GoldResultTitledCopy;
-  whatOthersNotice: GoldResultTitledCopy;
-  plotTwist: GoldResultTitledCopy;
-  closing: GoldResultTitledCopy;
 }>;
+
+export type CalibrationResultFullContent = GoldResultFullContent;
 
 export type GoldResultStateExtension = Readonly<{
   status: "not-authored";
@@ -108,14 +88,19 @@ export type GoldResultPerlerBrief = Readonly<{
  * Restricted editorial candidate for one fixed personality result. Access and
  * payment state intentionally live outside this content record.
  */
-export type GoldPersonalityResultCandidate = Readonly<{
+export type GoldPersonalityResultCandidate<
+  TFull extends GoldResultFullContent | CalibrationResultFullContent = GoldResultFullContent,
+> = Readonly<{
   code: PersonalityTypeCode;
   version: string;
   identityStatus: GoldResultEditorialStatus;
   fullContentStatus: GoldResultEditorialStatus;
   identity: GoldResultIdentityContent;
-  full: GoldResultFullContent;
+  full: TFull;
   stateExtension: GoldResultStateExtension;
   visualBrief: GoldResultVisualBrief;
   perlerBrief: GoldResultPerlerBrief;
 }>;
+
+export type CalibrationPersonalityResultCandidate =
+  GoldPersonalityResultCandidate<CalibrationResultFullContent>;
