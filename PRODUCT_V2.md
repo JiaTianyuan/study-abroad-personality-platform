@@ -75,8 +75,11 @@ from recognizable behavior, never intelligence, maturity, moral worth,
 protected-class stereotypes, diagnosis, humiliation, or imitation of another
 personality project. `PERSONALITY_IDENTITIES_V1.md` and its restricted candidate
 registry define all 81 final-candidate names, hooks, and internal rationales;
-NWGC is anchored to `人形留学项目经理` / `The Groupchat General`. Full premium
-interpretations remain unauthored and require later bilingual editorial review.
+NWGC is anchored to `人形留学项目经理` / `The Groupchat General`. NWGC alone now
+has a restricted `nwgc-result-content-v1-candidate.2` Identity and Full editorial
+candidate serving as the gold-standard review benchmark. The other 80 Full
+interpretations remain unauthored, and no candidate is production-approved
+before bilingual editorial review.
 
 Runtime behavior is:
 
