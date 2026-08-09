@@ -46,6 +46,16 @@ export type {
   ProductionCandidateSuperpower,
 } from "./production-candidates-v1";
 export {
+  ASSET_PRODUCTION_ENTRIES,
+  ASSET_PRODUCTION_MANIFEST_VERSION,
+  ROAMTYPE_ASSET_PRODUCTION_MANIFEST,
+} from "./asset-production-manifest-v1";
+export type {
+  AssetProductionManifest,
+  AssetProductionManifestEntry,
+  PlannedAssetStatus,
+} from "./asset-production-manifest-v1";
+export {
   BWKC_RESULT,
   BWKC_RESULT_VERSION,
   BZLU_RESULT,
