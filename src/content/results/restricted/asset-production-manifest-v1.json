@@ -36,7 +36,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwgc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwgc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -45,7 +45,7 @@
         "pattern_json_filename": "nwgc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwgc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwgc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -72,7 +72,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwgc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwgc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -81,7 +81,7 @@
         "pattern_json_filename": "nwgc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwgc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwgc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -108,7 +108,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwgr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwgr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -117,7 +117,7 @@
         "pattern_json_filename": "nwgr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwgr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwgr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -144,7 +144,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwgr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwgr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -153,7 +153,7 @@
         "pattern_json_filename": "nwgr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwgr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwgr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -180,7 +180,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwgu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwgu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -189,7 +189,7 @@
         "pattern_json_filename": "nwgu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwgu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwgu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -216,7 +216,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwgu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwgu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -225,7 +225,7 @@
         "pattern_json_filename": "nwgu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwgu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwgu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -252,7 +252,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwkc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwkc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -261,7 +261,7 @@
         "pattern_json_filename": "nwkc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwkc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwkc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -288,7 +288,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwkc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwkc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -297,7 +297,7 @@
         "pattern_json_filename": "nwkc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwkc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwkc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -324,7 +324,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwkr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwkr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -333,7 +333,7 @@
         "pattern_json_filename": "nwkr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwkr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwkr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -360,7 +360,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwkr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwkr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -369,7 +369,7 @@
         "pattern_json_filename": "nwkr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwkr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwkr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -396,7 +396,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwku-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwku-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -405,7 +405,7 @@
         "pattern_json_filename": "nwku-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwku-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwku-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -432,7 +432,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwku-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwku-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -441,7 +441,7 @@
         "pattern_json_filename": "nwku-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwku-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwku-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -468,7 +468,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwlc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwlc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -477,7 +477,7 @@
         "pattern_json_filename": "nwlc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwlc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwlc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -504,7 +504,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwlc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwlc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -513,7 +513,7 @@
         "pattern_json_filename": "nwlc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwlc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwlc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -540,7 +540,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwlr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwlr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -549,7 +549,7 @@
         "pattern_json_filename": "nwlr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwlr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwlr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -576,7 +576,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwlr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwlr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -585,7 +585,7 @@
         "pattern_json_filename": "nwlr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwlr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwlr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -612,7 +612,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwlu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwlu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -621,7 +621,7 @@
         "pattern_json_filename": "nwlu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwlu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwlu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -648,7 +648,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nwlu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nwlu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -657,7 +657,7 @@
         "pattern_json_filename": "nwlu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nwlu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nwlu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -684,7 +684,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxgc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxgc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -693,7 +693,7 @@
         "pattern_json_filename": "nxgc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxgc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxgc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -720,7 +720,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxgc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxgc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -729,7 +729,7 @@
         "pattern_json_filename": "nxgc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxgc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxgc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -756,7 +756,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxgr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxgr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -765,7 +765,7 @@
         "pattern_json_filename": "nxgr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxgr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxgr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -792,7 +792,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxgr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxgr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -801,7 +801,7 @@
         "pattern_json_filename": "nxgr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxgr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxgr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -828,7 +828,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxgu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxgu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -837,7 +837,7 @@
         "pattern_json_filename": "nxgu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxgu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxgu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -864,7 +864,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxgu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxgu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -873,7 +873,7 @@
         "pattern_json_filename": "nxgu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxgu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxgu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -900,7 +900,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxkc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxkc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -909,7 +909,7 @@
         "pattern_json_filename": "nxkc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxkc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxkc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -936,7 +936,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxkc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxkc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -945,7 +945,7 @@
         "pattern_json_filename": "nxkc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxkc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxkc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -972,7 +972,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxkr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxkr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -981,7 +981,7 @@
         "pattern_json_filename": "nxkr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxkr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxkr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1008,7 +1008,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxkr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxkr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1017,7 +1017,7 @@
         "pattern_json_filename": "nxkr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxkr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxkr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1044,7 +1044,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxku-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxku-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1053,7 +1053,7 @@
         "pattern_json_filename": "nxku-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxku-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxku-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1080,7 +1080,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxku-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxku-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1089,7 +1089,7 @@
         "pattern_json_filename": "nxku-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxku-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxku-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1116,7 +1116,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxlc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxlc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1125,7 +1125,7 @@
         "pattern_json_filename": "nxlc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxlc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxlc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1152,7 +1152,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxlc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxlc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1161,7 +1161,7 @@
         "pattern_json_filename": "nxlc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxlc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxlc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1188,7 +1188,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxlr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxlr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1197,7 +1197,7 @@
         "pattern_json_filename": "nxlr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxlr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxlr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1224,7 +1224,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxlr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxlr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1233,7 +1233,7 @@
         "pattern_json_filename": "nxlr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxlr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxlr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1260,7 +1260,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxlu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxlu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1269,7 +1269,7 @@
         "pattern_json_filename": "nxlu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxlu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxlu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1296,7 +1296,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nxlu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nxlu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1305,7 +1305,7 @@
         "pattern_json_filename": "nxlu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nxlu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nxlu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1332,7 +1332,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzgc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzgc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1341,7 +1341,7 @@
         "pattern_json_filename": "nzgc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzgc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzgc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1368,7 +1368,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzgc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzgc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1377,7 +1377,7 @@
         "pattern_json_filename": "nzgc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzgc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzgc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1404,7 +1404,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzgr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzgr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1413,7 +1413,7 @@
         "pattern_json_filename": "nzgr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzgr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzgr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1440,7 +1440,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzgr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzgr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1449,7 +1449,7 @@
         "pattern_json_filename": "nzgr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzgr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzgr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1476,7 +1476,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzgu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzgu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1485,7 +1485,7 @@
         "pattern_json_filename": "nzgu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzgu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzgu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1512,7 +1512,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzgu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzgu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1521,7 +1521,7 @@
         "pattern_json_filename": "nzgu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzgu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzgu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1548,7 +1548,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzkc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzkc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1557,7 +1557,7 @@
         "pattern_json_filename": "nzkc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzkc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzkc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1584,7 +1584,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzkc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzkc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1593,7 +1593,7 @@
         "pattern_json_filename": "nzkc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzkc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzkc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1620,7 +1620,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzkr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzkr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1629,7 +1629,7 @@
         "pattern_json_filename": "nzkr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzkr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzkr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1656,7 +1656,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzkr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzkr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1665,7 +1665,7 @@
         "pattern_json_filename": "nzkr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzkr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzkr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1692,7 +1692,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzku-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzku-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1701,7 +1701,7 @@
         "pattern_json_filename": "nzku-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzku-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzku-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1728,7 +1728,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzku-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzku-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1737,7 +1737,7 @@
         "pattern_json_filename": "nzku-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzku-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzku-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1764,7 +1764,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzlc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzlc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1773,7 +1773,7 @@
         "pattern_json_filename": "nzlc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzlc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzlc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1800,7 +1800,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzlc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzlc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1809,7 +1809,7 @@
         "pattern_json_filename": "nzlc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzlc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzlc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1836,7 +1836,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzlr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzlr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1845,7 +1845,7 @@
         "pattern_json_filename": "nzlr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzlr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzlr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1872,7 +1872,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzlr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzlr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1881,7 +1881,7 @@
         "pattern_json_filename": "nzlr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzlr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzlr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1908,7 +1908,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzlu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzlu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1917,7 +1917,7 @@
         "pattern_json_filename": "nzlu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzlu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzlu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1944,7 +1944,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "nzlu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/nzlu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1953,7 +1953,7 @@
         "pattern_json_filename": "nzlu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/nzlu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/nzlu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -1980,7 +1980,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwgc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwgc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -1989,7 +1989,7 @@
         "pattern_json_filename": "bwgc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwgc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwgc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2016,7 +2016,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwgc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwgc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2025,7 +2025,7 @@
         "pattern_json_filename": "bwgc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwgc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwgc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2052,7 +2052,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwgr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwgr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2061,7 +2061,7 @@
         "pattern_json_filename": "bwgr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwgr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwgr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2088,7 +2088,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwgr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwgr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2097,7 +2097,7 @@
         "pattern_json_filename": "bwgr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwgr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwgr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2124,7 +2124,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwgu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwgu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2133,7 +2133,7 @@
         "pattern_json_filename": "bwgu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwgu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwgu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2160,7 +2160,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwgu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwgu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2169,7 +2169,7 @@
         "pattern_json_filename": "bwgu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwgu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwgu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2196,7 +2196,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwkc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwkc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2205,7 +2205,7 @@
         "pattern_json_filename": "bwkc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwkc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwkc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2232,7 +2232,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwkc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwkc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2241,7 +2241,7 @@
         "pattern_json_filename": "bwkc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwkc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwkc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2268,7 +2268,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwkr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwkr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2277,7 +2277,7 @@
         "pattern_json_filename": "bwkr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwkr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwkr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2304,7 +2304,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwkr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwkr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2313,7 +2313,7 @@
         "pattern_json_filename": "bwkr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwkr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwkr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2340,7 +2340,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwku-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwku-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2349,7 +2349,7 @@
         "pattern_json_filename": "bwku-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwku-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwku-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2376,7 +2376,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwku-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwku-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2385,7 +2385,7 @@
         "pattern_json_filename": "bwku-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwku-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwku-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2412,7 +2412,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwlc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwlc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2421,7 +2421,7 @@
         "pattern_json_filename": "bwlc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwlc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwlc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2448,7 +2448,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwlc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwlc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2457,7 +2457,7 @@
         "pattern_json_filename": "bwlc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwlc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwlc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2484,7 +2484,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwlr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwlr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2493,7 +2493,7 @@
         "pattern_json_filename": "bwlr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwlr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwlr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2520,7 +2520,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwlr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwlr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2529,7 +2529,7 @@
         "pattern_json_filename": "bwlr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwlr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwlr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2556,7 +2556,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwlu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwlu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2565,7 +2565,7 @@
         "pattern_json_filename": "bwlu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwlu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwlu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2592,7 +2592,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bwlu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bwlu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2601,7 +2601,7 @@
         "pattern_json_filename": "bwlu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bwlu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bwlu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2628,7 +2628,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxgc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxgc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2637,7 +2637,7 @@
         "pattern_json_filename": "bxgc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxgc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxgc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2664,7 +2664,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxgc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxgc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2673,7 +2673,7 @@
         "pattern_json_filename": "bxgc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxgc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxgc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2700,7 +2700,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxgr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxgr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2709,7 +2709,7 @@
         "pattern_json_filename": "bxgr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxgr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxgr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2736,7 +2736,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxgr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxgr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2745,7 +2745,7 @@
         "pattern_json_filename": "bxgr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxgr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxgr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2772,7 +2772,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxgu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxgu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2781,7 +2781,7 @@
         "pattern_json_filename": "bxgu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxgu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxgu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2808,7 +2808,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxgu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxgu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2817,7 +2817,7 @@
         "pattern_json_filename": "bxgu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxgu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxgu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2844,7 +2844,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxkc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxkc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2853,7 +2853,7 @@
         "pattern_json_filename": "bxkc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxkc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxkc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2880,7 +2880,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxkc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxkc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2889,7 +2889,7 @@
         "pattern_json_filename": "bxkc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxkc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxkc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2916,7 +2916,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxkr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxkr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2925,7 +2925,7 @@
         "pattern_json_filename": "bxkr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxkr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxkr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2952,7 +2952,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxkr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxkr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2961,7 +2961,7 @@
         "pattern_json_filename": "bxkr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxkr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxkr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -2988,7 +2988,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxku-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxku-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -2997,7 +2997,7 @@
         "pattern_json_filename": "bxku-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxku-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxku-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3024,7 +3024,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxku-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxku-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3033,7 +3033,7 @@
         "pattern_json_filename": "bxku-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxku-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxku-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3060,7 +3060,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxlc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxlc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3069,7 +3069,7 @@
         "pattern_json_filename": "bxlc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxlc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxlc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3096,7 +3096,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxlc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxlc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3105,7 +3105,7 @@
         "pattern_json_filename": "bxlc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxlc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxlc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3132,7 +3132,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxlr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxlr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3141,7 +3141,7 @@
         "pattern_json_filename": "bxlr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxlr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxlr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3168,7 +3168,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxlr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxlr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3177,7 +3177,7 @@
         "pattern_json_filename": "bxlr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxlr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxlr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3204,7 +3204,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxlu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxlu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3213,7 +3213,7 @@
         "pattern_json_filename": "bxlu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxlu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxlu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3240,7 +3240,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bxlu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bxlu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3249,7 +3249,7 @@
         "pattern_json_filename": "bxlu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bxlu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bxlu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3276,7 +3276,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzgc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzgc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3285,7 +3285,7 @@
         "pattern_json_filename": "bzgc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzgc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzgc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3312,7 +3312,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzgc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzgc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3321,7 +3321,7 @@
         "pattern_json_filename": "bzgc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzgc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzgc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3348,7 +3348,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzgr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzgr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3357,7 +3357,7 @@
         "pattern_json_filename": "bzgr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzgr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzgr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3384,7 +3384,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzgr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzgr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3393,7 +3393,7 @@
         "pattern_json_filename": "bzgr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzgr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzgr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3420,7 +3420,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzgu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzgu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3429,7 +3429,7 @@
         "pattern_json_filename": "bzgu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzgu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzgu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3456,7 +3456,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzgu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzgu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3465,7 +3465,7 @@
         "pattern_json_filename": "bzgu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzgu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzgu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3492,7 +3492,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzkc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzkc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3501,7 +3501,7 @@
         "pattern_json_filename": "bzkc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzkc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzkc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3528,7 +3528,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzkc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzkc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3537,7 +3537,7 @@
         "pattern_json_filename": "bzkc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzkc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzkc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3564,7 +3564,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzkr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzkr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3573,7 +3573,7 @@
         "pattern_json_filename": "bzkr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzkr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzkr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3600,7 +3600,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzkr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzkr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3609,7 +3609,7 @@
         "pattern_json_filename": "bzkr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzkr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzkr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3636,7 +3636,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzku-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzku-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3645,7 +3645,7 @@
         "pattern_json_filename": "bzku-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzku-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzku-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3672,7 +3672,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzku-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzku-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3681,7 +3681,7 @@
         "pattern_json_filename": "bzku-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzku-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzku-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3708,7 +3708,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzlc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzlc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3717,7 +3717,7 @@
         "pattern_json_filename": "bzlc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzlc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzlc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3744,7 +3744,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzlc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzlc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3753,7 +3753,7 @@
         "pattern_json_filename": "bzlc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzlc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzlc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3780,7 +3780,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzlr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzlr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3789,7 +3789,7 @@
         "pattern_json_filename": "bzlr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzlr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzlr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3816,7 +3816,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzlr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzlr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3825,7 +3825,7 @@
         "pattern_json_filename": "bzlr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzlr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzlr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3852,7 +3852,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzlu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzlu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3861,7 +3861,7 @@
         "pattern_json_filename": "bzlu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzlu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzlu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3888,7 +3888,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "bzlu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/bzlu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3897,7 +3897,7 @@
         "pattern_json_filename": "bzlu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/bzlu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/bzlu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3924,7 +3924,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwgc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwgc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3933,7 +3933,7 @@
         "pattern_json_filename": "dwgc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwgc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwgc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3960,7 +3960,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwgc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwgc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -3969,7 +3969,7 @@
         "pattern_json_filename": "dwgc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwgc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwgc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -3996,7 +3996,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwgr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwgr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4005,7 +4005,7 @@
         "pattern_json_filename": "dwgr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwgr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwgr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4032,7 +4032,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwgr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwgr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4041,7 +4041,7 @@
         "pattern_json_filename": "dwgr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwgr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwgr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4068,7 +4068,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwgu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwgu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4077,7 +4077,7 @@
         "pattern_json_filename": "dwgu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwgu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwgu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4104,7 +4104,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwgu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwgu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4113,7 +4113,7 @@
         "pattern_json_filename": "dwgu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwgu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwgu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4140,7 +4140,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwkc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwkc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4149,7 +4149,7 @@
         "pattern_json_filename": "dwkc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwkc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwkc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4176,7 +4176,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwkc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwkc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4185,7 +4185,7 @@
         "pattern_json_filename": "dwkc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwkc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwkc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4212,7 +4212,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwkr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwkr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4221,7 +4221,7 @@
         "pattern_json_filename": "dwkr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwkr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwkr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4248,7 +4248,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwkr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwkr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4257,7 +4257,7 @@
         "pattern_json_filename": "dwkr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwkr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwkr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4284,7 +4284,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwku-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwku-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4293,7 +4293,7 @@
         "pattern_json_filename": "dwku-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwku-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwku-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4320,7 +4320,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwku-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwku-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4329,7 +4329,7 @@
         "pattern_json_filename": "dwku-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwku-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwku-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4356,7 +4356,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwlc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwlc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4365,7 +4365,7 @@
         "pattern_json_filename": "dwlc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwlc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwlc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4392,7 +4392,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwlc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwlc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4401,7 +4401,7 @@
         "pattern_json_filename": "dwlc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwlc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwlc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4428,7 +4428,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwlr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwlr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4437,7 +4437,7 @@
         "pattern_json_filename": "dwlr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwlr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwlr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4464,7 +4464,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwlr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwlr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4473,7 +4473,7 @@
         "pattern_json_filename": "dwlr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwlr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwlr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4500,7 +4500,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwlu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwlu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4509,7 +4509,7 @@
         "pattern_json_filename": "dwlu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwlu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwlu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4536,7 +4536,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dwlu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dwlu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4545,7 +4545,7 @@
         "pattern_json_filename": "dwlu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dwlu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dwlu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4572,7 +4572,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxgc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxgc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4581,7 +4581,7 @@
         "pattern_json_filename": "dxgc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxgc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxgc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4608,7 +4608,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxgc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxgc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4617,7 +4617,7 @@
         "pattern_json_filename": "dxgc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxgc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxgc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4644,7 +4644,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxgr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxgr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4653,7 +4653,7 @@
         "pattern_json_filename": "dxgr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxgr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxgr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4680,7 +4680,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxgr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxgr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4689,7 +4689,7 @@
         "pattern_json_filename": "dxgr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxgr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxgr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4716,7 +4716,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxgu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxgu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4725,7 +4725,7 @@
         "pattern_json_filename": "dxgu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxgu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxgu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4752,7 +4752,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxgu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxgu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4761,7 +4761,7 @@
         "pattern_json_filename": "dxgu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxgu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxgu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4788,7 +4788,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxkc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxkc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4797,7 +4797,7 @@
         "pattern_json_filename": "dxkc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxkc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxkc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4824,7 +4824,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxkc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxkc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4833,7 +4833,7 @@
         "pattern_json_filename": "dxkc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxkc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxkc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4860,7 +4860,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxkr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxkr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4869,7 +4869,7 @@
         "pattern_json_filename": "dxkr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxkr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxkr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4896,7 +4896,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxkr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxkr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4905,7 +4905,7 @@
         "pattern_json_filename": "dxkr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxkr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxkr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4932,7 +4932,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxku-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxku-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4941,7 +4941,7 @@
         "pattern_json_filename": "dxku-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxku-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxku-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -4968,7 +4968,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxku-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxku-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -4977,7 +4977,7 @@
         "pattern_json_filename": "dxku-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxku-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxku-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5004,7 +5004,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxlc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxlc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5013,7 +5013,7 @@
         "pattern_json_filename": "dxlc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxlc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxlc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5040,7 +5040,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxlc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxlc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5049,7 +5049,7 @@
         "pattern_json_filename": "dxlc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxlc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxlc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5076,7 +5076,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxlr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxlr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5085,7 +5085,7 @@
         "pattern_json_filename": "dxlr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxlr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxlr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5112,7 +5112,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxlr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxlr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5121,7 +5121,7 @@
         "pattern_json_filename": "dxlr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxlr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxlr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5148,7 +5148,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxlu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxlu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5157,7 +5157,7 @@
         "pattern_json_filename": "dxlu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxlu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxlu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5184,7 +5184,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dxlu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dxlu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5193,7 +5193,7 @@
         "pattern_json_filename": "dxlu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dxlu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dxlu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5220,7 +5220,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzgc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzgc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5229,7 +5229,7 @@
         "pattern_json_filename": "dzgc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzgc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzgc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5256,7 +5256,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzgc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzgc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5265,7 +5265,7 @@
         "pattern_json_filename": "dzgc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzgc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzgc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5292,7 +5292,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzgr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzgr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5301,7 +5301,7 @@
         "pattern_json_filename": "dzgr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzgr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzgr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5328,7 +5328,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzgr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzgr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5337,7 +5337,7 @@
         "pattern_json_filename": "dzgr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzgr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzgr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5364,7 +5364,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzgu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzgu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5373,7 +5373,7 @@
         "pattern_json_filename": "dzgu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzgu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzgu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5400,7 +5400,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzgu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzgu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5409,7 +5409,7 @@
         "pattern_json_filename": "dzgu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzgu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzgu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5436,7 +5436,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzkc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzkc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5445,7 +5445,7 @@
         "pattern_json_filename": "dzkc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzkc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzkc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5472,7 +5472,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzkc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzkc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5481,7 +5481,7 @@
         "pattern_json_filename": "dzkc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzkc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzkc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5508,7 +5508,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzkr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzkr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5517,7 +5517,7 @@
         "pattern_json_filename": "dzkr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzkr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzkr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5544,7 +5544,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzkr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzkr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5553,7 +5553,7 @@
         "pattern_json_filename": "dzkr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzkr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzkr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5580,7 +5580,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzku-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzku-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5589,7 +5589,7 @@
         "pattern_json_filename": "dzku-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzku-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzku-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5616,7 +5616,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzku-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzku-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5625,7 +5625,7 @@
         "pattern_json_filename": "dzku-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzku-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzku-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5652,7 +5652,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzlc-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzlc-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5661,7 +5661,7 @@
         "pattern_json_filename": "dzlc-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzlc-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzlc-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5688,7 +5688,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzlc-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzlc-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5697,7 +5697,7 @@
         "pattern_json_filename": "dzlc-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzlc-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzlc-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5724,7 +5724,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzlr-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzlr-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5733,7 +5733,7 @@
         "pattern_json_filename": "dzlr-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzlr-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzlr-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5760,7 +5760,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzlr-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzlr-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5769,7 +5769,7 @@
         "pattern_json_filename": "dzlr-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzlr-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzlr-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5796,7 +5796,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzlu-masculine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzlu-masculine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5805,7 +5805,7 @@
         "pattern_json_filename": "dzlu-masculine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzlu-masculine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzlu-masculine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",
@@ -5832,7 +5832,7 @@
         "palette_limit": "8-12 effective colors",
         "filename": "dzlu-feminine.png",
         "planned_repo_path": "public/assets/portraits/v1/dzlu-feminine.png",
-        "status": "planned-not-generated"
+        "status": "generated-production-candidate-v1"
       },
       "perler": {
         "derived_from_portrait": true,
@@ -5841,7 +5841,7 @@
         "pattern_json_filename": "dzlu-feminine-perler.json",
         "planned_png_repo_path": "public/assets/perler/v1/dzlu-feminine-perler.png",
         "planned_json_repo_path": "src/content/perler/v1/dzlu-feminine-perler.json",
-        "status": "planned-not-generated",
+        "status": "generated-production-candidate-v1",
         "required_json_fields": [
           "code",
           "presentation",

@@ -6,7 +6,7 @@ import source from "./asset-production-manifest-v1.json";
 export const ASSET_PRODUCTION_MANIFEST_VERSION =
   "asset-production-manifest-v1" as const;
 
-export type PlannedAssetStatus = "planned-not-generated";
+export type AssetProductionStatus = "generated-production-candidate-v1";
 
 export type AssetProductionManifestEntry = Readonly<{
   code: PersonalityTypeCode;
@@ -23,7 +23,7 @@ export type AssetProductionManifestEntry = Readonly<{
     palette_limit: string;
     filename: string;
     planned_repo_path: string;
-    status: PlannedAssetStatus;
+    status: AssetProductionStatus;
   }>;
   perler: Readonly<{
     derived_from_portrait: true;
@@ -32,7 +32,7 @@ export type AssetProductionManifestEntry = Readonly<{
     pattern_json_filename: string;
     planned_png_repo_path: string;
     planned_json_repo_path: string;
-    status: PlannedAssetStatus;
+    status: AssetProductionStatus;
     required_json_fields: readonly string[];
   }>;
 }>;
@@ -62,7 +62,7 @@ export type AssetProductionManifest = Readonly<{
   entries: readonly AssetProductionManifestEntry[];
 }>;
 
-/** Restricted production planning metadata. It does not assert asset existence. */
+/** Restricted production metadata for the physically present candidate assets. */
 export const ROAMTYPE_ASSET_PRODUCTION_MANIFEST = Object.freeze(
   source as AssetProductionManifest,
 );

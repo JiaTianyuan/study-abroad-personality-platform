@@ -27,10 +27,10 @@ const requiredPerlerFields = [
 ] as const;
 
 describe("ROAMTYPE asset production manifest V1", () => {
-  it("preserves the human-designed source file byte-for-byte", () => {
+  it("preserves the approved manifest with only its generated-candidate status transition", () => {
     const source = readFileSync(join(directory, "asset-production-manifest-v1.json"));
     expect(createHash("sha256").update(source).digest("hex")).toBe(
-      "03ad0306aa0e5fe8be72079348274120f6d971b02f69acd7838ee6c9a2ef54d6",
+      "ba4a2b2e68b505c8bd271d2b44ee598e34d6591fe54e8a7d5d9fc48add316287",
     );
   });
 
@@ -82,7 +82,7 @@ describe("ROAMTYPE asset production manifest V1", () => {
     }
   });
 
-  it("keeps all 162 portrait mappings deterministic and planned-not-generated", () => {
+  it("keeps all 162 portrait mappings deterministic and physically present", () => {
     const paths = new Set<string>();
     for (const entry of ASSET_PRODUCTION_ENTRIES) {
       const basename = `${entry.code.toLowerCase()}-${entry.presentation}`;
@@ -94,14 +94,14 @@ describe("ROAMTYPE asset production manifest V1", () => {
         nearest_neighbor_scale: 16,
         filename: `${basename}.png`,
         planned_repo_path: `public/assets/portraits/v1/${basename}.png`,
-        status: "planned-not-generated",
+        status: "generated-production-candidate-v1",
       });
       paths.add(entry.portrait.planned_repo_path);
     }
     expect(paths).toHaveLength(162);
   });
 
-  it("keeps all 162 Perler PNG mappings deterministic and planned-not-generated", () => {
+  it("keeps all 162 Perler PNG mappings deterministic and physically present", () => {
     const paths = new Set<string>();
     for (const entry of ASSET_PRODUCTION_ENTRIES) {
       const basename = `${entry.code.toLowerCase()}-${entry.presentation}-perler`;
@@ -110,7 +110,7 @@ describe("ROAMTYPE asset production manifest V1", () => {
         grid: "32x48",
         pattern_png_filename: `${basename}.png`,
         planned_png_repo_path: `public/assets/perler/v1/${basename}.png`,
-        status: "planned-not-generated",
+        status: "generated-production-candidate-v1",
       });
       paths.add(entry.perler.planned_png_repo_path);
     }
@@ -131,14 +131,14 @@ describe("ROAMTYPE asset production manifest V1", () => {
     expect(paths).toHaveLength(162);
   });
 
-  it("keeps all 486 planned paths collision-free without claiming files exist", () => {
+  it("keeps all 486 mapped paths collision-free and physically present", () => {
     const paths = ASSET_PRODUCTION_ENTRIES.flatMap((entry) => [
       entry.portrait.planned_repo_path,
       entry.perler.planned_png_repo_path,
       entry.perler.planned_json_repo_path,
     ]);
     expect(new Set(paths)).toHaveLength(486);
-    expect(paths.every((path) => !existsSync(join(repositoryRoot, path)))).toBe(true);
+    expect(paths.every((path) => existsSync(join(repositoryRoot, path)))).toBe(true);
     expect(ROAMTYPE_ASSET_PRODUCTION_MANIFEST.global_rules).toMatchObject({
       no_scenery: true,
       no_asset_fabrication: true,

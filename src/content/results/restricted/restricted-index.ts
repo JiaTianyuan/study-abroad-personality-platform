@@ -51,9 +51,9 @@ export {
   ROAMTYPE_ASSET_PRODUCTION_MANIFEST,
 } from "./asset-production-manifest-v1";
 export type {
+  AssetProductionStatus,
   AssetProductionManifest,
   AssetProductionManifestEntry,
-  PlannedAssetStatus,
 } from "./asset-production-manifest-v1";
 export {
   BWKC_RESULT,
