@@ -179,6 +179,29 @@ raw answers, payment/order data, or entitlements. Public creation and retrieval
 responses omit the type code, identity, protected copy, protected assets,
 scoring traces, and raw evidence.
 
+### Deferred production abuse protection
+
+Public deployment requires distributed, Vercel-compatible abuse protection;
+an in-memory process-local limiter is not an acceptable production boundary.
+The primary protected operation is `POST /api/result-sessions`, where limiting
+must happen before assessment scoring and the database insert. Read protection
+must also cover `GET /api/result-sessions/{id}`,
+`GET /result/{id}`, and
+`GET /api/result-sessions/{id}/assets/{assetKind}` so repeated database reads,
+authorization probes, and asset bandwidth cannot be amplified.
+
+The later implementation must use one shared enforcement source across
+instances, apply separate short-burst and sustained route buckets, return a
+generic `429` with `Retry-After`, and avoid storing raw IP addresses. Any
+provider-supplied client network signal must be trusted only at the platform
+boundary and immediately reduced to a short-lived keyed digest. Owner-bound
+session identifiers may supplement that digest after a valid cookie exists but
+must not replace network-level protection. Thresholds must be configured from
+observed launch traffic and load tests, not hard-coded speculatively. Limiter
+failure behavior, retention, monitoring, and operator override procedures must
+be explicit before public launch. Runtime behavior remains unchanged until
+that distributed control is implemented and verified.
+
 The architecture must support:
 
 - creation of a consented assessment session when a test starts;
