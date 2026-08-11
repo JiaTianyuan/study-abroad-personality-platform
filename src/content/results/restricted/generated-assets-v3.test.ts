@@ -58,9 +58,9 @@ describe("ROAMTYPE V3 square portrait system", () => {
       perler_printable_png_assets: 162,
       perler_json_assets: 162,
     });
-    expect(readdirSync(join(repositoryRoot, "public/assets/portraits/v3"))).toHaveLength(162);
-    expect(readdirSync(join(repositoryRoot, "public/assets/perler/v3")).filter((name) => name.endsWith(".png"))).toHaveLength(162);
-    expect(readdirSync(join(repositoryRoot, "public/assets/perler/v3/print"))).toHaveLength(162);
+    expect(readdirSync(join(repositoryRoot, "private-assets/results/v3/portraits"))).toHaveLength(162);
+    expect(readdirSync(join(repositoryRoot, "private-assets/results/v3/perler/preview"))).toHaveLength(162);
+    expect(readdirSync(join(repositoryRoot, "private-assets/results/v3/perler/pattern"))).toHaveLength(162);
     expect(readdirSync(join(repositoryRoot, "src/content/portraits/v3"))).toHaveLength(162);
     expect(readdirSync(join(repositoryRoot, "src/content/perler/v3"))).toHaveLength(162);
   });

@@ -67,7 +67,7 @@ describe("development-only result preview route", () => {
       code: "NWGC",
       contentVersion: "nwgc-result-content-v1-candidate.3",
       portraitAsset: {
-        src: "/assets/portraits/v3/nwgc-feminine.png",
+        src: `/api/dev/result-preview/assets/portrait?resultSessionId=${resultSessionId}`,
         width: 960,
         height: 960,
       },
@@ -99,14 +99,14 @@ describe("development-only result preview route", () => {
 
     expect(response.status).toBe(200);
     expect(payload.portraitAsset).toEqual({
-      src: "/assets/portraits/v3/nwgc-masculine.png",
+      src: `/api/dev/result-preview/assets/portrait?resultSessionId=${resultSessionId}`,
       width: 960,
       height: 960,
     });
     expect(payload.perlerStatus).toEqual({
       status: "included-asset",
       asset: {
-        src: "/assets/perler/v3/nwgc-masculine.png",
+        src: `/api/dev/result-preview/assets/perler-preview?resultSessionId=${resultSessionId}`,
         width: 640,
         height: 640,
       },

@@ -25,12 +25,18 @@ import type {
 } from "./types";
 
 const localized = (zhCN: string, en: string): ReviewLocalizedText => ({ zhCN, en });
-const publicPath = (repositoryPath: string): string =>
-  repositoryPath.startsWith("public/") ? repositoryPath.slice("public".length) : repositoryPath;
 
-function asset(repositoryPath: string, status: string): ReviewAsset {
+function reviewAssetPath(
+  code: PersonalityTypeCode,
+  presentation: (typeof AVATAR_PRESENTATIONS)[number],
+  kind: "portrait" | "perler-preview" | "perler-pattern",
+): string {
+  return `/api/dev/content-review/assets/${kind}/${code}/${presentation}`;
+}
+
+function asset(repositoryPath: string, status: string, src = ""): ReviewAsset {
   return {
-    src: publicPath(repositoryPath),
+    src,
     repositoryPath,
     status,
     exists: existsSync(
@@ -62,7 +68,13 @@ function assetsFor(code: PersonalityTypeCode): readonly ReviewPresentationAssets
       };
     }
     const perlerMetadata = JSON.parse(
-      readFileSync(resolve(process.cwd(), entry.perler.json_repo_path), "utf8"),
+      readFileSync(
+        resolve(
+          /* turbopackIgnore: true */ process.cwd(),
+          entry.perler.json_repo_path,
+        ),
+        "utf8",
+      ),
     ) as {
       totalBeads: number;
       backgroundBeadCount: number;
@@ -71,9 +83,21 @@ function assetsFor(code: PersonalityTypeCode): readonly ReviewPresentationAssets
     };
     return {
       presentation,
-      portrait: asset(entry.portrait.repo_path, entry.portrait.status),
-      perlerPng: asset(entry.perler.clean_png_repo_path, entry.perler.status),
-      perlerPrintablePng: asset(entry.perler.printable_png_repo_path, entry.perler.status),
+      portrait: asset(
+        entry.portrait.repo_path,
+        entry.portrait.status,
+        reviewAssetPath(code, presentation, "portrait"),
+      ),
+      perlerPng: asset(
+        entry.perler.clean_png_repo_path,
+        entry.perler.status,
+        reviewAssetPath(code, presentation, "perler-preview"),
+      ),
+      perlerPrintablePng: asset(
+        entry.perler.printable_png_repo_path,
+        entry.perler.status,
+        reviewAssetPath(code, presentation, "perler-pattern"),
+      ),
       perlerJson: {
         ...asset(entry.perler.json_repo_path, entry.perler.status),
         grid: entry.perler.grid,

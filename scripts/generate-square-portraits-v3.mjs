@@ -427,10 +427,10 @@ for (const type of spec.types) for (const presentation of presentations) {
   const portrait = buildScene(type, presentation, "portrait");
   const perler = buildScene(type, presentation, "perler");
   const basename = `${type.code.toLowerCase()}-${presentation}`;
-  const portraitPath = `public/assets/portraits/v3/${basename}.png`;
+  const portraitPath = `private-assets/results/v3/portraits/${basename}.png`;
   const portraitMasterPath = `src/content/portraits/v3/${basename}.json`;
-  const perlerPath = `public/assets/perler/v3/${basename}.png`;
-  const perlerPrintPath = `public/assets/perler/v3/print/${basename}.png`;
+  const perlerPath = `private-assets/results/v3/perler/preview/${basename}.png`;
+  const perlerPrintPath = `private-assets/results/v3/perler/pattern/${basename}.png`;
   const perlerJsonPath = `src/content/perler/v3/${basename}.json`;
   await writePng(portrait.matrix, join(root, portraitPath), geometry.portrait.previewScale);
   await writePng(perler.matrix, join(root, perlerPath), geometry.perler.previewScale);
@@ -478,7 +478,7 @@ if (process.argv.includes("--contact-sheets")) {
   for (const presentation of presentations) for (const kind of ["portrait", "perler"]) {
     const composites = [];
     for (const [index, type] of spec.types.entries()) {
-      const path = kind === "portrait" ? join(root, `public/assets/portraits/v3/${type.code.toLowerCase()}-${presentation}.png`) : join(root, `public/assets/perler/v3/${type.code.toLowerCase()}-${presentation}.png`);
+      const path = kind === "portrait" ? join(root, `private-assets/results/v3/portraits/${type.code.toLowerCase()}-${presentation}.png`) : join(root, `private-assets/results/v3/perler/preview/${type.code.toLowerCase()}-${presentation}.png`);
       const image = await sharp(path).resize(112, 112, { kernel: "nearest" }).toBuffer(); const left = (index % 9) * 128 + 8, top = Math.floor(index / 9) * 138 + 4;
       composites.push({ input: image, left, top }); composites.push({ input: Buffer.from(`<svg width="128" height="24"><text x="64" y="17" text-anchor="middle" font-family="monospace" font-size="13">${type.code}</text></svg>`), left: (index % 9) * 128, top: top + 113 });
     }

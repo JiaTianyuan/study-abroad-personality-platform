@@ -245,8 +245,8 @@ for (const type of spec.types) {
   for (const presentation of presentations) {
     const grid = buildMatrix(type, presentation);
     const basename = `${type.code.toLowerCase()}-${presentation}`;
-    const portraitPath = `public/assets/portraits/v2/${basename}.png`;
-    const perlerPngPath = `public/assets/perler/v2/${basename}-perler.png`;
+    const portraitPath = `private-assets/results/v2/portraits/${basename}.png`;
+    const perlerPngPath = `private-assets/results/v2/perler/${basename}-perler.png`;
     const perlerJsonPath = `src/content/perler/v2/${basename}-perler.json`;
     const counts = countColors(grid);
     const legend = Object.entries(counts).map(([mardCode, beadCount]) => ({ mardCode, hex: palette[mardCode], beadCount }));
@@ -291,7 +291,7 @@ if (process.argv.includes("--contact-sheets")) {
   for (const presentation of presentations) {
     const composites = [];
     for (const [index, type] of spec.types.entries()) {
-      const image = await sharp(join(root, `public/assets/portraits/v2/${type.code.toLowerCase()}-${presentation}.png`)).resize(96, 96, { kernel: "nearest" }).toBuffer();
+      const image = await sharp(join(root, `private-assets/results/v2/portraits/${type.code.toLowerCase()}-${presentation}.png`)).resize(96, 96, { kernel: "nearest" }).toBuffer();
       const left = (index % 9) * 116 + 10, top = Math.floor(index / 9) * 126 + 5;
       composites.push({ input: image, left, top });
       composites.push({ input: Buffer.from(`<svg width="116" height="24"><text x="58" y="17" text-anchor="middle" font-family="monospace" font-size="13">${type.code}</text></svg>`), left: (index % 9) * 116, top: top + 98 });

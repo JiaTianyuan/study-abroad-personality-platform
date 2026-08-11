@@ -40,8 +40,8 @@ describe("square portrait and Perler assets V2", () => {
       perler.json_repo_path,
     ]).sort();
     const actual = [
-      ...readdirSync(join(repositoryRoot, "public/assets/portraits/v2")).map((name) => `public/assets/portraits/v2/${name}`),
-      ...readdirSync(join(repositoryRoot, "public/assets/perler/v2")).map((name) => `public/assets/perler/v2/${name}`),
+      ...readdirSync(join(repositoryRoot, "private-assets/results/v2/portraits")).map((name) => `private-assets/results/v2/portraits/${name}`),
+      ...readdirSync(join(repositoryRoot, "private-assets/results/v2/perler")).map((name) => `private-assets/results/v2/perler/${name}`),
       ...readdirSync(join(repositoryRoot, "src/content/perler/v2")).map((name) => `src/content/perler/v2/${name}`),
     ].sort();
     expect(expected).toHaveLength(486);

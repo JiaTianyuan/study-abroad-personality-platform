@@ -103,8 +103,8 @@ describe("generated portrait and Perler assets V1", () => {
       entry.perler.planned_json_repo_path,
     ]).sort();
     const actual = [
-      ...filesUnder("public/assets/portraits/v1"),
-      ...filesUnder("public/assets/perler/v1"),
+      ...filesUnder("private-assets/results/v1/portraits"),
+      ...filesUnder("private-assets/results/v1/perler"),
       ...filesUnder("src/content/perler/v1"),
     ].sort();
     expect(expected).toHaveLength(486);

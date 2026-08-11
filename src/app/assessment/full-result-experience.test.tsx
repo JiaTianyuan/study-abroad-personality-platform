@@ -18,9 +18,9 @@ function payload(
     contentVersion: NWGC_GOLD_RESULT.version,
     avatarPresentation: "feminine",
     portraitAsset: {
-      src: "/assets/portraits/v1/nwgc-feminine.png",
-      width: 512,
-      height: 768,
+      src: "/api/dev/result-preview/assets/portrait?resultSessionId=opaque-session",
+      width: 960,
+      height: 960,
     },
     identity: NWGC_GOLD_RESULT.identity,
     full: NWGC_GOLD_RESULT.full,
@@ -31,9 +31,9 @@ function payload(
         : {
             status: "included-asset",
             asset: {
-              src: "/assets/perler/v1/nwgc-feminine-perler.png",
-              width: 512,
-              height: 768,
+              src: "/api/dev/result-preview/assets/perler-preview?resultSessionId=opaque-session",
+              width: 640,
+              height: 640,
             },
           },
   };
@@ -58,10 +58,10 @@ describe("Full result experience renderer", () => {
     expect(html).not.toContain("分享句");
     expect(html).not.toContain("开场：");
     expect(html).not.toContain("你的内置系统");
-    expect(html).toContain('/assets/portraits/v1/nwgc-feminine.png');
+    expect(html).toContain('/api/dev/result-preview/assets/portrait?resultSessionId=opaque-session');
     expect(html).not.toContain("正式画像尚未生成");
     expect(html).toContain("拼豆图尚未解锁");
-    expect(html).not.toContain('/assets/perler/v1/nwgc-feminine-perler.png');
+    expect(html).not.toContain('/api/dev/result-preview/assets/perler-preview?resultSessionId=opaque-session');
     expect(html).toContain("返回锁定状态");
   });
 
@@ -76,9 +76,9 @@ describe("Full result experience renderer", () => {
 
     expect(html).toContain("The Groupchat General");
     expect(html).toContain("NWGC pixel portrait");
-    expect(html).toContain('/assets/portraits/v1/nwgc-feminine.png');
+    expect(html).toContain('/api/dev/result-preview/assets/portrait?resultSessionId=opaque-session');
     expect(html).toContain("Matching perler-bead pattern");
-    expect(html).toContain('/assets/perler/v1/nwgc-feminine-perler.png');
+    expect(html).toContain('/api/dev/result-preview/assets/perler-preview?resultSessionId=opaque-session');
     expect(html).not.toContain("not been generated");
     expect(html).toContain("Reset to locked state");
   });

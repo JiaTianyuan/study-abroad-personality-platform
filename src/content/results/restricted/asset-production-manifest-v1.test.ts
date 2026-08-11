@@ -27,10 +27,10 @@ const requiredPerlerFields = [
 ] as const;
 
 describe("ROAMTYPE asset production manifest V1", () => {
-  it("preserves the approved manifest with only its generated-candidate status transition", () => {
+  it("preserves the approved manifest with generated status and private asset paths", () => {
     const source = readFileSync(join(directory, "asset-production-manifest-v1.json"));
     expect(createHash("sha256").update(source).digest("hex")).toBe(
-      "ba4a2b2e68b505c8bd271d2b44ee598e34d6591fe54e8a7d5d9fc48add316287",
+      "7679ac6d227dc326ed46b7f582d15ed59341408920ee6fe56f18a4eb3caeba25",
     );
   });
 
@@ -93,7 +93,7 @@ describe("ROAMTYPE asset production manifest V1", () => {
         transparent_background: true,
         nearest_neighbor_scale: 16,
         filename: `${basename}.png`,
-        planned_repo_path: `public/assets/portraits/v1/${basename}.png`,
+        planned_repo_path: `private-assets/results/v1/portraits/${basename}.png`,
         status: "generated-production-candidate-v1",
       });
       paths.add(entry.portrait.planned_repo_path);
@@ -109,7 +109,7 @@ describe("ROAMTYPE asset production manifest V1", () => {
         derived_from_portrait: true,
         grid: "32x48",
         pattern_png_filename: `${basename}.png`,
-        planned_png_repo_path: `public/assets/perler/v1/${basename}.png`,
+        planned_png_repo_path: `private-assets/results/v1/perler/${basename}.png`,
         status: "generated-production-candidate-v1",
       });
       paths.add(entry.perler.planned_png_repo_path);

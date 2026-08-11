@@ -21,14 +21,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwgc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nwgc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwgc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwgc-masculine-perler.png",
         "json_filename": "nwgc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwgc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwgc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwgc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -44,14 +44,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwgc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nwgc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwgc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwgc-feminine-perler.png",
         "json_filename": "nwgc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwgc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwgc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwgc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -67,14 +67,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwgr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nwgr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwgr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwgr-masculine-perler.png",
         "json_filename": "nwgr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwgr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwgr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwgr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -90,14 +90,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwgr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nwgr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwgr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwgr-feminine-perler.png",
         "json_filename": "nwgr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwgr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwgr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwgr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -113,14 +113,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwgu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nwgu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwgu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwgu-masculine-perler.png",
         "json_filename": "nwgu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwgu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwgu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwgu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -136,14 +136,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwgu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nwgu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwgu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwgu-feminine-perler.png",
         "json_filename": "nwgu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwgu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwgu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwgu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -159,14 +159,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwkc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nwkc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwkc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwkc-masculine-perler.png",
         "json_filename": "nwkc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwkc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwkc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwkc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -182,14 +182,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwkc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nwkc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwkc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwkc-feminine-perler.png",
         "json_filename": "nwkc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwkc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwkc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwkc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -205,14 +205,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwkr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nwkr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwkr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwkr-masculine-perler.png",
         "json_filename": "nwkr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwkr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwkr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwkr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -228,14 +228,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwkr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nwkr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwkr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwkr-feminine-perler.png",
         "json_filename": "nwkr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwkr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwkr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwkr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -251,14 +251,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwku-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nwku-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwku-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwku-masculine-perler.png",
         "json_filename": "nwku-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwku-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwku-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwku-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -274,14 +274,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwku-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nwku-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwku-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwku-feminine-perler.png",
         "json_filename": "nwku-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwku-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwku-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwku-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -297,14 +297,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwlc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nwlc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwlc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwlc-masculine-perler.png",
         "json_filename": "nwlc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwlc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwlc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwlc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -320,14 +320,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwlc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nwlc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwlc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwlc-feminine-perler.png",
         "json_filename": "nwlc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwlc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwlc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwlc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -343,14 +343,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwlr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nwlr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwlr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwlr-masculine-perler.png",
         "json_filename": "nwlr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwlr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwlr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwlr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -366,14 +366,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwlr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nwlr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwlr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwlr-feminine-perler.png",
         "json_filename": "nwlr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwlr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwlr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwlr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -389,14 +389,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwlu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nwlu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwlu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwlu-masculine-perler.png",
         "json_filename": "nwlu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwlu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwlu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwlu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -412,14 +412,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nwlu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nwlu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nwlu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nwlu-feminine-perler.png",
         "json_filename": "nwlu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nwlu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nwlu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nwlu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -435,14 +435,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxgc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nxgc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxgc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxgc-masculine-perler.png",
         "json_filename": "nxgc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxgc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxgc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxgc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -458,14 +458,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxgc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nxgc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxgc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxgc-feminine-perler.png",
         "json_filename": "nxgc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxgc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxgc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxgc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -481,14 +481,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxgr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nxgr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxgr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxgr-masculine-perler.png",
         "json_filename": "nxgr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxgr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxgr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxgr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -504,14 +504,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxgr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nxgr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxgr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxgr-feminine-perler.png",
         "json_filename": "nxgr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxgr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxgr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxgr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -527,14 +527,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxgu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nxgu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxgu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxgu-masculine-perler.png",
         "json_filename": "nxgu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxgu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxgu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxgu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -550,14 +550,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxgu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nxgu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxgu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxgu-feminine-perler.png",
         "json_filename": "nxgu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxgu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxgu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxgu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -573,14 +573,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxkc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nxkc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxkc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxkc-masculine-perler.png",
         "json_filename": "nxkc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxkc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxkc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxkc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -596,14 +596,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxkc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nxkc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxkc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxkc-feminine-perler.png",
         "json_filename": "nxkc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxkc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxkc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxkc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -619,14 +619,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxkr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nxkr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxkr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxkr-masculine-perler.png",
         "json_filename": "nxkr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxkr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxkr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxkr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -642,14 +642,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxkr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nxkr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxkr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxkr-feminine-perler.png",
         "json_filename": "nxkr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxkr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxkr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxkr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -665,14 +665,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxku-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nxku-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxku-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxku-masculine-perler.png",
         "json_filename": "nxku-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxku-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxku-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxku-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -688,14 +688,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxku-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nxku-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxku-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxku-feminine-perler.png",
         "json_filename": "nxku-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxku-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxku-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxku-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -711,14 +711,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxlc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nxlc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxlc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxlc-masculine-perler.png",
         "json_filename": "nxlc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxlc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxlc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxlc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -734,14 +734,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxlc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nxlc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxlc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxlc-feminine-perler.png",
         "json_filename": "nxlc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxlc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxlc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxlc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -757,14 +757,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxlr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nxlr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxlr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxlr-masculine-perler.png",
         "json_filename": "nxlr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxlr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxlr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxlr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -780,14 +780,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxlr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nxlr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxlr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxlr-feminine-perler.png",
         "json_filename": "nxlr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxlr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxlr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxlr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -803,14 +803,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxlu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nxlu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxlu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxlu-masculine-perler.png",
         "json_filename": "nxlu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxlu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxlu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxlu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -826,14 +826,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nxlu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nxlu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nxlu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nxlu-feminine-perler.png",
         "json_filename": "nxlu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nxlu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nxlu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nxlu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -849,14 +849,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzgc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nzgc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzgc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzgc-masculine-perler.png",
         "json_filename": "nzgc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzgc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzgc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzgc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -872,14 +872,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzgc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nzgc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzgc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzgc-feminine-perler.png",
         "json_filename": "nzgc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzgc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzgc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzgc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -895,14 +895,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzgr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nzgr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzgr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzgr-masculine-perler.png",
         "json_filename": "nzgr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzgr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzgr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzgr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -918,14 +918,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzgr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nzgr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzgr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzgr-feminine-perler.png",
         "json_filename": "nzgr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzgr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzgr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzgr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -941,14 +941,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzgu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nzgu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzgu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzgu-masculine-perler.png",
         "json_filename": "nzgu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzgu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzgu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzgu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -964,14 +964,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzgu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nzgu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzgu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzgu-feminine-perler.png",
         "json_filename": "nzgu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzgu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzgu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzgu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -987,14 +987,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzkc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nzkc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzkc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzkc-masculine-perler.png",
         "json_filename": "nzkc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzkc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzkc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzkc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1010,14 +1010,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzkc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nzkc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzkc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzkc-feminine-perler.png",
         "json_filename": "nzkc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzkc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzkc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzkc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1033,14 +1033,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzkr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nzkr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzkr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzkr-masculine-perler.png",
         "json_filename": "nzkr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzkr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzkr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzkr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1056,14 +1056,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzkr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nzkr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzkr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzkr-feminine-perler.png",
         "json_filename": "nzkr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzkr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzkr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzkr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1079,14 +1079,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzku-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nzku-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzku-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzku-masculine-perler.png",
         "json_filename": "nzku-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzku-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzku-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzku-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1102,14 +1102,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzku-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nzku-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzku-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzku-feminine-perler.png",
         "json_filename": "nzku-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzku-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzku-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzku-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1125,14 +1125,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzlc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nzlc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzlc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzlc-masculine-perler.png",
         "json_filename": "nzlc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzlc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzlc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzlc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1148,14 +1148,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzlc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nzlc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzlc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzlc-feminine-perler.png",
         "json_filename": "nzlc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzlc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzlc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzlc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1171,14 +1171,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzlr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nzlr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzlr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzlr-masculine-perler.png",
         "json_filename": "nzlr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzlr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzlr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzlr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1194,14 +1194,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzlr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nzlr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzlr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzlr-feminine-perler.png",
         "json_filename": "nzlr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzlr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzlr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzlr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1217,14 +1217,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzlu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/nzlu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzlu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzlu-masculine-perler.png",
         "json_filename": "nzlu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzlu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzlu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzlu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1240,14 +1240,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "nzlu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/nzlu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/nzlu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "nzlu-feminine-perler.png",
         "json_filename": "nzlu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/nzlu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/nzlu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/nzlu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1263,14 +1263,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwgc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bwgc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwgc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwgc-masculine-perler.png",
         "json_filename": "bwgc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwgc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwgc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwgc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1286,14 +1286,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwgc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bwgc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwgc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwgc-feminine-perler.png",
         "json_filename": "bwgc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwgc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwgc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwgc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1309,14 +1309,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwgr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bwgr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwgr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwgr-masculine-perler.png",
         "json_filename": "bwgr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwgr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwgr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwgr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1332,14 +1332,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwgr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bwgr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwgr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwgr-feminine-perler.png",
         "json_filename": "bwgr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwgr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwgr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwgr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1355,14 +1355,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwgu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bwgu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwgu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwgu-masculine-perler.png",
         "json_filename": "bwgu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwgu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwgu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwgu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1378,14 +1378,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwgu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bwgu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwgu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwgu-feminine-perler.png",
         "json_filename": "bwgu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwgu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwgu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwgu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1401,14 +1401,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwkc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bwkc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwkc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwkc-masculine-perler.png",
         "json_filename": "bwkc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwkc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwkc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwkc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1424,14 +1424,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwkc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bwkc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwkc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwkc-feminine-perler.png",
         "json_filename": "bwkc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwkc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwkc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwkc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1447,14 +1447,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwkr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bwkr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwkr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwkr-masculine-perler.png",
         "json_filename": "bwkr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwkr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwkr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwkr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1470,14 +1470,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwkr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bwkr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwkr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwkr-feminine-perler.png",
         "json_filename": "bwkr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwkr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwkr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwkr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1493,14 +1493,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwku-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bwku-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwku-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwku-masculine-perler.png",
         "json_filename": "bwku-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwku-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwku-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwku-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1516,14 +1516,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwku-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bwku-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwku-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwku-feminine-perler.png",
         "json_filename": "bwku-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwku-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwku-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwku-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1539,14 +1539,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwlc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bwlc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwlc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwlc-masculine-perler.png",
         "json_filename": "bwlc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwlc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwlc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwlc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1562,14 +1562,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwlc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bwlc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwlc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwlc-feminine-perler.png",
         "json_filename": "bwlc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwlc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwlc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwlc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1585,14 +1585,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwlr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bwlr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwlr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwlr-masculine-perler.png",
         "json_filename": "bwlr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwlr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwlr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwlr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1608,14 +1608,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwlr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bwlr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwlr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwlr-feminine-perler.png",
         "json_filename": "bwlr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwlr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwlr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwlr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1631,14 +1631,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwlu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bwlu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwlu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwlu-masculine-perler.png",
         "json_filename": "bwlu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwlu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwlu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwlu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1654,14 +1654,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bwlu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bwlu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bwlu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bwlu-feminine-perler.png",
         "json_filename": "bwlu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bwlu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bwlu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bwlu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1677,14 +1677,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxgc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bxgc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxgc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxgc-masculine-perler.png",
         "json_filename": "bxgc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxgc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxgc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxgc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1700,14 +1700,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxgc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bxgc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxgc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxgc-feminine-perler.png",
         "json_filename": "bxgc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxgc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxgc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxgc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1723,14 +1723,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxgr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bxgr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxgr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxgr-masculine-perler.png",
         "json_filename": "bxgr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxgr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxgr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxgr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1746,14 +1746,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxgr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bxgr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxgr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxgr-feminine-perler.png",
         "json_filename": "bxgr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxgr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxgr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxgr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1769,14 +1769,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxgu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bxgu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxgu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxgu-masculine-perler.png",
         "json_filename": "bxgu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxgu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxgu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxgu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1792,14 +1792,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxgu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bxgu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxgu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxgu-feminine-perler.png",
         "json_filename": "bxgu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxgu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxgu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxgu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1815,14 +1815,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxkc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bxkc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxkc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxkc-masculine-perler.png",
         "json_filename": "bxkc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxkc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxkc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxkc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1838,14 +1838,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxkc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bxkc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxkc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxkc-feminine-perler.png",
         "json_filename": "bxkc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxkc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxkc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxkc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1861,14 +1861,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxkr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bxkr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxkr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxkr-masculine-perler.png",
         "json_filename": "bxkr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxkr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxkr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxkr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1884,14 +1884,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxkr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bxkr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxkr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxkr-feminine-perler.png",
         "json_filename": "bxkr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxkr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxkr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxkr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1907,14 +1907,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxku-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bxku-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxku-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxku-masculine-perler.png",
         "json_filename": "bxku-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxku-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxku-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxku-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1930,14 +1930,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxku-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bxku-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxku-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxku-feminine-perler.png",
         "json_filename": "bxku-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxku-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxku-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxku-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1953,14 +1953,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxlc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bxlc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxlc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxlc-masculine-perler.png",
         "json_filename": "bxlc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxlc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxlc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxlc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1976,14 +1976,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxlc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bxlc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxlc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxlc-feminine-perler.png",
         "json_filename": "bxlc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxlc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxlc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxlc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -1999,14 +1999,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxlr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bxlr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxlr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxlr-masculine-perler.png",
         "json_filename": "bxlr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxlr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxlr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxlr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2022,14 +2022,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxlr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bxlr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxlr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxlr-feminine-perler.png",
         "json_filename": "bxlr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxlr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxlr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxlr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2045,14 +2045,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxlu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bxlu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxlu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxlu-masculine-perler.png",
         "json_filename": "bxlu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxlu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxlu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxlu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2068,14 +2068,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bxlu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bxlu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bxlu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bxlu-feminine-perler.png",
         "json_filename": "bxlu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bxlu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bxlu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bxlu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2091,14 +2091,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzgc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bzgc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzgc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzgc-masculine-perler.png",
         "json_filename": "bzgc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzgc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzgc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzgc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2114,14 +2114,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzgc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bzgc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzgc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzgc-feminine-perler.png",
         "json_filename": "bzgc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzgc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzgc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzgc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2137,14 +2137,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzgr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bzgr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzgr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzgr-masculine-perler.png",
         "json_filename": "bzgr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzgr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzgr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzgr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2160,14 +2160,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzgr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bzgr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzgr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzgr-feminine-perler.png",
         "json_filename": "bzgr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzgr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzgr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzgr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2183,14 +2183,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzgu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bzgu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzgu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzgu-masculine-perler.png",
         "json_filename": "bzgu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzgu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzgu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzgu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2206,14 +2206,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzgu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bzgu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzgu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzgu-feminine-perler.png",
         "json_filename": "bzgu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzgu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzgu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzgu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2229,14 +2229,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzkc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bzkc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzkc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzkc-masculine-perler.png",
         "json_filename": "bzkc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzkc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzkc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzkc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2252,14 +2252,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzkc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bzkc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzkc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzkc-feminine-perler.png",
         "json_filename": "bzkc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzkc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzkc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzkc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2275,14 +2275,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzkr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bzkr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzkr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzkr-masculine-perler.png",
         "json_filename": "bzkr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzkr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzkr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzkr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2298,14 +2298,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzkr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bzkr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzkr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzkr-feminine-perler.png",
         "json_filename": "bzkr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzkr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzkr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzkr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2321,14 +2321,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzku-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bzku-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzku-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzku-masculine-perler.png",
         "json_filename": "bzku-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzku-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzku-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzku-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2344,14 +2344,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzku-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bzku-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzku-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzku-feminine-perler.png",
         "json_filename": "bzku-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzku-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzku-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzku-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2367,14 +2367,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzlc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bzlc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzlc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzlc-masculine-perler.png",
         "json_filename": "bzlc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzlc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzlc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzlc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2390,14 +2390,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzlc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bzlc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzlc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzlc-feminine-perler.png",
         "json_filename": "bzlc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzlc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzlc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzlc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2413,14 +2413,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzlr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bzlr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzlr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzlr-masculine-perler.png",
         "json_filename": "bzlr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzlr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzlr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzlr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2436,14 +2436,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzlr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bzlr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzlr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzlr-feminine-perler.png",
         "json_filename": "bzlr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzlr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzlr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzlr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2459,14 +2459,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzlu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/bzlu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzlu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzlu-masculine-perler.png",
         "json_filename": "bzlu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzlu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzlu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzlu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2482,14 +2482,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "bzlu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/bzlu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/bzlu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "bzlu-feminine-perler.png",
         "json_filename": "bzlu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/bzlu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/bzlu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/bzlu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2505,14 +2505,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwgc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dwgc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwgc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwgc-masculine-perler.png",
         "json_filename": "dwgc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwgc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwgc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwgc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2528,14 +2528,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwgc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dwgc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwgc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwgc-feminine-perler.png",
         "json_filename": "dwgc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwgc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwgc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwgc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2551,14 +2551,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwgr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dwgr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwgr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwgr-masculine-perler.png",
         "json_filename": "dwgr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwgr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwgr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwgr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2574,14 +2574,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwgr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dwgr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwgr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwgr-feminine-perler.png",
         "json_filename": "dwgr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwgr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwgr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwgr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2597,14 +2597,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwgu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dwgu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwgu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwgu-masculine-perler.png",
         "json_filename": "dwgu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwgu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwgu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwgu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2620,14 +2620,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwgu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dwgu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwgu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwgu-feminine-perler.png",
         "json_filename": "dwgu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwgu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwgu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwgu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2643,14 +2643,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwkc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dwkc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwkc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwkc-masculine-perler.png",
         "json_filename": "dwkc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwkc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwkc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwkc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2666,14 +2666,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwkc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dwkc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwkc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwkc-feminine-perler.png",
         "json_filename": "dwkc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwkc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwkc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwkc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2689,14 +2689,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwkr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dwkr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwkr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwkr-masculine-perler.png",
         "json_filename": "dwkr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwkr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwkr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwkr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2712,14 +2712,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwkr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dwkr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwkr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwkr-feminine-perler.png",
         "json_filename": "dwkr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwkr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwkr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwkr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2735,14 +2735,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwku-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dwku-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwku-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwku-masculine-perler.png",
         "json_filename": "dwku-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwku-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwku-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwku-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2758,14 +2758,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwku-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dwku-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwku-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwku-feminine-perler.png",
         "json_filename": "dwku-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwku-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwku-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwku-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2781,14 +2781,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwlc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dwlc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwlc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwlc-masculine-perler.png",
         "json_filename": "dwlc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwlc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwlc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwlc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2804,14 +2804,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwlc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dwlc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwlc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwlc-feminine-perler.png",
         "json_filename": "dwlc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwlc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwlc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwlc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2827,14 +2827,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwlr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dwlr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwlr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwlr-masculine-perler.png",
         "json_filename": "dwlr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwlr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwlr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwlr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2850,14 +2850,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwlr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dwlr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwlr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwlr-feminine-perler.png",
         "json_filename": "dwlr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwlr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwlr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwlr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2873,14 +2873,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwlu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dwlu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwlu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwlu-masculine-perler.png",
         "json_filename": "dwlu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwlu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwlu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwlu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2896,14 +2896,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dwlu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dwlu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dwlu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dwlu-feminine-perler.png",
         "json_filename": "dwlu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dwlu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dwlu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dwlu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2919,14 +2919,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxgc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dxgc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxgc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxgc-masculine-perler.png",
         "json_filename": "dxgc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxgc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxgc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxgc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2942,14 +2942,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxgc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dxgc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxgc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxgc-feminine-perler.png",
         "json_filename": "dxgc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxgc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxgc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxgc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2965,14 +2965,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxgr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dxgr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxgr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxgr-masculine-perler.png",
         "json_filename": "dxgr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxgr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxgr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxgr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -2988,14 +2988,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxgr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dxgr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxgr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxgr-feminine-perler.png",
         "json_filename": "dxgr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxgr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxgr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxgr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3011,14 +3011,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxgu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dxgu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxgu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxgu-masculine-perler.png",
         "json_filename": "dxgu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxgu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxgu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxgu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3034,14 +3034,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxgu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dxgu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxgu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxgu-feminine-perler.png",
         "json_filename": "dxgu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxgu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxgu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxgu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3057,14 +3057,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxkc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dxkc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxkc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxkc-masculine-perler.png",
         "json_filename": "dxkc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxkc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxkc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxkc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3080,14 +3080,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxkc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dxkc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxkc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxkc-feminine-perler.png",
         "json_filename": "dxkc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxkc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxkc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxkc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3103,14 +3103,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxkr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dxkr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxkr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxkr-masculine-perler.png",
         "json_filename": "dxkr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxkr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxkr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxkr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3126,14 +3126,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxkr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dxkr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxkr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxkr-feminine-perler.png",
         "json_filename": "dxkr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxkr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxkr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxkr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3149,14 +3149,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxku-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dxku-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxku-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxku-masculine-perler.png",
         "json_filename": "dxku-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxku-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxku-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxku-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3172,14 +3172,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxku-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dxku-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxku-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxku-feminine-perler.png",
         "json_filename": "dxku-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxku-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxku-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxku-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3195,14 +3195,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxlc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dxlc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxlc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxlc-masculine-perler.png",
         "json_filename": "dxlc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxlc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxlc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxlc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3218,14 +3218,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxlc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dxlc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxlc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxlc-feminine-perler.png",
         "json_filename": "dxlc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxlc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxlc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxlc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3241,14 +3241,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxlr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dxlr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxlr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxlr-masculine-perler.png",
         "json_filename": "dxlr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxlr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxlr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxlr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3264,14 +3264,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxlr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dxlr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxlr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxlr-feminine-perler.png",
         "json_filename": "dxlr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxlr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxlr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxlr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3287,14 +3287,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxlu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dxlu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxlu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxlu-masculine-perler.png",
         "json_filename": "dxlu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxlu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxlu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxlu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3310,14 +3310,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dxlu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dxlu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dxlu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dxlu-feminine-perler.png",
         "json_filename": "dxlu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dxlu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dxlu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dxlu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3333,14 +3333,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzgc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dzgc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzgc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzgc-masculine-perler.png",
         "json_filename": "dzgc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzgc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzgc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzgc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3356,14 +3356,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzgc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dzgc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzgc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzgc-feminine-perler.png",
         "json_filename": "dzgc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzgc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzgc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzgc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3379,14 +3379,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzgr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dzgr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzgr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzgr-masculine-perler.png",
         "json_filename": "dzgr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzgr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzgr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzgr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3402,14 +3402,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzgr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dzgr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzgr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzgr-feminine-perler.png",
         "json_filename": "dzgr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzgr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzgr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzgr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3425,14 +3425,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzgu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dzgu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzgu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzgu-masculine-perler.png",
         "json_filename": "dzgu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzgu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzgu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzgu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3448,14 +3448,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzgu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dzgu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzgu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzgu-feminine-perler.png",
         "json_filename": "dzgu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzgu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzgu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzgu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3471,14 +3471,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzkc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dzkc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzkc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzkc-masculine-perler.png",
         "json_filename": "dzkc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzkc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzkc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzkc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3494,14 +3494,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzkc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dzkc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzkc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzkc-feminine-perler.png",
         "json_filename": "dzkc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzkc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzkc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzkc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3517,14 +3517,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzkr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dzkr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzkr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzkr-masculine-perler.png",
         "json_filename": "dzkr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzkr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzkr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzkr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3540,14 +3540,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzkr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dzkr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzkr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzkr-feminine-perler.png",
         "json_filename": "dzkr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzkr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzkr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzkr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3563,14 +3563,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzku-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dzku-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzku-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzku-masculine-perler.png",
         "json_filename": "dzku-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzku-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzku-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzku-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3586,14 +3586,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzku-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dzku-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzku-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzku-feminine-perler.png",
         "json_filename": "dzku-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzku-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzku-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzku-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3609,14 +3609,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzlc-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dzlc-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzlc-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzlc-masculine-perler.png",
         "json_filename": "dzlc-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzlc-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzlc-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzlc-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3632,14 +3632,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzlc-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dzlc-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzlc-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzlc-feminine-perler.png",
         "json_filename": "dzlc-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzlc-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzlc-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzlc-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3655,14 +3655,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzlr-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dzlr-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzlr-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzlr-masculine-perler.png",
         "json_filename": "dzlr-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzlr-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzlr-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzlr-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3678,14 +3678,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzlr-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dzlr-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzlr-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzlr-feminine-perler.png",
         "json_filename": "dzlr-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzlr-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzlr-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzlr-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3701,14 +3701,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzlu-masculine.png",
-        "repo_path": "public/assets/portraits/v2/dzlu-masculine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzlu-masculine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzlu-masculine-perler.png",
         "json_filename": "dzlu-masculine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzlu-masculine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzlu-masculine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzlu-masculine-perler.json",
         "status": "generated-production-candidate-v2"
       }
@@ -3724,14 +3724,14 @@
         "format": "png",
         "background_mard_code": "H13",
         "filename": "dzlu-feminine.png",
-        "repo_path": "public/assets/portraits/v2/dzlu-feminine.png",
+        "repo_path": "private-assets/results/v2/portraits/dzlu-feminine.png",
         "status": "generated-production-candidate-v2"
       },
       "perler": {
         "grid": "48x48",
         "png_filename": "dzlu-feminine-perler.png",
         "json_filename": "dzlu-feminine-perler.json",
-        "png_repo_path": "public/assets/perler/v2/dzlu-feminine-perler.png",
+        "png_repo_path": "private-assets/results/v2/perler/dzlu-feminine-perler.png",
         "json_repo_path": "src/content/perler/v2/dzlu-feminine-perler.json",
         "status": "generated-production-candidate-v2"
       }

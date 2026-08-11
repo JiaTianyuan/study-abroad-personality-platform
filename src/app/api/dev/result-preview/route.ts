@@ -1,7 +1,6 @@
 import { NextResponse } from "next/server";
 
 import { NWGC_GOLD_RESULT } from "../../../../content/results/restricted/nwgc-gold-result";
-import { ASSET_PRODUCTION_V3_ENTRIES } from "../../../../content/results/restricted/asset-production-manifest-v3";
 import { isAvatarPresentation } from "../../../../domain/avatar-presentation";
 import { RESULT_DELIVERY_CONTRACT_VERSION } from "../../../../domain/result-delivery/contract";
 import type { DevelopmentPreviewResultPayload } from "../../../../domain/result-delivery/full-experience";
@@ -14,11 +13,11 @@ type PreviewRequest = Readonly<{
   resultSessionId?: unknown;
 }>;
 
-function publicAssetPath(repositoryPath: string): `/${string}` {
-  if (!repositoryPath.startsWith("public/")) {
-    throw new Error("Development preview asset is not browser-addressable.");
-  }
-  return `/${repositoryPath.slice("public/".length)}`;
+function previewAssetPath(
+  resultSessionId: string,
+  assetKind: "portrait" | "perler-preview",
+): `/${string}` {
+  return `/api/dev/result-preview/assets/${assetKind}?resultSessionId=${encodeURIComponent(resultSessionId)}`;
 }
 
 export async function POST(request: Request): Promise<NextResponse> {
@@ -52,19 +51,13 @@ export async function POST(request: Request): Promise<NextResponse> {
   if (!session || !isAvatarPresentation(session.avatarPresentation)) {
     return new NextResponse(null, { status: 404 });
   }
-  const assetEntry = ASSET_PRODUCTION_V3_ENTRIES.find(
-    ({ code, presentation }) =>
-      code === "NWGC" && presentation === session.avatarPresentation,
-  );
-  if (!assetEntry) return new NextResponse(null, { status: 404 });
-
   const portraitAsset = {
-    src: publicAssetPath(assetEntry.portrait.repo_path),
+    src: previewAssetPath(session.id, "portrait"),
     width: 960,
     height: 960,
   } as const;
   const perlerAsset = {
-    src: publicAssetPath(assetEntry.perler.clean_png_repo_path),
+    src: previewAssetPath(session.id, "perler-preview"),
     width: 640,
     height: 640,
   } as const;
