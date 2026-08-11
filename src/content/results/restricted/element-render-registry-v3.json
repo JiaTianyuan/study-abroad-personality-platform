@@ -1,0 +1,4416 @@
+{
+  "version": "roamtype-element-render-registry-v3",
+  "count": 315,
+  "elements": {
+    "alert_triangle": {
+      "id": "alert_triangle",
+      "label": "alert triangle",
+      "category": "safety",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "alternate_path": {
+      "id": "alternate_path",
+      "label": "alternate path",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "alternate_venue": {
+      "id": "alternate_venue",
+      "label": "alternate venue",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "anchor": {
+      "id": "anchor",
+      "label": "anchor",
+      "category": "safety",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "arrival_stamp": {
+      "id": "arrival_stamp",
+      "label": "arrival stamp",
+      "category": "travel",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "arrow_forward": {
+      "id": "arrow_forward",
+      "label": "arrow forward",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "arrow_turn": {
+      "id": "arrow_turn",
+      "label": "arrow turn",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "arrows": {
+      "id": "arrows",
+      "label": "arrows",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "automation_gear": {
+      "id": "automation_gear",
+      "label": "automation gear",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "backpack": {
+      "id": "backpack",
+      "label": "backpack",
+      "category": "travel",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "battery": {
+      "id": "battery",
+      "label": "battery",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "binoculars": {
+      "id": "binoculars",
+      "label": "binoculars",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "blanket": {
+      "id": "blanket",
+      "label": "blanket",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "boarding_pass": {
+      "id": "boarding_pass",
+      "label": "boarding pass",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "book": {
+      "id": "book",
+      "label": "book",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "bookmark": {
+      "id": "bookmark",
+      "label": "bookmark",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "bookmarks": {
+      "id": "bookmarks",
+      "label": "bookmarks",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "box": {
+      "id": "box",
+      "label": "box",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "breath_wave": {
+      "id": "breath_wave",
+      "label": "breath wave",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "broken_route": {
+      "id": "broken_route",
+      "label": "broken route",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "browser_tabs": {
+      "id": "browser_tabs",
+      "label": "browser tabs",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "brunch_plate": {
+      "id": "brunch_plate",
+      "label": "brunch plate",
+      "category": "food",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "bus_window": {
+      "id": "bus_window",
+      "label": "bus window",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "cable": {
+      "id": "cable",
+      "label": "cable",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "cafe_sign": {
+      "id": "cafe_sign",
+      "label": "cafe sign",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "calendar": {
+      "id": "calendar",
+      "label": "calendar",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "calendar_shift": {
+      "id": "calendar_shift",
+      "label": "calendar shift",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "calm_wave": {
+      "id": "calm_wave",
+      "label": "calm wave",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "camera": {
+      "id": "camera",
+      "label": "camera",
+      "category": "media",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "campus_map": {
+      "id": "campus_map",
+      "label": "campus map",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "cards_shuffle": {
+      "id": "cards_shuffle",
+      "label": "cards shuffle",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "chain_link": {
+      "id": "chain_link",
+      "label": "chain link",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "change_calendar": {
+      "id": "change_calendar",
+      "label": "change calendar",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "channel_switch": {
+      "id": "channel_switch",
+      "label": "channel switch",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "chat_archive": {
+      "id": "chat_archive",
+      "label": "chat archive",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "chat_bubble": {
+      "id": "chat_bubble",
+      "label": "chat bubble",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "chat_nodes": {
+      "id": "chat_nodes",
+      "label": "chat nodes",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "chat_thread": {
+      "id": "chat_thread",
+      "label": "chat thread",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "chat_threads": {
+      "id": "chat_threads",
+      "label": "chat threads",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "chat_topics": {
+      "id": "chat_topics",
+      "label": "chat topics",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "checklist": {
+      "id": "checklist",
+      "label": "checklist",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "checkmark": {
+      "id": "checkmark",
+      "label": "checkmark",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "city_lights": {
+      "id": "city_lights",
+      "label": "city lights",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "clipboard": {
+      "id": "clipboard",
+      "label": "clipboard",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "clock": {
+      "id": "clock",
+      "label": "clock",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "cloud": {
+      "id": "cloud",
+      "label": "cloud",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "coffee_cup": {
+      "id": "coffee_cup",
+      "label": "coffee cup",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "coffee_pair": {
+      "id": "coffee_pair",
+      "label": "coffee pair",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "color_swatches": {
+      "id": "color_swatches",
+      "label": "color swatches",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "compass": {
+      "id": "compass",
+      "label": "compass",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "confetti": {
+      "id": "confetti",
+      "label": "confetti",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "connector_lines": {
+      "id": "connector_lines",
+      "label": "connector lines",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "controller": {
+      "id": "controller",
+      "label": "controller",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "conversation_cards": {
+      "id": "conversation_cards",
+      "label": "conversation cards",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "corner_chair": {
+      "id": "corner_chair",
+      "label": "corner chair",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "couch": {
+      "id": "couch",
+      "label": "couch",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "crate": {
+      "id": "crate",
+      "label": "crate",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "crowd": {
+      "id": "crowd",
+      "label": "crowd",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "cushion": {
+      "id": "cushion",
+      "label": "cushion",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "deadline_clock": {
+      "id": "deadline_clock",
+      "label": "deadline clock",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "decoder_ring": {
+      "id": "decoder_ring",
+      "label": "decoder ring",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "detour_sign": {
+      "id": "detour_sign",
+      "label": "detour sign",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "dice": {
+      "id": "dice",
+      "label": "dice",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "dim_star": {
+      "id": "dim_star",
+      "label": "dim star",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "dinner_table": {
+      "id": "dinner_table",
+      "label": "dinner table",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "dual_task": {
+      "id": "dual_task",
+      "label": "dual task",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "ear": {
+      "id": "ear",
+      "label": "ear",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "earbuds": {
+      "id": "earbuds",
+      "label": "earbuds",
+      "category": "media",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "edit_pencil": {
+      "id": "edit_pencil",
+      "label": "edit pencil",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "entrance_door": {
+      "id": "entrance_door",
+      "label": "entrance door",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "exclamation": {
+      "id": "exclamation",
+      "label": "exclamation",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "exit_sign": {
+      "id": "exit_sign",
+      "label": "exit sign",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "eye": {
+      "id": "eye",
+      "label": "eye",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "face_signals": {
+      "id": "face_signals",
+      "label": "face signals",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "first_aid": {
+      "id": "first_aid",
+      "label": "first aid",
+      "category": "safety",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "flexible_arrow": {
+      "id": "flexible_arrow",
+      "label": "flexible arrow",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "floor_map": {
+      "id": "floor_map",
+      "label": "floor map",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "flowchart": {
+      "id": "flowchart",
+      "label": "flowchart",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "folder": {
+      "id": "folder",
+      "label": "folder",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "food_stalls": {
+      "id": "food_stalls",
+      "label": "food stalls",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "fork_spoon": {
+      "id": "fork_spoon",
+      "label": "fork spoon",
+      "category": "food",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "friend_icon": {
+      "id": "friend_icon",
+      "label": "friend icon",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "friends_circle": {
+      "id": "friends_circle",
+      "label": "friends circle",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "gallery": {
+      "id": "gallery",
+      "label": "gallery",
+      "category": "media",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "gear": {
+      "id": "gear",
+      "label": "gear",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "gloves": {
+      "id": "gloves",
+      "label": "gloves",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "group_chat": {
+      "id": "group_chat",
+      "label": "group chat",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "group_circle": {
+      "id": "group_circle",
+      "label": "group circle",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "group_edge": {
+      "id": "group_edge",
+      "label": "group edge",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "group_invite": {
+      "id": "group_invite",
+      "label": "group invite",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "group_nodes": {
+      "id": "group_nodes",
+      "label": "group nodes",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "group_types": {
+      "id": "group_types",
+      "label": "group types",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "hand_heart": {
+      "id": "hand_heart",
+      "label": "hand heart",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "handshake": {
+      "id": "handshake",
+      "label": "handshake",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "headphone_splitter": {
+      "id": "headphone_splitter",
+      "label": "headphone splitter",
+      "category": "media",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "headphones": {
+      "id": "headphones",
+      "label": "headphones",
+      "category": "media",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "heart": {
+      "id": "heart",
+      "label": "heart",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "heart_chat": {
+      "id": "heart_chat",
+      "label": "heart chat",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "heart_note": {
+      "id": "heart_note",
+      "label": "heart note",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "helping_hand": {
+      "id": "helping_hand",
+      "label": "helping hand",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "highlighted_note": {
+      "id": "highlighted_note",
+      "label": "highlighted note",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "improv_cards": {
+      "id": "improv_cards",
+      "label": "improv cards",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "invite_link": {
+      "id": "invite_link",
+      "label": "invite link",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "itinerary": {
+      "id": "itinerary",
+      "label": "itinerary",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "itinerary_sheet": {
+      "id": "itinerary_sheet",
+      "label": "itinerary sheet",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "key": {
+      "id": "key",
+      "label": "key",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "keyboard_key": {
+      "id": "keyboard_key",
+      "label": "keyboard key",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "keycard": {
+      "id": "keycard",
+      "label": "keycard",
+      "category": "travel",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "lamp": {
+      "id": "lamp",
+      "label": "lamp",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "last_minute_clock": {
+      "id": "last_minute_clock",
+      "label": "last minute clock",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "lightning": {
+      "id": "lightning",
+      "label": "lightning",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "location_pin": {
+      "id": "location_pin",
+      "label": "location pin",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "long_route": {
+      "id": "long_route",
+      "label": "long route",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "loose_calendar": {
+      "id": "loose_calendar",
+      "label": "loose calendar",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "loose_clock": {
+      "id": "loose_clock",
+      "label": "loose clock",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "low_flame": {
+      "id": "low_flame",
+      "label": "low flame",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "low_volume": {
+      "id": "low_volume",
+      "label": "low volume",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "magnifier": {
+      "id": "magnifier",
+      "label": "magnifier",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "map_pins": {
+      "id": "map_pins",
+      "label": "map pins",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "map_sheet": {
+      "id": "map_sheet",
+      "label": "map sheet",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "marathon_shoe": {
+      "id": "marathon_shoe",
+      "label": "marathon shoe",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "masks": {
+      "id": "masks",
+      "label": "masks",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "medal": {
+      "id": "medal",
+      "label": "medal",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "megaphone": {
+      "id": "megaphone",
+      "label": "megaphone",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "message_bubble": {
+      "id": "message_bubble",
+      "label": "message bubble",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "metronome": {
+      "id": "metronome",
+      "label": "metronome",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "microphone": {
+      "id": "microphone",
+      "label": "microphone",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "minimal_group": {
+      "id": "minimal_group",
+      "label": "minimal group",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "mirror": {
+      "id": "mirror",
+      "label": "mirror",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "moon": {
+      "id": "moon",
+      "label": "moon",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "moving_pin": {
+      "id": "moving_pin",
+      "label": "moving pin",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "mug": {
+      "id": "mug",
+      "label": "mug",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "multiple_chat": {
+      "id": "multiple_chat",
+      "label": "multiple chat",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "music_note": {
+      "id": "music_note",
+      "label": "music note",
+      "category": "media",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "music_wave": {
+      "id": "music_wave",
+      "label": "music wave",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "mute_icon": {
+      "id": "mute_icon",
+      "label": "mute icon",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "muted_bell": {
+      "id": "muted_bell",
+      "label": "muted bell",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "name_badge": {
+      "id": "name_badge",
+      "label": "name badge",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "note_card": {
+      "id": "note_card",
+      "label": "note card",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "notebook": {
+      "id": "notebook",
+      "label": "notebook",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "notification": {
+      "id": "notification",
+      "label": "notification",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "one_message": {
+      "id": "one_message",
+      "label": "one message",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "open_calendar": {
+      "id": "open_calendar",
+      "label": "open calendar",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "open_clock": {
+      "id": "open_clock",
+      "label": "open clock",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "open_door": {
+      "id": "open_door",
+      "label": "open door",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "open_hand": {
+      "id": "open_hand",
+      "label": "open hand",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "open_palms": {
+      "id": "open_palms",
+      "label": "open palms",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "open_slot": {
+      "id": "open_slot",
+      "label": "open slot",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "options_board": {
+      "id": "options_board",
+      "label": "options board",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "paperclip": {
+      "id": "paperclip",
+      "label": "paperclip",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "park_bench": {
+      "id": "park_bench",
+      "label": "park bench",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "park_tree": {
+      "id": "park_tree",
+      "label": "park tree",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "party_hat": {
+      "id": "party_hat",
+      "label": "party hat",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "party_pin": {
+      "id": "party_pin",
+      "label": "party pin",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "party_spark": {
+      "id": "party_spark",
+      "label": "party spark",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "path_dots": {
+      "id": "path_dots",
+      "label": "path dots",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "pause_button": {
+      "id": "pause_button",
+      "label": "pause button",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "people_faces": {
+      "id": "people_faces",
+      "label": "people faces",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "people_map": {
+      "id": "people_map",
+      "label": "people map",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "people_nodes": {
+      "id": "people_nodes",
+      "label": "people nodes",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "phone": {
+      "id": "phone",
+      "label": "phone",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "phone_camera": {
+      "id": "phone_camera",
+      "label": "phone camera",
+      "category": "media",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "picnic_blanket": {
+      "id": "picnic_blanket",
+      "label": "picnic blanket",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "plan_b_card": {
+      "id": "plan_b_card",
+      "label": "plan b card",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "plan_b_map": {
+      "id": "plan_b_map",
+      "label": "plan b map",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "plant": {
+      "id": "plant",
+      "label": "plant",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "plate": {
+      "id": "plate",
+      "label": "plate",
+      "category": "food",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "play_button": {
+      "id": "play_button",
+      "label": "play button",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "plot_twist_arrow": {
+      "id": "plot_twist_arrow",
+      "label": "plot twist arrow",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "plus_one_ticket": {
+      "id": "plus_one_ticket",
+      "label": "plus one ticket",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "pointing_hand": {
+      "id": "pointing_hand",
+      "label": "pointing hand",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "poll_chart": {
+      "id": "poll_chart",
+      "label": "poll chart",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "pop_notification": {
+      "id": "pop_notification",
+      "label": "pop notification",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "puzzle_piece": {
+      "id": "puzzle_piece",
+      "label": "puzzle piece",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "qr_card": {
+      "id": "qr_card",
+      "label": "qr card",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "quick_note": {
+      "id": "quick_note",
+      "label": "quick note",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "quiet_arrow": {
+      "id": "quiet_arrow",
+      "label": "quiet arrow",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "quiet_bubble": {
+      "id": "quiet_bubble",
+      "label": "quiet bubble",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "radar": {
+      "id": "radar",
+      "label": "radar",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "radio": {
+      "id": "radio",
+      "label": "radio",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "rain_check": {
+      "id": "rain_check",
+      "label": "rain check",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "raised_hand": {
+      "id": "raised_hand",
+      "label": "raised hand",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "rating_stars": {
+      "id": "rating_stars",
+      "label": "rating stars",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "reaction_icons": {
+      "id": "reaction_icons",
+      "label": "reaction icons",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "refresh_arrows": {
+      "id": "refresh_arrows",
+      "label": "refresh arrows",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "refresh_button": {
+      "id": "refresh_button",
+      "label": "refresh button",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "relaxed_group": {
+      "id": "relaxed_group",
+      "label": "relaxed group",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "reroute_arrows": {
+      "id": "reroute_arrows",
+      "label": "reroute arrows",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "reschedule_clock": {
+      "id": "reschedule_clock",
+      "label": "reschedule clock",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "reset_button": {
+      "id": "reset_button",
+      "label": "reset button",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "room_radar": {
+      "id": "room_radar",
+      "label": "room radar",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "route_arrow": {
+      "id": "route_arrow",
+      "label": "route arrow",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "route_compare": {
+      "id": "route_compare",
+      "label": "route compare",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "route_dots": {
+      "id": "route_dots",
+      "label": "route dots",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "route_line": {
+      "id": "route_line",
+      "label": "route line",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "route_shift": {
+      "id": "route_shift",
+      "label": "route shift",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "route_turn": {
+      "id": "route_turn",
+      "label": "route turn",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "running_arrow": {
+      "id": "running_arrow",
+      "label": "running arrow",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "running_shoe": {
+      "id": "running_shoe",
+      "label": "running shoe",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "safety_net": {
+      "id": "safety_net",
+      "label": "safety net",
+      "category": "safety",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "satellite": {
+      "id": "satellite",
+      "label": "satellite",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "save_folder": {
+      "id": "save_folder",
+      "label": "save folder",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "scarf": {
+      "id": "scarf",
+      "label": "scarf",
+      "category": "travel",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "screenshot_frame": {
+      "id": "screenshot_frame",
+      "label": "screenshot frame",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "scroll": {
+      "id": "scroll",
+      "label": "scroll",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "search_icon": {
+      "id": "search_icon",
+      "label": "search icon",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "share_arrow": {
+      "id": "share_arrow",
+      "label": "share arrow",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "shared_doc": {
+      "id": "shared_doc",
+      "label": "shared doc",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "shield": {
+      "id": "shield",
+      "label": "shield",
+      "category": "safety",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "shortcut_key": {
+      "id": "shortcut_key",
+      "label": "shortcut key",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "shortcut_path": {
+      "id": "shortcut_path",
+      "label": "shortcut path",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "shuffle_arrow": {
+      "id": "shuffle_arrow",
+      "label": "shuffle arrow",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "shuffle_arrows": {
+      "id": "shuffle_arrows",
+      "label": "shuffle arrows",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "side_path": {
+      "id": "side_path",
+      "label": "side path",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "side_seat": {
+      "id": "side_seat",
+      "label": "side seat",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "signal_lines": {
+      "id": "signal_lines",
+      "label": "signal lines",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "simple_pin": {
+      "id": "simple_pin",
+      "label": "simple pin",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "simple_route": {
+      "id": "simple_route",
+      "label": "simple route",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "simple_tool": {
+      "id": "simple_tool",
+      "label": "simple tool",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "slow_fire": {
+      "id": "slow_fire",
+      "label": "slow fire",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "slow_flame": {
+      "id": "slow_flame",
+      "label": "slow flame",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "slow_wave": {
+      "id": "slow_wave",
+      "label": "slow wave",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "small_bell": {
+      "id": "small_bell",
+      "label": "small bell",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "small_book": {
+      "id": "small_book",
+      "label": "small book",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "small_chat": {
+      "id": "small_chat",
+      "label": "small chat",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "small_lamp": {
+      "id": "small_lamp",
+      "label": "small lamp",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "small_mic": {
+      "id": "small_mic",
+      "label": "small mic",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "small_note": {
+      "id": "small_note",
+      "label": "small note",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "small_spark": {
+      "id": "small_spark",
+      "label": "small spark",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "smile_icon": {
+      "id": "smile_icon",
+      "label": "smile icon",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "smile_note": {
+      "id": "smile_note",
+      "label": "smile note",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "smile_sticky": {
+      "id": "smile_sticky",
+      "label": "smile sticky",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "snack": {
+      "id": "snack",
+      "label": "snack",
+      "category": "food",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "sneaker": {
+      "id": "sneaker",
+      "label": "sneaker",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "soft_anchor": {
+      "id": "soft_anchor",
+      "label": "soft anchor",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "soft_arrows": {
+      "id": "soft_arrows",
+      "label": "soft arrows",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "soft_bell": {
+      "id": "soft_bell",
+      "label": "soft bell",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "soft_clock": {
+      "id": "soft_clock",
+      "label": "soft clock",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "soft_cloud": {
+      "id": "soft_cloud",
+      "label": "soft cloud",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "soft_landing": {
+      "id": "soft_landing",
+      "label": "soft landing",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "soft_pin": {
+      "id": "soft_pin",
+      "label": "soft pin",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "soft_smile": {
+      "id": "soft_smile",
+      "label": "soft smile",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "soft_spark": {
+      "id": "soft_spark",
+      "label": "soft spark",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "soft_star": {
+      "id": "soft_star",
+      "label": "soft star",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "soft_sun": {
+      "id": "soft_sun",
+      "label": "soft sun",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "sound_wave": {
+      "id": "sound_wave",
+      "label": "sound wave",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "spare_cable": {
+      "id": "spare_cable",
+      "label": "spare cable",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "spark": {
+      "id": "spark",
+      "label": "spark",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "spark_plug": {
+      "id": "spark_plug",
+      "label": "spark plug",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "sparkle": {
+      "id": "sparkle",
+      "label": "sparkle",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "speech_bubble": {
+      "id": "speech_bubble",
+      "label": "speech bubble",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "speech_snippet": {
+      "id": "speech_snippet",
+      "label": "speech snippet",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "speech_wave": {
+      "id": "speech_wave",
+      "label": "speech wave",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "spotlight": {
+      "id": "spotlight",
+      "label": "spotlight",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "spreadsheet": {
+      "id": "spreadsheet",
+      "label": "spreadsheet",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "sprint_timer": {
+      "id": "sprint_timer",
+      "label": "sprint timer",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "squiggle": {
+      "id": "squiggle",
+      "label": "squiggle",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "stacked_stones": {
+      "id": "stacked_stones",
+      "label": "stacked stones",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "stage_curtain": {
+      "id": "stage_curtain",
+      "label": "stage curtain",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "star": {
+      "id": "star",
+      "label": "star",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "starburst": {
+      "id": "starburst",
+      "label": "starburst",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "sticky_note": {
+      "id": "sticky_note",
+      "label": "sticky note",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "storm_cloud": {
+      "id": "storm_cloud",
+      "label": "storm cloud",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "suitcase": {
+      "id": "suitcase",
+      "label": "suitcase",
+      "category": "travel",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "sun": {
+      "id": "sun",
+      "label": "sun",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "sunrise": {
+      "id": "sunrise",
+      "label": "sunrise",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "surfboard": {
+      "id": "surfboard",
+      "label": "surfboard",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "surprise_box": {
+      "id": "surprise_box",
+      "label": "surprise box",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "swap_arrow": {
+      "id": "swap_arrow",
+      "label": "swap arrow",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "swap_arrows": {
+      "id": "swap_arrows",
+      "label": "swap arrows",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "switch_arrows": {
+      "id": "switch_arrows",
+      "label": "switch arrows",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "switch_toggle": {
+      "id": "switch_toggle",
+      "label": "switch toggle",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "tab_stack": {
+      "id": "tab_stack",
+      "label": "tab stack",
+      "category": "study",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "tap_to_join": {
+      "id": "tap_to_join",
+      "label": "tap to join",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "tape_roll": {
+      "id": "tape_roll",
+      "label": "tape roll",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "task_board": {
+      "id": "task_board",
+      "label": "task board",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "tasting_spoon": {
+      "id": "tasting_spoon",
+      "label": "tasting spoon",
+      "category": "food",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "tea_cup": {
+      "id": "tea_cup",
+      "label": "tea cup",
+      "category": "calm",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "three_dots": {
+      "id": "three_dots",
+      "label": "three dots",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "ticket": {
+      "id": "ticket",
+      "label": "ticket",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "timeline": {
+      "id": "timeline",
+      "label": "timeline",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "timer": {
+      "id": "timer",
+      "label": "timer",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "timing_clock": {
+      "id": "timing_clock",
+      "label": "timing clock",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "tiny_lightning": {
+      "id": "tiny_lightning",
+      "label": "tiny lightning",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "tiny_spark": {
+      "id": "tiny_spark",
+      "label": "tiny spark",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "tool": {
+      "id": "tool",
+      "label": "tool",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "toolbox": {
+      "id": "toolbox",
+      "label": "toolbox",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "toolkit": {
+      "id": "toolkit",
+      "label": "toolkit",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "topic_cards": {
+      "id": "topic_cards",
+      "label": "topic cards",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "topic_tag": {
+      "id": "topic_tag",
+      "label": "topic tag",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "trail_map": {
+      "id": "trail_map",
+      "label": "trail map",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "travel_bag": {
+      "id": "travel_bag",
+      "label": "travel bag",
+      "category": "travel",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "two_cups": {
+      "id": "two_cups",
+      "label": "two cups",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "two_people": {
+      "id": "two_people",
+      "label": "two people",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "two_seats": {
+      "id": "two_seats",
+      "label": "two seats",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "umbrella": {
+      "id": "umbrella",
+      "label": "umbrella",
+      "category": "travel",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "venue_pin": {
+      "id": "venue_pin",
+      "label": "venue pin",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "vote_box": {
+      "id": "vote_box",
+      "label": "vote box",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "walkie_talkie": {
+      "id": "walkie_talkie",
+      "label": "walkie talkie",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "walking_shoe": {
+      "id": "walking_shoe",
+      "label": "walking shoe",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "warm_cup": {
+      "id": "warm_cup",
+      "label": "warm cup",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "warm_light": {
+      "id": "warm_light",
+      "label": "warm light",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "warmup_meter": {
+      "id": "warmup_meter",
+      "label": "warmup meter",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "water_bottle": {
+      "id": "water_bottle",
+      "label": "water bottle",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "wave": {
+      "id": "wave",
+      "label": "wave",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "wave_line": {
+      "id": "wave_line",
+      "label": "wave line",
+      "category": "communication",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "waving_hand": {
+      "id": "waving_hand",
+      "label": "waving hand",
+      "category": "social",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "waypoint": {
+      "id": "waypoint",
+      "label": "waypoint",
+      "category": "navigation",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "weekend_calendar": {
+      "id": "weekend_calendar",
+      "label": "weekend calendar",
+      "category": "planning",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "whisper_bubble": {
+      "id": "whisper_bubble",
+      "label": "whisper bubble",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "wifi": {
+      "id": "wifi",
+      "label": "wifi",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "window": {
+      "id": "window",
+      "label": "window",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "wink_star": {
+      "id": "wink_star",
+      "label": "wink star",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "wrench": {
+      "id": "wrench",
+      "label": "wrench",
+      "category": "action",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    },
+    "wristwatch": {
+      "id": "wristwatch",
+      "label": "wristwatch",
+      "category": "general",
+      "renderRule": "Render as one compact recognizable pixel pictogram with a clear outer silhouette, 3-6 MARD colors, 1-2 logical-pixel outline, no text, no letters/numbers, and enough negative space to remain readable. Preserve the exact semantic meaning of this identifier.",
+      "portraitMaxBox": [
+        20,
+        20
+      ],
+      "perlerMaxBox": [
+        14,
+        14
+      ]
+    }
+  }
+}

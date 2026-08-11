@@ -1,0 +1,6070 @@
+{
+  "version": "roamtype-square-portrait-v3",
+  "status": "human-approved-design-contract",
+  "supersedes": "roamtype-square-portrait-v2",
+  "designIntent": {
+    "summary": "Higher-resolution minimalist square pixel portrait: one large detached head in the exact center, eight detached personality-specific symbols around it, no visible 3x3 grid.",
+    "primaryFailuresToFix": [
+      "48x48 master art was too coarse",
+      "icons were too crude",
+      "symbols visually touched or merged into the head",
+      "the composition felt like a rough generator rather than polished collectible pixel art"
+    ],
+    "mustFeel": [
+      "minimal",
+      "clean",
+      "collectible",
+      "personality-specific",
+      "higher-detail pixel art",
+      "balanced negative space",
+      "readable at thumbnail size"
+    ]
+  },
+  "palette": {
+    "H13": "#F5ECD2",
+    "H7": "#000000",
+    "H1": "#FDFBFF",
+    "H5": "#48464E",
+    "H9": "#EDEDED",
+    "G1": "#FFE2CE",
+    "G2": "#FFC4AA",
+    "G3": "#F4C3A5",
+    "G4": "#E1B383",
+    "G7": "#9D5B3E",
+    "G8": "#753832",
+    "G9": "#E6B483",
+    "G12": "#FFC890",
+    "G13": "#B7714A",
+    "G17": "#78524B",
+    "G18": "#FFE4CC",
+    "G19": "#E07935",
+    "G20": "#A94023",
+    "A8": "#FFDA45",
+    "A10": "#F77C31",
+    "A14": "#FD543D",
+    "A18": "#FEBE7D",
+    "A23": "#E6C9B7",
+    "B8": "#1C9C4F",
+    "B11": "#5D722A",
+    "B12": "#166F41",
+    "B19": "#24B88C",
+    "B25": "#4E846D",
+    "C7": "#3677D2",
+    "C12": "#1C334D",
+    "C19": "#1887A2",
+    "C28": "#BBCFED",
+    "D7": "#8854B3",
+    "D9": "#D5B9F8",
+    "D10": "#361851",
+    "E1": "#FDD3CC",
+    "E4": "#E8649E",
+    "E12": "#F78FC3",
+    "F2": "#FC3D46",
+    "F11": "#5A2121",
+    "F13": "#F35744",
+    "M2": "#8AA386",
+    "M3": "#697D80",
+    "M4": "#E3D2BC",
+    "M6": "#B0A782",
+    "M11": "#9F7594",
+    "M15": "#757D78"
+  },
+  "beadSystem": {
+    "brand": "MARD",
+    "palette": "221",
+    "beadSize": "5mm midi",
+    "backgroundCode": "H13",
+    "backgroundHex": "#F5ECD2",
+    "procurementRule": "MARD code is the source of truth. HEX is only a screen approximation."
+  },
+  "sceneGraphContract": {
+    "masterPortraitGrid": {
+      "width": 96,
+      "height": 96
+    },
+    "perlerGrid": {
+      "width": 64,
+      "height": 64
+    },
+    "sameSemanticScene": true,
+    "portraitAndPerlerRule": "Both outputs must be rendered from the same semantic scene graph. The 64x64 bead pattern is NOT a naive image resize of the 96x96 portrait. Re-rasterize the same head and eight symbols at bead resolution so shapes remain recognizable.",
+    "conceptualLayout": "3x3 only as placement logic; NO internal grid lines in portrait art",
+    "outerBorder": {
+      "portrait": "optional 1px dark-neutral frame only if it improves cohesion; never draw internal cell borders",
+      "perler": "no decorative border required; the full 64x64 matrix itself is the square panel"
+    },
+    "background": {
+      "portrait": "All negative space is flat H13. No gradients, texture, transparency, shadows, or paper grain.",
+      "perler": "Every unused bead cell is H13. No transparent/empty bead cells."
+    },
+    "centerHead": {
+      "portraitBox": [
+        30,
+        30,
+        66,
+        66
+      ],
+      "portraitTargetSize": [
+        32,
+        36
+      ],
+      "portraitForbiddenHalo": [
+        27,
+        27,
+        69,
+        69
+      ],
+      "perlerBox": [
+        20,
+        20,
+        44,
+        44
+      ],
+      "perlerTargetSize": [
+        21,
+        24
+      ],
+      "perlerForbiddenHalo": [
+        18,
+        18,
+        46,
+        46
+      ],
+      "mustBeLargestObject": true,
+      "headOnly": true,
+      "noNeckOrTorsoUnlessNeededForSilhouette": true
+    },
+    "portraitSlots": [
+      {
+        "slot": "NW",
+        "box": [
+          5,
+          5,
+          25,
+          25
+        ]
+      },
+      {
+        "slot": "N",
+        "box": [
+          38,
+          5,
+          58,
+          25
+        ]
+      },
+      {
+        "slot": "NE",
+        "box": [
+          71,
+          5,
+          91,
+          25
+        ]
+      },
+      {
+        "slot": "W",
+        "box": [
+          5,
+          38,
+          25,
+          58
+        ]
+      },
+      {
+        "slot": "E",
+        "box": [
+          71,
+          38,
+          91,
+          58
+        ]
+      },
+      {
+        "slot": "SW",
+        "box": [
+          5,
+          71,
+          25,
+          91
+        ]
+      },
+      {
+        "slot": "S",
+        "box": [
+          38,
+          71,
+          58,
+          91
+        ]
+      },
+      {
+        "slot": "SE",
+        "box": [
+          71,
+          71,
+          91,
+          91
+        ]
+      }
+    ],
+    "perlerSlots": [
+      {
+        "slot": "NW",
+        "box": [
+          3,
+          3,
+          17,
+          17
+        ]
+      },
+      {
+        "slot": "N",
+        "box": [
+          25,
+          3,
+          39,
+          17
+        ]
+      },
+      {
+        "slot": "NE",
+        "box": [
+          47,
+          3,
+          61,
+          17
+        ]
+      },
+      {
+        "slot": "W",
+        "box": [
+          3,
+          25,
+          17,
+          39
+        ]
+      },
+      {
+        "slot": "E",
+        "box": [
+          47,
+          25,
+          61,
+          39
+        ]
+      },
+      {
+        "slot": "SW",
+        "box": [
+          3,
+          47,
+          17,
+          61
+        ]
+      },
+      {
+        "slot": "S",
+        "box": [
+          25,
+          47,
+          39,
+          61
+        ]
+      },
+      {
+        "slot": "SE",
+        "box": [
+          47,
+          47,
+          61,
+          61
+        ]
+      }
+    ],
+    "separationRules": {
+      "portraitMinimumBackgroundGapPx": 4,
+      "perlerMinimumBackgroundGapBeads": 2,
+      "symbolsMayNeverEnterHeadForbiddenHalo": true,
+      "symbolsMayNeverTouchHeadPixels": true,
+      "symbolsMayNeverTouchEachOther": true,
+      "ifAComplexSymbolDoesNotFit": "simplify the symbol internally; never enlarge it into the head halo"
+    }
+  },
+  "portraitQualityContract": {
+    "pixelArtOnly": true,
+    "antiAliasing": false,
+    "nearestNeighborUpscaleOnly": true,
+    "renderedPreviewSize": [
+      960,
+      960
+    ],
+    "headDetail": {
+      "minimumDistinctColorRoles": 6,
+      "recommendedColorRoles": [
+        "outline",
+        "skin_base",
+        "skin_shadow",
+        "skin_highlight",
+        "hair_base",
+        "hair_shadow",
+        "hair_highlight",
+        "eye_dark",
+        "eye_light",
+        "mouth",
+        "accent"
+      ],
+      "requiredReadableFeatures": [
+        "two eyes with shape variation",
+        "eyebrows",
+        "nose cue",
+        "mouth/expression",
+        "hair silhouette",
+        "skin tone",
+        "at least one of accessory/makeup/freckles/headwear when specified"
+      ],
+      "expressionMustBeVisible": true,
+      "avoidUniversalFaceTemplate": true,
+      "headSilhouetteVariation": [
+        "hair mass",
+        "fringe",
+        "bun/ponytail/braids",
+        "headwear",
+        "glasses",
+        "ear accessories",
+        "face width/shape"
+      ]
+    },
+    "symbolDetail": {
+      "portraitTypicalSize": [
+        14,
+        19
+      ],
+      "perlerTypicalSize": [
+        9,
+        13
+      ],
+      "outlineThicknessPortraitPx": [
+        1,
+        2
+      ],
+      "outlineThicknessPerlerBeads": 1,
+      "minimumReadableColorRoles": 3,
+      "noTextInsideSymbols": true,
+      "noTinyLettersOrNumbers": true,
+      "useIconSilhouetteOverMicroDetail": true,
+      "symbolsShouldLookHandPixelledNotLikeRasterizedSVG": true
+    },
+    "composition": {
+      "headVisualWeight": "35-45%",
+      "eightSymbolsCombinedVisualWeight": "55-65%",
+      "negativeSpace": "clearly visible between every object",
+      "symmetry": "balanced, but not forced mirror symmetry",
+      "avoid": [
+        "dense infographic look",
+        "objects touching",
+        "oversized symbols",
+        "same icon silhouette reused for different semantics",
+        "thick black blocks",
+        "muddy colors",
+        "micro-text"
+      ]
+    }
+  },
+  "perlerQualityContract": {
+    "grid": [
+      64,
+      64
+    ],
+    "totalCells": 4096,
+    "physicalSizeAt5mm": "approximately 32 cm × 32 cm",
+    "fullSquarePattern": true,
+    "backgroundFill": "H13 for all negative space",
+    "outputsPerAsset": [
+      "clean bead-preview PNG without labels",
+      "gridded printable pattern PNG",
+      "JSON with exact 64x64 MARD matrix",
+      "color legend and counts",
+      "total bead count",
+      "background bead count",
+      "non-background bead count"
+    ],
+    "legendFields": [
+      "mardCode",
+      "hex",
+      "beadCount"
+    ],
+    "matrixRule": "Every one of 4096 cells must be one approved MARD code."
+  },
+  "headVariationPools": {
+    "masculineHair": [
+      "short_taper",
+      "soft_crop",
+      "messy_fringe",
+      "side_part",
+      "curly_top",
+      "buzz_fade",
+      "wavy_medium",
+      "undercut",
+      "shaggy",
+      "slick_back",
+      "textured_crop",
+      "middle_part"
+    ],
+    "feminineHair": [
+      "high_bun",
+      "short_bob",
+      "soft_waves",
+      "low_ponytail",
+      "curly_bob",
+      "pixie",
+      "half_up",
+      "long_straight",
+      "messy_bun",
+      "braided_side",
+      "shoulder_wave",
+      "double_bun"
+    ],
+    "accessories": [
+      "none",
+      "round_glasses",
+      "square_glasses",
+      "gold_hoops",
+      "silver_studs",
+      "earbuds",
+      "headphones",
+      "hairclip",
+      "thin_headband",
+      "tiny_chain",
+      "single_ear_cuff",
+      "freckles",
+      "nose_stud",
+      "bandaid_cheek",
+      "star_clip",
+      "clear_frames"
+    ],
+    "makeup": [
+      "none",
+      "soft_blush",
+      "eyeliner",
+      "soft_lip",
+      "freckles",
+      "under_eye_dot",
+      "peach_blush",
+      "graphic_liner"
+    ],
+    "eyeStyles": [
+      "round",
+      "almond",
+      "focused",
+      "soft",
+      "bright",
+      "sleepy",
+      "wide",
+      "side_glance",
+      "smiling"
+    ],
+    "faceShapes": [
+      "round",
+      "soft_oval",
+      "oval",
+      "soft_square",
+      "heart",
+      "angular_soft"
+    ],
+    "browStyles": [
+      "straight",
+      "soft_arch",
+      "high_arch",
+      "thick",
+      "short",
+      "relaxed"
+    ],
+    "noseStyles": [
+      "dot",
+      "short_bridge",
+      "soft_angle",
+      "tiny_triangle",
+      "two_pixel"
+    ],
+    "cheekDetails": [
+      "none",
+      "soft_blush",
+      "freckles",
+      "beauty_mark",
+      "under_eye_dot"
+    ],
+    "headwear": [
+      "none",
+      "beanie",
+      "cap",
+      "bucket_hat",
+      "thin_headband",
+      "hair_scarf"
+    ]
+  },
+  "types": [
+    {
+      "code": "NWGC",
+      "zhName": "人形留学项目经理",
+      "enName": "The Groupchat General",
+      "head": {
+        "skinMard": "G2",
+        "expression": "confident_smile",
+        "eyeStyle": "smiling",
+        "headAngle": "front",
+        "mood": [
+          "focused",
+          "organized",
+          "social",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "buzz_fade",
+          "hairColorMard": "F11",
+          "accessory": "hairclip",
+          "makeup": "none",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "shoulder_wave",
+          "hairColorMard": "G17",
+          "accessory": "hairclip",
+          "makeup": "soft_lip",
+          "headwear": "thin_headband"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "group_chat",
+        "checklist",
+        "calendar",
+        "campus_map",
+        "wifi",
+        "keycard",
+        "itinerary",
+        "plan_b_card"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "C12",
+        "M3",
+        "A8",
+        "A18",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NWGR",
+      "zhName": "Plan B总指挥",
+      "enName": "The Backup Plan Dealer",
+      "head": {
+        "skinMard": "G4",
+        "expression": "side_grin",
+        "eyeStyle": "focused",
+        "headAngle": "slight_side",
+        "mood": [
+          "focused",
+          "organized",
+          "social",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "textured_crop",
+          "hairColorMard": "H7",
+          "accessory": "star_clip",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "messy_bun",
+          "hairColorMard": "G8",
+          "accessory": "square_glasses",
+          "makeup": "under_eye_dot",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "detour_sign",
+        "plan_b_map",
+        "alternate_venue",
+        "alert_triangle",
+        "clipboard",
+        "megaphone",
+        "location_pin",
+        "refresh_arrows"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "C12",
+        "M3",
+        "A8",
+        "A18",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NWGU",
+      "zhName": "行程表压舱石",
+      "enName": "The Itinerary Anchor",
+      "head": {
+        "skinMard": "G3",
+        "expression": "warm_smile",
+        "eyeStyle": "sleepy",
+        "headAngle": "slight_down",
+        "mood": [
+          "focused",
+          "organized",
+          "social",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "side_part",
+          "hairColorMard": "G8",
+          "accessory": "earbuds",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "half_up",
+          "hairColorMard": "H7",
+          "accessory": "bandaid_cheek",
+          "makeup": "soft_lip",
+          "headwear": "none"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "itinerary_sheet",
+        "calendar",
+        "clock",
+        "boarding_pass",
+        "suitcase",
+        "anchor",
+        "notebook",
+        "route_line"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "C12",
+        "M3",
+        "A8",
+        "A18",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NWKC",
+      "zhName": "破冰环节课代表",
+      "enName": "The Icebreaker-in-Chief",
+      "head": {
+        "skinMard": "G18",
+        "expression": "bright_grin",
+        "eyeStyle": "soft",
+        "headAngle": "front",
+        "mood": [
+          "focused",
+          "organized",
+          "spark",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "short_taper",
+          "hairColorMard": "G17",
+          "accessory": "nose_stud",
+          "makeup": "none",
+          "headwear": "hair_scarf"
+        },
+        "feminine": {
+          "hairStyle": "long_straight",
+          "hairColorMard": "F11",
+          "accessory": "nose_stud",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "faceShape": "heart",
+        "browStyle": "relaxed",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "speech_bubble",
+        "microphone",
+        "name_badge",
+        "waving_hand",
+        "dice",
+        "confetti",
+        "smile_sticky",
+        "spark"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "C12",
+        "M3",
+        "F2",
+        "A14",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NWKR",
+      "zhName": "计划崩了还能主持",
+      "enName": "The Pivot Party Host",
+      "head": {
+        "skinMard": "G1",
+        "expression": "wink",
+        "eyeStyle": "wide",
+        "headAngle": "slight_side",
+        "mood": [
+          "focused",
+          "organized",
+          "spark",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "buzz_fade",
+          "hairColorMard": "F11",
+          "accessory": "gold_hoops",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "pixie",
+          "hairColorMard": "G17",
+          "accessory": "hairclip",
+          "makeup": "peach_blush",
+          "headwear": "none"
+        },
+        "faceShape": "soft_square",
+        "browStyle": "straight",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "broken_route",
+        "reroute_arrows",
+        "megaphone",
+        "lightning",
+        "alternate_venue",
+        "party_spark",
+        "quick_note",
+        "location_pin"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "C12",
+        "M3",
+        "F2",
+        "A14",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NWKU",
+      "zhName": "冷场缓冲带",
+      "enName": "The Awkward-Silence Whisperer",
+      "head": {
+        "skinMard": "G19",
+        "expression": "open_laugh",
+        "eyeStyle": "round",
+        "headAngle": "slight_down",
+        "mood": [
+          "focused",
+          "organized",
+          "spark",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "textured_crop",
+          "hairColorMard": "H7",
+          "accessory": "single_ear_cuff",
+          "makeup": "eyeliner",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "low_ponytail",
+          "hairColorMard": "G8",
+          "accessory": "square_glasses",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "faceShape": "oval",
+        "browStyle": "soft_arch",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "pause_button",
+        "tea_cup",
+        "soft_cloud",
+        "heart",
+        "open_palms",
+        "quiet_bubble",
+        "cushion",
+        "sound_wave"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "C12",
+        "M3",
+        "F2",
+        "A14",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NWLC",
+      "zhName": "群聊上下文考古王",
+      "enName": "The Receipts Librarian",
+      "head": {
+        "skinMard": "G9",
+        "expression": "focused_soft",
+        "eyeStyle": "bright",
+        "headAngle": "front",
+        "mood": [
+          "focused",
+          "organized",
+          "listener",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "curly_top",
+          "hairColorMard": "G8",
+          "accessory": "round_glasses",
+          "makeup": "none",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "curly_bob",
+          "hairColorMard": "H7",
+          "accessory": "star_clip",
+          "makeup": "under_eye_dot",
+          "headwear": "none"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "magnifier",
+        "chat_archive",
+        "bookmark",
+        "screenshot_frame",
+        "folder",
+        "paperclip",
+        "scroll",
+        "highlighted_note"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "C12",
+        "M3",
+        "E1",
+        "E12",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NWLR",
+      "zhName": "温柔版Plan B",
+      "enName": "The Soft-Pivot Friend",
+      "head": {
+        "skinMard": "G13",
+        "expression": "curious_side",
+        "eyeStyle": "side_glance",
+        "headAngle": "slight_side",
+        "mood": [
+          "focused",
+          "organized",
+          "listener",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "slick_back",
+          "hairColorMard": "G17",
+          "accessory": "thin_headband",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "soft_waves",
+          "hairColorMard": "F11",
+          "accessory": "tiny_chain",
+          "makeup": "graphic_liner",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "soft_arrows",
+        "heart_note",
+        "umbrella",
+        "trail_map",
+        "location_pin",
+        "hand_heart",
+        "smile_note",
+        "plan_b_card"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "C12",
+        "M3",
+        "E1",
+        "E12",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NWLU",
+      "zhName": "大家都先别慌",
+      "enName": "The Human Deep Breath",
+      "head": {
+        "skinMard": "G12",
+        "expression": "serene",
+        "eyeStyle": "almond",
+        "headAngle": "slight_down",
+        "mood": [
+          "focused",
+          "organized",
+          "listener",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "messy_fringe",
+          "hairColorMard": "F11",
+          "accessory": "clear_frames",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "high_bun",
+          "hairColorMard": "G17",
+          "accessory": "silver_studs",
+          "makeup": "under_eye_dot",
+          "headwear": "cap"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "breath_wave",
+        "pause_button",
+        "tea_cup",
+        "cloud",
+        "stacked_stones",
+        "muted_bell",
+        "open_palms",
+        "heart"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "C12",
+        "M3",
+        "E1",
+        "E12",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NXGC",
+      "zhName": "攻略模板批发商",
+      "enName": "The Spreadsheet Matchmaker",
+      "head": {
+        "skinMard": "G2",
+        "expression": "confident_smile",
+        "eyeStyle": "smiling",
+        "headAngle": "front",
+        "mood": [
+          "focused",
+          "efficient",
+          "social",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "messy_fringe",
+          "hairColorMard": "G8",
+          "accessory": "hairclip",
+          "makeup": "none",
+          "headwear": "hair_scarf"
+        },
+        "feminine": {
+          "hairStyle": "soft_waves",
+          "hairColorMard": "G8",
+          "accessory": "single_ear_cuff",
+          "makeup": "peach_blush",
+          "headwear": "none"
+        },
+        "faceShape": "heart",
+        "browStyle": "relaxed",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "spreadsheet",
+        "people_nodes",
+        "shortcut_key",
+        "checklist",
+        "browser_tabs",
+        "share_arrow",
+        "calendar",
+        "connector_lines"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "B19",
+        "C19",
+        "A8",
+        "A18",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NXGR",
+      "zhName": "一键建群外挂",
+      "enName": "The Shortcut Ringleader",
+      "head": {
+        "skinMard": "G4",
+        "expression": "side_grin",
+        "eyeStyle": "focused",
+        "headAngle": "slight_side",
+        "mood": [
+          "focused",
+          "efficient",
+          "social",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "undercut",
+          "hairColorMard": "G17",
+          "accessory": "star_clip",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "high_bun",
+          "hairColorMard": "H7",
+          "accessory": "earbuds",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "faceShape": "soft_square",
+        "browStyle": "straight",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "shortcut_key",
+        "invite_link",
+        "qr_card",
+        "group_nodes",
+        "lightning",
+        "arrow_forward",
+        "tab_stack",
+        "chain_link"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "B19",
+        "C19",
+        "A8",
+        "A18",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NXGU",
+      "zhName": "一条消息就成局",
+      "enName": "The Low-Key Ringleader",
+      "head": {
+        "skinMard": "G3",
+        "expression": "warm_smile",
+        "eyeStyle": "sleepy",
+        "headAngle": "slight_down",
+        "mood": [
+          "focused",
+          "efficient",
+          "social",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "short_taper",
+          "hairColorMard": "F11",
+          "accessory": "earbuds",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "shoulder_wave",
+          "hairColorMard": "F11",
+          "accessory": "none",
+          "makeup": "peach_blush",
+          "headwear": "none"
+        },
+        "faceShape": "oval",
+        "browStyle": "soft_arch",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "minimal_group",
+        "tap_to_join",
+        "simple_route",
+        "open_door",
+        "handshake",
+        "one_message",
+        "checkmark",
+        "coffee_pair"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "B19",
+        "C19",
+        "A8",
+        "A18",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NXKC",
+      "zhName": "话题快捷键本键",
+      "enName": "The Conversation Cheat Code",
+      "head": {
+        "skinMard": "G18",
+        "expression": "bright_grin",
+        "eyeStyle": "soft",
+        "headAngle": "front",
+        "mood": [
+          "focused",
+          "efficient",
+          "spark",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "slick_back",
+          "hairColorMard": "H7",
+          "accessory": "nose_stud",
+          "makeup": "none",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "double_bun",
+          "hairColorMard": "G17",
+          "accessory": "clear_frames",
+          "makeup": "graphic_liner",
+          "headwear": "thin_headband"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "conversation_cards",
+        "keyboard_key",
+        "spark",
+        "microphone",
+        "speech_wave",
+        "pop_notification",
+        "topic_tag",
+        "wink_star"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "B19",
+        "C19",
+        "F2",
+        "A14",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NXKR",
+      "zhName": "冷场刷新键",
+      "enName": "The Vibe Reset Button",
+      "head": {
+        "skinMard": "G1",
+        "expression": "wink",
+        "eyeStyle": "wide",
+        "headAngle": "slight_side",
+        "mood": [
+          "focused",
+          "efficient",
+          "spark",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "messy_fringe",
+          "hairColorMard": "G8",
+          "accessory": "gold_hoops",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "braided_side",
+          "hairColorMard": "G8",
+          "accessory": "single_ear_cuff",
+          "makeup": "soft_blush",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "refresh_button",
+        "shuffle_arrows",
+        "topic_cards",
+        "switch_toggle",
+        "party_hat",
+        "speech_bubble",
+        "lightning",
+        "route_turn"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "B19",
+        "C19",
+        "F2",
+        "A14",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NXKU",
+      "zhName": "三句话破冰流",
+      "enName": "The Soft-Launch Charmer",
+      "head": {
+        "skinMard": "G19",
+        "expression": "open_laugh",
+        "eyeStyle": "round",
+        "headAngle": "slight_down",
+        "mood": [
+          "focused",
+          "efficient",
+          "spark",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "undercut",
+          "hairColorMard": "G17",
+          "accessory": "single_ear_cuff",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "long_straight",
+          "hairColorMard": "H7",
+          "accessory": "earbuds",
+          "makeup": "graphic_liner",
+          "headwear": "none"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "whisper_bubble",
+        "three_dots",
+        "soft_spark",
+        "small_mic",
+        "warm_cup",
+        "two_people",
+        "slow_wave",
+        "dim_star"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "B19",
+        "C19",
+        "F2",
+        "A14",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NXLC",
+      "zhName": "人际信号说明书",
+      "enName": "The Social Decoder Ring",
+      "head": {
+        "skinMard": "G9",
+        "expression": "focused_soft",
+        "eyeStyle": "bright",
+        "headAngle": "front",
+        "mood": [
+          "focused",
+          "efficient",
+          "listener",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "soft_crop",
+          "hairColorMard": "F11",
+          "accessory": "round_glasses",
+          "makeup": "peach_blush",
+          "headwear": "hair_scarf"
+        },
+        "feminine": {
+          "hairStyle": "messy_bun",
+          "hairColorMard": "F11",
+          "accessory": "round_glasses",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "faceShape": "heart",
+        "browStyle": "relaxed",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "radar",
+        "signal_lines",
+        "eye",
+        "chat_nodes",
+        "decoder_ring",
+        "people_map",
+        "bookmark",
+        "magnifier"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "B19",
+        "C19",
+        "E1",
+        "E12",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NXLR",
+      "zhName": "聊不动就换频道",
+      "enName": "The Quiet Pivot",
+      "head": {
+        "skinMard": "G13",
+        "expression": "curious_side",
+        "eyeStyle": "side_glance",
+        "headAngle": "slight_side",
+        "mood": [
+          "focused",
+          "efficient",
+          "listener",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "wavy_medium",
+          "hairColorMard": "H7",
+          "accessory": "thin_headband",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "half_up",
+          "hairColorMard": "G17",
+          "accessory": "nose_stud",
+          "makeup": "eyeliner",
+          "headwear": "none"
+        },
+        "faceShape": "soft_square",
+        "browStyle": "straight",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "quiet_arrow",
+        "channel_switch",
+        "low_volume",
+        "side_path",
+        "small_chat",
+        "earbuds",
+        "soft_pin",
+        "moon"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "B19",
+        "C19",
+        "E1",
+        "E12",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NXLU",
+      "zhName": "社交省电常驻户",
+      "enName": "The Social Battery Saver",
+      "head": {
+        "skinMard": "G12",
+        "expression": "serene",
+        "eyeStyle": "almond",
+        "headAngle": "slight_down",
+        "mood": [
+          "focused",
+          "efficient",
+          "listener",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "middle_part",
+          "hairColorMard": "G8",
+          "accessory": "clear_frames",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "curly_bob",
+          "hairColorMard": "G8",
+          "accessory": "hairclip",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "faceShape": "oval",
+        "browStyle": "soft_arch",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "battery",
+        "headphones",
+        "tea_cup",
+        "corner_chair",
+        "mute_icon",
+        "small_book",
+        "moon",
+        "blanket"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "B19",
+        "C19",
+        "E1",
+        "E12",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NZGC",
+      "zhName": "DDL饭局双开王",
+      "enName": "The Deadline Dinner Diplomat",
+      "head": {
+        "skinMard": "G2",
+        "expression": "confident_smile",
+        "eyeStyle": "smiling",
+        "headAngle": "front",
+        "mood": [
+          "focused",
+          "rhythmic",
+          "social",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "middle_part",
+          "hairColorMard": "H7",
+          "accessory": "thin_headband",
+          "makeup": "none",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "long_straight",
+          "hairColorMard": "H7",
+          "accessory": "bandaid_cheek",
+          "makeup": "soft_blush",
+          "headwear": "none"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "deadline_clock",
+        "dinner_table",
+        "calendar",
+        "group_chat",
+        "dual_task",
+        "fork_spoon",
+        "timer",
+        "checkmark"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "D7",
+        "D9",
+        "A8",
+        "A18",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NZGR",
+      "zhName": "说改期就改期的局长",
+      "enName": "The Rain-Check Ringleader",
+      "head": {
+        "skinMard": "G4",
+        "expression": "side_grin",
+        "eyeStyle": "focused",
+        "headAngle": "slight_side",
+        "mood": [
+          "focused",
+          "rhythmic",
+          "social",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "curly_top",
+          "hairColorMard": "G8",
+          "accessory": "clear_frames",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "pixie",
+          "hairColorMard": "F11",
+          "accessory": "thin_headband",
+          "makeup": "soft_lip",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "rain_check",
+        "calendar_shift",
+        "umbrella",
+        "group_chat",
+        "swap_arrows",
+        "reschedule_clock",
+        "location_pin",
+        "smile_icon"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "D7",
+        "D9",
+        "A8",
+        "A18",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NZGU",
+      "zhName": "行程松但人不散",
+      "enName": "The Loose-Plan Anchor",
+      "head": {
+        "skinMard": "G3",
+        "expression": "warm_smile",
+        "eyeStyle": "sleepy",
+        "headAngle": "slight_down",
+        "mood": [
+          "focused",
+          "rhythmic",
+          "social",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "slick_back",
+          "hairColorMard": "G17",
+          "accessory": "headphones",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "low_ponytail",
+          "hairColorMard": "G17",
+          "accessory": "gold_hoops",
+          "makeup": "soft_blush",
+          "headwear": "cap"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "loose_calendar",
+        "wave_line",
+        "friends_circle",
+        "open_clock",
+        "picnic_blanket",
+        "waypoint",
+        "soft_anchor",
+        "route_dots"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "D7",
+        "D9",
+        "A8",
+        "A18",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NZKC",
+      "zhName": "卡点出现显眼包",
+      "enName": "The Perfect-Timing Menace",
+      "head": {
+        "skinMard": "G18",
+        "expression": "bright_grin",
+        "eyeStyle": "soft",
+        "headAngle": "front",
+        "mood": [
+          "focused",
+          "rhythmic",
+          "spark",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "wavy_medium",
+          "hairColorMard": "F11",
+          "accessory": "bandaid_cheek",
+          "makeup": "none",
+          "headwear": "hair_scarf"
+        },
+        "feminine": {
+          "hairStyle": "curly_bob",
+          "hairColorMard": "G8",
+          "accessory": "square_glasses",
+          "makeup": "eyeliner",
+          "headwear": "none"
+        },
+        "faceShape": "heart",
+        "browStyle": "relaxed",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "timing_clock",
+        "spotlight",
+        "entrance_door",
+        "spark",
+        "chat_bubble",
+        "wristwatch",
+        "star",
+        "notification"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "D7",
+        "D9",
+        "F2",
+        "A14",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NZKR",
+      "zhName": "转场比翻书还快",
+      "enName": "The Plot-Twist Host",
+      "head": {
+        "skinMard": "G1",
+        "expression": "wink",
+        "eyeStyle": "wide",
+        "headAngle": "slight_side",
+        "mood": [
+          "focused",
+          "rhythmic",
+          "spark",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "middle_part",
+          "hairColorMard": "H7",
+          "accessory": "silver_studs",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "soft_waves",
+          "hairColorMard": "H7",
+          "accessory": "bandaid_cheek",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "faceShape": "soft_square",
+        "browStyle": "straight",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "plot_twist_arrow",
+        "stage_curtain",
+        "shuffle_arrows",
+        "party_hat",
+        "lightning",
+        "location_pin",
+        "ticket",
+        "confetti"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "D7",
+        "D9",
+        "F2",
+        "A14",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NZKU",
+      "zhName": "慢热但负责热场",
+      "enName": "The Slow-Burn Hype Friend",
+      "head": {
+        "skinMard": "G19",
+        "expression": "open_laugh",
+        "eyeStyle": "round",
+        "headAngle": "slight_down",
+        "mood": [
+          "focused",
+          "rhythmic",
+          "spark",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "curly_top",
+          "hairColorMard": "G8",
+          "accessory": "freckles",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "high_bun",
+          "hairColorMard": "F11",
+          "accessory": "thin_headband",
+          "makeup": "eyeliner",
+          "headwear": "none"
+        },
+        "faceShape": "oval",
+        "browStyle": "soft_arch",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "slow_fire",
+        "warmup_meter",
+        "microphone",
+        "small_spark",
+        "coffee_cup",
+        "two_people",
+        "timer",
+        "open_door"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "D7",
+        "D9",
+        "F2",
+        "A14",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NZLC",
+      "zhName": "回消息自带节拍器",
+      "enName": "The Perfect-Timing Texter",
+      "head": {
+        "skinMard": "G9",
+        "expression": "focused_soft",
+        "eyeStyle": "bright",
+        "headAngle": "front",
+        "mood": [
+          "focused",
+          "rhythmic",
+          "listener",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "textured_crop",
+          "hairColorMard": "G17",
+          "accessory": "square_glasses",
+          "makeup": "none",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "short_bob",
+          "hairColorMard": "G17",
+          "accessory": "silver_studs",
+          "makeup": "soft_lip",
+          "headwear": "thin_headband"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "metronome",
+        "message_bubble",
+        "clock",
+        "wave_line",
+        "earbuds",
+        "chat_thread",
+        "checkmark",
+        "small_bell"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "D7",
+        "D9",
+        "E1",
+        "E12",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NZLR",
+      "zhName": "计划变了我都在",
+      "enName": "The Go-With-It Wingmate",
+      "head": {
+        "skinMard": "G13",
+        "expression": "curious_side",
+        "eyeStyle": "side_glance",
+        "headAngle": "slight_side",
+        "mood": [
+          "focused",
+          "rhythmic",
+          "listener",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "side_part",
+          "hairColorMard": "F11",
+          "accessory": "tiny_chain",
+          "makeup": "eyeliner",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "double_bun",
+          "hairColorMard": "G8",
+          "accessory": "clear_frames",
+          "makeup": "under_eye_dot",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "change_calendar",
+        "umbrella",
+        "hand_heart",
+        "route_shift",
+        "checkmark",
+        "soft_clock",
+        "travel_bag",
+        "friend_icon"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "D7",
+        "D9",
+        "E1",
+        "E12",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "NZLU",
+      "zhName": "人群里的软着陆",
+      "enName": "The Soft-Landing Plus-One",
+      "head": {
+        "skinMard": "G12",
+        "expression": "serene",
+        "eyeStyle": "almond",
+        "headAngle": "slight_down",
+        "mood": [
+          "focused",
+          "rhythmic",
+          "listener",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "shaggy",
+          "hairColorMard": "H7",
+          "accessory": "none",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "braided_side",
+          "hairColorMard": "H7",
+          "accessory": "single_ear_cuff",
+          "makeup": "soft_lip",
+          "headwear": "none"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "soft_landing",
+        "plus_one_ticket",
+        "cushion",
+        "group_edge",
+        "heart",
+        "tea_cup",
+        "moon",
+        "open_palms"
+      ],
+      "accentMard": [
+        "B12",
+        "B25",
+        "D7",
+        "D9",
+        "E1",
+        "E12",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BWGC",
+      "zhName": "选项表格建群王",
+      "enName": "The Poll-and-Plan Captain",
+      "head": {
+        "skinMard": "G18",
+        "expression": "confident_smile",
+        "eyeStyle": "smiling",
+        "headAngle": "front",
+        "mood": [
+          "curious",
+          "organized",
+          "social",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "shaggy",
+          "hairColorMard": "G17",
+          "accessory": "silver_studs",
+          "makeup": "none",
+          "headwear": "hair_scarf"
+        },
+        "feminine": {
+          "hairStyle": "long_straight",
+          "hairColorMard": "F11",
+          "accessory": "none",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "faceShape": "heart",
+        "browStyle": "relaxed",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "poll_chart",
+        "options_board",
+        "group_chat",
+        "spreadsheet",
+        "checklist",
+        "calendar",
+        "vote_box",
+        "route_compare"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "C12",
+        "M3",
+        "A8",
+        "A18",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BWGR",
+      "zhName": "试完三家立刻开团",
+      "enName": "The Taste-Test Ringleader",
+      "head": {
+        "skinMard": "G1",
+        "expression": "side_grin",
+        "eyeStyle": "focused",
+        "headAngle": "slight_side",
+        "mood": [
+          "curious",
+          "organized",
+          "social",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "soft_crop",
+          "hairColorMard": "F11",
+          "accessory": "freckles",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "pixie",
+          "hairColorMard": "G17",
+          "accessory": "freckles",
+          "makeup": "peach_blush",
+          "headwear": "none"
+        },
+        "faceShape": "soft_square",
+        "browStyle": "straight",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "food_stalls",
+        "tasting_spoon",
+        "route_compare",
+        "group_chat",
+        "rating_stars",
+        "map_pins",
+        "swap_arrow",
+        "plate"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "C12",
+        "M3",
+        "A8",
+        "A18",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BWGU",
+      "zhName": "大家慢慢选别急",
+      "enName": "The No-Rush Organizer",
+      "head": {
+        "skinMard": "G19",
+        "expression": "warm_smile",
+        "eyeStyle": "sleepy",
+        "headAngle": "slight_down",
+        "mood": [
+          "curious",
+          "organized",
+          "social",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "wavy_medium",
+          "hairColorMard": "H7",
+          "accessory": "square_glasses",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "low_ponytail",
+          "hairColorMard": "G8",
+          "accessory": "headphones",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "faceShape": "oval",
+        "browStyle": "soft_arch",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "open_calendar",
+        "soft_clock",
+        "checklist",
+        "tea_cup",
+        "relaxed_group",
+        "flexible_arrow",
+        "note_card",
+        "cushion"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "C12",
+        "M3",
+        "A8",
+        "A18",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BWKC",
+      "zhName": "好玩的都要试一圈",
+      "enName": "The Vibe Scout",
+      "head": {
+        "skinMard": "G9",
+        "expression": "bright_grin",
+        "eyeStyle": "soft",
+        "headAngle": "front",
+        "mood": [
+          "curious",
+          "organized",
+          "spark",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "side_part",
+          "hairColorMard": "G8",
+          "accessory": "tiny_chain",
+          "makeup": "freckles",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "curly_bob",
+          "hairColorMard": "H7",
+          "accessory": "earbuds",
+          "makeup": "under_eye_dot",
+          "headwear": "none"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "binoculars",
+        "compass",
+        "camera",
+        "music_note",
+        "crowd",
+        "location_pin",
+        "sparkle",
+        "cafe_sign"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "C12",
+        "M3",
+        "F2",
+        "A14",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BWKR",
+      "zhName": "哪里好玩往哪拐",
+      "enName": "The Good-Time Scout",
+      "head": {
+        "skinMard": "G13",
+        "expression": "wink",
+        "eyeStyle": "wide",
+        "headAngle": "slight_side",
+        "mood": [
+          "curious",
+          "organized",
+          "spark",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "shaggy",
+          "hairColorMard": "G17",
+          "accessory": "none",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "soft_waves",
+          "hairColorMard": "F11",
+          "accessory": "none",
+          "makeup": "graphic_liner",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "party_pin",
+        "map_sheet",
+        "ticket",
+        "music_note",
+        "camera",
+        "shuffle_arrow",
+        "sun",
+        "snack"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "C12",
+        "M3",
+        "F2",
+        "A14",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BWKU",
+      "zhName": "先逛熟了再开麦",
+      "enName": "The Warm-Up Wanderer",
+      "head": {
+        "skinMard": "G12",
+        "expression": "open_laugh",
+        "eyeStyle": "round",
+        "headAngle": "slight_down",
+        "mood": [
+          "curious",
+          "organized",
+          "spark",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "soft_crop",
+          "hairColorMard": "F11",
+          "accessory": "hairclip",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "high_bun",
+          "hairColorMard": "G17",
+          "accessory": "freckles",
+          "makeup": "under_eye_dot",
+          "headwear": "cap"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "walking_shoe",
+        "map_sheet",
+        "warm_cup",
+        "small_chat",
+        "headphones",
+        "park_bench",
+        "path_dots",
+        "scarf"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "C12",
+        "M3",
+        "F2",
+        "A14",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BWLC",
+      "zhName": "全群意见拼图王",
+      "enName": "The Groupchat Anthropologist",
+      "head": {
+        "skinMard": "G2",
+        "expression": "focused_soft",
+        "eyeStyle": "bright",
+        "headAngle": "front",
+        "mood": [
+          "curious",
+          "organized",
+          "listener",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "undercut",
+          "hairColorMard": "H7",
+          "accessory": "star_clip",
+          "makeup": "none",
+          "headwear": "hair_scarf"
+        },
+        "feminine": {
+          "hairStyle": "short_bob",
+          "hairColorMard": "G8",
+          "accessory": "hairclip",
+          "makeup": "peach_blush",
+          "headwear": "none"
+        },
+        "faceShape": "heart",
+        "browStyle": "relaxed",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "chat_threads",
+        "magnifier",
+        "people_nodes",
+        "notebook",
+        "reaction_icons",
+        "screenshot_frame",
+        "bookmark",
+        "eye"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "C12",
+        "M3",
+        "E1",
+        "E12",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BWLR",
+      "zhName": "看完反馈再换台",
+      "enName": "The Read-the-Room Reroute",
+      "head": {
+        "skinMard": "G4",
+        "expression": "curious_side",
+        "eyeStyle": "side_glance",
+        "headAngle": "slight_side",
+        "mood": [
+          "curious",
+          "organized",
+          "listener",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "short_taper",
+          "hairColorMard": "G8",
+          "accessory": "earbuds",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "double_bun",
+          "hairColorMard": "H7",
+          "accessory": "square_glasses",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "faceShape": "soft_square",
+        "browStyle": "straight",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "room_radar",
+        "arrow_turn",
+        "face_signals",
+        "exit_sign",
+        "map_sheet",
+        "chat_bubble",
+        "switch_toggle",
+        "soft_pin"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "C12",
+        "M3",
+        "E1",
+        "E12",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BWLU",
+      "zhName": "角落观察常驻嘉宾",
+      "enName": "The Quiet Corner Regular",
+      "head": {
+        "skinMard": "G3",
+        "expression": "serene",
+        "eyeStyle": "almond",
+        "headAngle": "slight_down",
+        "mood": [
+          "curious",
+          "organized",
+          "listener",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "buzz_fade",
+          "hairColorMard": "G17",
+          "accessory": "nose_stud",
+          "makeup": "peach_blush",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "braided_side",
+          "hairColorMard": "F11",
+          "accessory": "bandaid_cheek",
+          "makeup": "peach_blush",
+          "headwear": "none"
+        },
+        "faceShape": "oval",
+        "browStyle": "soft_arch",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "corner_chair",
+        "book",
+        "tea_cup",
+        "headphones",
+        "window",
+        "plant",
+        "moon",
+        "small_chat"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "C12",
+        "M3",
+        "E1",
+        "E12",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BXGC",
+      "zhName": "攻略看十篇群建三个",
+      "enName": "The Tab-Hoarding Host",
+      "head": {
+        "skinMard": "G18",
+        "expression": "confident_smile",
+        "eyeStyle": "smiling",
+        "headAngle": "front",
+        "mood": [
+          "curious",
+          "efficient",
+          "social",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "buzz_fade",
+          "hairColorMard": "H7",
+          "accessory": "silver_studs",
+          "makeup": "none",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "double_bun",
+          "hairColorMard": "G17",
+          "accessory": "gold_hoops",
+          "makeup": "graphic_liner",
+          "headwear": "thin_headband"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "browser_tabs",
+        "bookmarks",
+        "chain_link",
+        "group_invite",
+        "search_icon",
+        "save_folder",
+        "checklist",
+        "share_arrow"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "B19",
+        "C19",
+        "A8",
+        "A18",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BXGR",
+      "zhName": "好用就拉群本群",
+      "enName": "The Find-It-Share-It Friend",
+      "head": {
+        "skinMard": "G1",
+        "expression": "side_grin",
+        "eyeStyle": "focused",
+        "headAngle": "slight_side",
+        "mood": [
+          "curious",
+          "efficient",
+          "social",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "textured_crop",
+          "hairColorMard": "G8",
+          "accessory": "freckles",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "braided_side",
+          "hairColorMard": "G8",
+          "accessory": "star_clip",
+          "makeup": "soft_blush",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "search_icon",
+        "share_arrow",
+        "chain_link",
+        "group_chat",
+        "location_pin",
+        "spark",
+        "phone",
+        "folder"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "B19",
+        "C19",
+        "A8",
+        "A18",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BXGU",
+      "zhName": "随缘搭子匹配成功",
+      "enName": "The Zero-Pressure Plus-One",
+      "head": {
+        "skinMard": "G19",
+        "expression": "warm_smile",
+        "eyeStyle": "sleepy",
+        "headAngle": "slight_down",
+        "mood": [
+          "curious",
+          "efficient",
+          "social",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "side_part",
+          "hairColorMard": "G17",
+          "accessory": "square_glasses",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "long_straight",
+          "hairColorMard": "H7",
+          "accessory": "tiny_chain",
+          "makeup": "graphic_liner",
+          "headwear": "none"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "open_door",
+        "plus_one_ticket",
+        "soft_smile",
+        "coffee_pair",
+        "loose_calendar",
+        "simple_pin",
+        "heart",
+        "couch"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "B19",
+        "C19",
+        "A8",
+        "A18",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BXKC",
+      "zhName": "新鲜事自动播报",
+      "enName": "The “You Have to See This” Friend",
+      "head": {
+        "skinMard": "G9",
+        "expression": "bright_grin",
+        "eyeStyle": "soft",
+        "headAngle": "front",
+        "mood": [
+          "curious",
+          "efficient",
+          "spark",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "short_taper",
+          "hairColorMard": "F11",
+          "accessory": "tiny_chain",
+          "makeup": "none",
+          "headwear": "hair_scarf"
+        },
+        "feminine": {
+          "hairStyle": "messy_bun",
+          "hairColorMard": "F11",
+          "accessory": "thin_headband",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "faceShape": "heart",
+        "browStyle": "relaxed",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "exclamation",
+        "phone_camera",
+        "share_arrow",
+        "starburst",
+        "location_pin",
+        "gallery",
+        "chat_bubble",
+        "pointing_hand"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "B19",
+        "C19",
+        "F2",
+        "A14",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BXKR",
+      "zhName": "话题热哪儿往哪儿",
+      "enName": "The Topic-Hopping Gremlin",
+      "head": {
+        "skinMard": "G13",
+        "expression": "wink",
+        "eyeStyle": "wide",
+        "headAngle": "slight_side",
+        "mood": [
+          "curious",
+          "efficient",
+          "spark",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "buzz_fade",
+          "hairColorMard": "H7",
+          "accessory": "none",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "half_up",
+          "hairColorMard": "G17",
+          "accessory": "gold_hoops",
+          "makeup": "eyeliner",
+          "headwear": "none"
+        },
+        "faceShape": "soft_square",
+        "browStyle": "straight",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "cards_shuffle",
+        "chat_topics",
+        "lightning",
+        "browser_tabs",
+        "magnifier",
+        "switch_toggle",
+        "dice",
+        "squiggle"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "B19",
+        "C19",
+        "F2",
+        "A14",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BXKU",
+      "zhName": "小声试麦大成功",
+      "enName": "The Low-Key Icebreaker",
+      "head": {
+        "skinMard": "G12",
+        "expression": "open_laugh",
+        "eyeStyle": "round",
+        "headAngle": "slight_down",
+        "mood": [
+          "curious",
+          "efficient",
+          "spark",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "textured_crop",
+          "hairColorMard": "G8",
+          "accessory": "hairclip",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "curly_bob",
+          "hairColorMard": "G8",
+          "accessory": "star_clip",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "faceShape": "oval",
+        "browStyle": "soft_arch",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "small_mic",
+        "smile_note",
+        "two_cups",
+        "tiny_spark",
+        "name_badge",
+        "waving_hand",
+        "chat_bubble",
+        "soft_star"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "B19",
+        "C19",
+        "F2",
+        "A14",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BXLC",
+      "zhName": "人群细节收藏家",
+      "enName": "The People-Watching Archivist",
+      "head": {
+        "skinMard": "G2",
+        "expression": "focused_soft",
+        "eyeStyle": "bright",
+        "headAngle": "front",
+        "mood": [
+          "curious",
+          "efficient",
+          "listener",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "curly_top",
+          "hairColorMard": "G17",
+          "accessory": "star_clip",
+          "makeup": "none",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "pixie",
+          "hairColorMard": "H7",
+          "accessory": "single_ear_cuff",
+          "makeup": "soft_blush",
+          "headwear": "none"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "binoculars",
+        "camera",
+        "notebook",
+        "eye",
+        "crowd",
+        "bookmark",
+        "timeline",
+        "speech_snippet"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "B19",
+        "C19",
+        "E1",
+        "E12",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BXLR",
+      "zhName": "看脸色自动换台",
+      "enName": "The Read-the-Room Surfer",
+      "head": {
+        "skinMard": "G4",
+        "expression": "curious_side",
+        "eyeStyle": "side_glance",
+        "headAngle": "slight_side",
+        "mood": [
+          "curious",
+          "efficient",
+          "listener",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "slick_back",
+          "hairColorMard": "F11",
+          "accessory": "earbuds",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "low_ponytail",
+          "hairColorMard": "F11",
+          "accessory": "earbuds",
+          "makeup": "soft_lip",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "wave",
+        "radar",
+        "chat_bubble",
+        "switch_toggle",
+        "people_faces",
+        "route_arrow",
+        "headphones",
+        "surfboard"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "B19",
+        "C19",
+        "E1",
+        "E12",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BXLU",
+      "zhName": "角落位也能聊整晚",
+      "enName": "The Corner-Seat Confidant",
+      "head": {
+        "skinMard": "G3",
+        "expression": "serene",
+        "eyeStyle": "almond",
+        "headAngle": "slight_down",
+        "mood": [
+          "curious",
+          "efficient",
+          "listener",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "messy_fringe",
+          "hairColorMard": "H7",
+          "accessory": "nose_stud",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "short_bob",
+          "hairColorMard": "G17",
+          "accessory": "none",
+          "makeup": "soft_blush",
+          "headwear": "cap"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "corner_chair",
+        "two_cups",
+        "heart_chat",
+        "small_book",
+        "lamp",
+        "headphones",
+        "blanket",
+        "moon"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "B19",
+        "C19",
+        "E1",
+        "E12",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BZGC",
+      "zhName": "周末局投票发起人",
+      "enName": "The Weekend Poll Starter",
+      "head": {
+        "skinMard": "G18",
+        "expression": "confident_smile",
+        "eyeStyle": "smiling",
+        "headAngle": "front",
+        "mood": [
+          "curious",
+          "rhythmic",
+          "social",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "messy_fringe",
+          "hairColorMard": "F11",
+          "accessory": "earbuds",
+          "makeup": "eyeliner",
+          "headwear": "hair_scarf"
+        },
+        "feminine": {
+          "hairStyle": "curly_bob",
+          "hairColorMard": "G8",
+          "accessory": "headphones",
+          "makeup": "eyeliner",
+          "headwear": "none"
+        },
+        "faceShape": "heart",
+        "browStyle": "relaxed",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "weekend_calendar",
+        "poll_chart",
+        "group_chat",
+        "brunch_plate",
+        "vote_box",
+        "map_pins",
+        "clock",
+        "checkmark"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "D7",
+        "D9",
+        "A8",
+        "A18",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BZGR",
+      "zhName": "临时起意也能成团",
+      "enName": "The Pop-Up Plan Magnet",
+      "head": {
+        "skinMard": "G1",
+        "expression": "side_grin",
+        "eyeStyle": "focused",
+        "headAngle": "slight_side",
+        "mood": [
+          "curious",
+          "rhythmic",
+          "social",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "undercut",
+          "hairColorMard": "H7",
+          "accessory": "nose_stud",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "soft_waves",
+          "hairColorMard": "H7",
+          "accessory": "round_glasses",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "faceShape": "soft_square",
+        "browStyle": "straight",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "pop_notification",
+        "location_pin",
+        "spark",
+        "group_chat",
+        "last_minute_clock",
+        "ticket",
+        "route_line",
+        "travel_bag"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "D7",
+        "D9",
+        "A8",
+        "A18",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BZGU",
+      "zhName": "松弛感组局代表",
+      "enName": "The Casual Hangout MVP",
+      "head": {
+        "skinMard": "G19",
+        "expression": "warm_smile",
+        "eyeStyle": "sleepy",
+        "headAngle": "slight_down",
+        "mood": [
+          "curious",
+          "rhythmic",
+          "social",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "short_taper",
+          "hairColorMard": "G8",
+          "accessory": "gold_hoops",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "high_bun",
+          "hairColorMard": "F11",
+          "accessory": "nose_stud",
+          "makeup": "eyeliner",
+          "headwear": "none"
+        },
+        "faceShape": "oval",
+        "browStyle": "soft_arch",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "picnic_blanket",
+        "coffee_pair",
+        "loose_clock",
+        "group_circle",
+        "snack",
+        "park_tree",
+        "music_note",
+        "soft_sun"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "D7",
+        "D9",
+        "A8",
+        "A18",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BZKC",
+      "zhName": "人多的地方有信号",
+      "enName": "The Scene-Seeking Satellite",
+      "head": {
+        "skinMard": "G9",
+        "expression": "bright_grin",
+        "eyeStyle": "soft",
+        "headAngle": "front",
+        "mood": [
+          "curious",
+          "rhythmic",
+          "spark",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "slick_back",
+          "hairColorMard": "G17",
+          "accessory": "single_ear_cuff",
+          "makeup": "none",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "short_bob",
+          "hairColorMard": "G17",
+          "accessory": "freckles",
+          "makeup": "soft_lip",
+          "headwear": "thin_headband"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "radar",
+        "city_lights",
+        "crowd",
+        "location_pin",
+        "music_note",
+        "ticket",
+        "camera",
+        "satellite"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "D7",
+        "D9",
+        "F2",
+        "A14",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BZKR",
+      "zhName": "气氛一到立刻转场",
+      "enName": "The Vibe-Chasing Wildcard",
+      "head": {
+        "skinMard": "G13",
+        "expression": "wink",
+        "eyeStyle": "wide",
+        "headAngle": "slight_side",
+        "mood": [
+          "curious",
+          "rhythmic",
+          "spark",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "messy_fringe",
+          "hairColorMard": "F11",
+          "accessory": "round_glasses",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "double_bun",
+          "hairColorMard": "G8",
+          "accessory": "headphones",
+          "makeup": "under_eye_dot",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "shuffle_arrows",
+        "lightning",
+        "party_hat",
+        "location_pin",
+        "music_wave",
+        "dice",
+        "confetti",
+        "sneaker"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "D7",
+        "D9",
+        "F2",
+        "A14",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BZKU",
+      "zhName": "混熟之前先热机",
+      "enName": "The Slow-Burn Plus-One",
+      "head": {
+        "skinMard": "G12",
+        "expression": "open_laugh",
+        "eyeStyle": "round",
+        "headAngle": "slight_down",
+        "mood": [
+          "curious",
+          "rhythmic",
+          "spark",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "undercut",
+          "hairColorMard": "H7",
+          "accessory": "thin_headband",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "braided_side",
+          "hairColorMard": "H7",
+          "accessory": "round_glasses",
+          "makeup": "soft_lip",
+          "headwear": "none"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "low_flame",
+        "plus_one_ticket",
+        "coffee_cup",
+        "scarf",
+        "two_people",
+        "timer",
+        "warm_light",
+        "small_chat"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "D7",
+        "D9",
+        "F2",
+        "A14",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BZLC",
+      "zhName": "八个群同时接得住",
+      "enName": "The Multi-Chat Listener",
+      "head": {
+        "skinMard": "G2",
+        "expression": "focused_soft",
+        "eyeStyle": "bright",
+        "headAngle": "front",
+        "mood": [
+          "curious",
+          "rhythmic",
+          "listener",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "soft_crop",
+          "hairColorMard": "G8",
+          "accessory": "clear_frames",
+          "makeup": "none",
+          "headwear": "hair_scarf"
+        },
+        "feminine": {
+          "hairStyle": "shoulder_wave",
+          "hairColorMard": "F11",
+          "accessory": "bandaid_cheek",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "faceShape": "heart",
+        "browStyle": "relaxed",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "multiple_chat",
+        "headphones",
+        "signal_lines",
+        "notebook",
+        "reaction_icons",
+        "tea_cup",
+        "clock",
+        "bookmark"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "D7",
+        "D9",
+        "E1",
+        "E12",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BZLR",
+      "zhName": "搭子换了也能接上",
+      "enName": "The Social Shape-Shifter",
+      "head": {
+        "skinMard": "G4",
+        "expression": "curious_side",
+        "eyeStyle": "side_glance",
+        "headAngle": "slight_side",
+        "mood": [
+          "curious",
+          "rhythmic",
+          "listener",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "wavy_medium",
+          "hairColorMard": "G17",
+          "accessory": "headphones",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "messy_bun",
+          "hairColorMard": "G17",
+          "accessory": "thin_headband",
+          "makeup": "peach_blush",
+          "headwear": "none"
+        },
+        "faceShape": "soft_square",
+        "browStyle": "straight",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "masks",
+        "switch_arrows",
+        "group_types",
+        "color_swatches",
+        "location_pin",
+        "chat_bubble",
+        "mirror",
+        "shuffle_arrows"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "D7",
+        "D9",
+        "E1",
+        "E12",
+        "A10",
+        "F13"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "BZLU",
+      "zhName": "边缘位最佳陪聊",
+      "enName": "The Side-Seat Bestie",
+      "head": {
+        "skinMard": "G3",
+        "expression": "serene",
+        "eyeStyle": "almond",
+        "headAngle": "slight_down",
+        "mood": [
+          "curious",
+          "rhythmic",
+          "listener",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "middle_part",
+          "hairColorMard": "F11",
+          "accessory": "bandaid_cheek",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "half_up",
+          "hairColorMard": "G8",
+          "accessory": "gold_hoops",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "faceShape": "oval",
+        "browStyle": "soft_arch",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "side_seat",
+        "two_cups",
+        "headphone_splitter",
+        "heart",
+        "bus_window",
+        "chat_bubble",
+        "snack",
+        "blanket"
+      ],
+      "accentMard": [
+        "C7",
+        "C28",
+        "D7",
+        "D9",
+        "E1",
+        "E12",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DWGC",
+      "zhName": "落地即开工总指挥",
+      "enName": "The Day-One Ringleader",
+      "head": {
+        "skinMard": "G1",
+        "expression": "confident_smile",
+        "eyeStyle": "smiling",
+        "headAngle": "front",
+        "mood": [
+          "energized",
+          "organized",
+          "social",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "soft_crop",
+          "hairColorMard": "G8",
+          "accessory": "round_glasses",
+          "makeup": "none",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "curly_bob",
+          "hairColorMard": "G17",
+          "accessory": "tiny_chain",
+          "makeup": "under_eye_dot",
+          "headwear": "none"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "arrival_stamp",
+        "megaphone",
+        "group_chat",
+        "checklist",
+        "keycard",
+        "map_sheet",
+        "handshake",
+        "lightning"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "C12",
+        "M3",
+        "A8",
+        "A18",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DWGR",
+      "zhName": "边走边改路线王",
+      "enName": "The Moving-Target Captain",
+      "head": {
+        "skinMard": "G3",
+        "expression": "side_grin",
+        "eyeStyle": "focused",
+        "headAngle": "slight_side",
+        "mood": [
+          "energized",
+          "organized",
+          "social",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "wavy_medium",
+          "hairColorMard": "G17",
+          "accessory": "thin_headband",
+          "makeup": "peach_blush",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "soft_waves",
+          "hairColorMard": "G8",
+          "accessory": "silver_studs",
+          "makeup": "graphic_liner",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "moving_pin",
+        "reroute_arrows",
+        "clipboard",
+        "running_arrow",
+        "walkie_talkie",
+        "map_sheet",
+        "alert_triangle",
+        "refresh_arrows"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "C12",
+        "M3",
+        "A8",
+        "A18"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DWGU",
+      "zhName": "现场越乱我越稳",
+      "enName": "The Chaos-Proof Captain",
+      "head": {
+        "skinMard": "G2",
+        "expression": "warm_smile",
+        "eyeStyle": "sleepy",
+        "headAngle": "slight_down",
+        "mood": [
+          "energized",
+          "organized",
+          "social",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "middle_part",
+          "hairColorMard": "F11",
+          "accessory": "clear_frames",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "high_bun",
+          "hairColorMard": "H7",
+          "accessory": "clear_frames",
+          "makeup": "under_eye_dot",
+          "headwear": "cap"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "storm_cloud",
+        "shield",
+        "checklist",
+        "toolkit",
+        "anchor",
+        "radio",
+        "key",
+        "calm_wave"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "C12",
+        "M3",
+        "A8",
+        "A18",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DWKC",
+      "zhName": "开场三分钟显眼包",
+      "enName": "The Instant Main Character",
+      "head": {
+        "skinMard": "G13",
+        "expression": "bright_grin",
+        "eyeStyle": "soft",
+        "headAngle": "front",
+        "mood": [
+          "energized",
+          "organized",
+          "spark",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "shaggy",
+          "hairColorMard": "H7",
+          "accessory": "headphones",
+          "makeup": "none",
+          "headwear": "hair_scarf"
+        },
+        "feminine": {
+          "hairStyle": "short_bob",
+          "hairColorMard": "F11",
+          "accessory": "star_clip",
+          "makeup": "peach_blush",
+          "headwear": "none"
+        },
+        "faceShape": "heart",
+        "browStyle": "relaxed",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "spotlight",
+        "star",
+        "microphone",
+        "open_door",
+        "camera",
+        "crowd",
+        "spark",
+        "ticket"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "C12",
+        "M3",
+        "F2",
+        "A14",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DWKR",
+      "zhName": "计划崩了接着嗨",
+      "enName": "The Improv Party MVP",
+      "head": {
+        "skinMard": "G19",
+        "expression": "wink",
+        "eyeStyle": "wide",
+        "headAngle": "slight_side",
+        "mood": [
+          "energized",
+          "organized",
+          "spark",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "soft_crop",
+          "hairColorMard": "G8",
+          "accessory": "bandaid_cheek",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "double_bun",
+          "hairColorMard": "G17",
+          "accessory": "tiny_chain",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "faceShape": "soft_square",
+        "browStyle": "straight",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "improv_cards",
+        "microphone",
+        "shuffle_arrows",
+        "confetti",
+        "lightning",
+        "party_hat",
+        "venue_pin",
+        "dice"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "C12",
+        "M3",
+        "F2",
+        "A14"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DWKU",
+      "zhName": "热场但绝不炸场",
+      "enName": "The Responsible Hype Friend",
+      "head": {
+        "skinMard": "G18",
+        "expression": "open_laugh",
+        "eyeStyle": "round",
+        "headAngle": "slight_down",
+        "mood": [
+          "energized",
+          "organized",
+          "spark",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "wavy_medium",
+          "hairColorMard": "G17",
+          "accessory": "silver_studs",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "braided_side",
+          "hairColorMard": "G8",
+          "accessory": "silver_studs",
+          "makeup": "peach_blush",
+          "headwear": "none"
+        },
+        "faceShape": "oval",
+        "browStyle": "soft_arch",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "megaphone",
+        "clipboard",
+        "spark",
+        "water_bottle",
+        "checklist",
+        "heart",
+        "group_circle",
+        "timer"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "C12",
+        "M3",
+        "F2",
+        "A14",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DWLC",
+      "zhName": "现场谁缺手我补位",
+      "enName": "The First to Pitch In",
+      "head": {
+        "skinMard": "G4",
+        "expression": "focused_soft",
+        "eyeStyle": "bright",
+        "headAngle": "front",
+        "mood": [
+          "energized",
+          "organized",
+          "listener",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "short_taper",
+          "hairColorMard": "F11",
+          "accessory": "freckles",
+          "makeup": "none",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "shoulder_wave",
+          "hairColorMard": "H7",
+          "accessory": "none",
+          "makeup": "graphic_liner",
+          "headwear": "thin_headband"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "toolbox",
+        "helping_hand",
+        "checklist",
+        "tape_roll",
+        "gloves",
+        "box",
+        "walkie_talkie",
+        "wrench"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "C12",
+        "M3",
+        "E1",
+        "E12",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DWLR",
+      "zhName": "边接话边救场",
+      "enName": "The Live-Fix Friend",
+      "head": {
+        "skinMard": "G12",
+        "expression": "curious_side",
+        "eyeStyle": "side_glance",
+        "headAngle": "slight_side",
+        "mood": [
+          "energized",
+          "organized",
+          "listener",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "buzz_fade",
+          "hairColorMard": "H7",
+          "accessory": "square_glasses",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "messy_bun",
+          "hairColorMard": "F11",
+          "accessory": "freckles",
+          "makeup": "soft_blush",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "wrench",
+        "refresh_arrows",
+        "cable",
+        "map_sheet",
+        "quick_note",
+        "phone",
+        "arrow_turn",
+        "toolkit"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "C12",
+        "M3",
+        "E1",
+        "E12"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DWLU",
+      "zhName": "默默把全场接住",
+      "enName": "The Human Safety Net",
+      "head": {
+        "skinMard": "G9",
+        "expression": "serene",
+        "eyeStyle": "almond",
+        "headAngle": "slight_down",
+        "mood": [
+          "energized",
+          "organized",
+          "listener",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "textured_crop",
+          "hairColorMard": "G8",
+          "accessory": "tiny_chain",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "half_up",
+          "hairColorMard": "G17",
+          "accessory": "headphones",
+          "makeup": "graphic_liner",
+          "headwear": "none"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "safety_net",
+        "shield",
+        "heart",
+        "first_aid",
+        "open_hand",
+        "cushion",
+        "umbrella",
+        "anchor"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "C12",
+        "M3",
+        "E1",
+        "E12",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DXGC",
+      "zhName": "一上手就建流程",
+      "enName": "The “There’s an Easier Way” Friend",
+      "head": {
+        "skinMard": "G1",
+        "expression": "confident_smile",
+        "eyeStyle": "smiling",
+        "headAngle": "front",
+        "mood": [
+          "energized",
+          "efficient",
+          "social",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "textured_crop",
+          "hairColorMard": "F11",
+          "accessory": "round_glasses",
+          "makeup": "none",
+          "headwear": "hair_scarf"
+        },
+        "feminine": {
+          "hairStyle": "messy_bun",
+          "hairColorMard": "G8",
+          "accessory": "nose_stud",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "faceShape": "heart",
+        "browStyle": "relaxed",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "shortcut_path",
+        "wrench",
+        "keyboard_key",
+        "flowchart",
+        "lightning",
+        "automation_gear",
+        "checklist",
+        "arrow_forward"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "B19",
+        "C19",
+        "A8",
+        "A18",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DXGR",
+      "zhName": "现做现改还能组队",
+      "enName": "The Live-Edit Ringleader",
+      "head": {
+        "skinMard": "G3",
+        "expression": "side_grin",
+        "eyeStyle": "focused",
+        "headAngle": "slight_side",
+        "mood": [
+          "energized",
+          "efficient",
+          "social",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "side_part",
+          "hairColorMard": "H7",
+          "accessory": "thin_headband",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "half_up",
+          "hairColorMard": "H7",
+          "accessory": "hairclip",
+          "makeup": "eyeliner",
+          "headwear": "none"
+        },
+        "faceShape": "soft_square",
+        "browStyle": "straight",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "edit_pencil",
+        "refresh_arrows",
+        "shared_doc",
+        "group_nodes",
+        "arrows",
+        "checklist",
+        "wrench",
+        "play_button"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "B19",
+        "C19",
+        "A8",
+        "A18"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DXGU",
+      "zhName": "少说两句直接搭把手",
+      "enName": "The No-Fuss Teammate",
+      "head": {
+        "skinMard": "G2",
+        "expression": "warm_smile",
+        "eyeStyle": "sleepy",
+        "headAngle": "slight_down",
+        "mood": [
+          "energized",
+          "efficient",
+          "social",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "shaggy",
+          "hairColorMard": "G8",
+          "accessory": "clear_frames",
+          "makeup": "eyeliner",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "curly_bob",
+          "hairColorMard": "F11",
+          "accessory": "square_glasses",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "faceShape": "oval",
+        "browStyle": "soft_arch",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "simple_tool",
+        "checkmark",
+        "box",
+        "handshake",
+        "shortcut_key",
+        "water_bottle",
+        "small_note",
+        "gear"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "B19",
+        "C19",
+        "A8",
+        "A18",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DXKC",
+      "zhName": "边做边把全场聊热",
+      "enName": "The Hands-On Hype Machine",
+      "head": {
+        "skinMard": "G13",
+        "expression": "bright_grin",
+        "eyeStyle": "soft",
+        "headAngle": "front",
+        "mood": [
+          "energized",
+          "efficient",
+          "spark",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "buzz_fade",
+          "hairColorMard": "G17",
+          "accessory": "headphones",
+          "makeup": "none",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "pixie",
+          "hairColorMard": "G17",
+          "accessory": "round_glasses",
+          "makeup": "soft_blush",
+          "headwear": "none"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "wrench",
+        "lightning",
+        "megaphone",
+        "gloves",
+        "spark",
+        "controller",
+        "box",
+        "raised_hand"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "B19",
+        "C19",
+        "F2",
+        "A14",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DXKR",
+      "zhName": "当场换梗救场王",
+      "enName": "The Improv Reset Button",
+      "head": {
+        "skinMard": "G19",
+        "expression": "wink",
+        "eyeStyle": "wide",
+        "headAngle": "slight_side",
+        "mood": [
+          "energized",
+          "efficient",
+          "spark",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "textured_crop",
+          "hairColorMard": "F11",
+          "accessory": "bandaid_cheek",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "low_ponytail",
+          "hairColorMard": "G8",
+          "accessory": "nose_stud",
+          "makeup": "soft_lip",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "reset_button",
+        "shuffle_arrows",
+        "wrench",
+        "lightning",
+        "speech_bubble",
+        "alternate_path",
+        "sticky_note",
+        "dice"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "B19",
+        "C19",
+        "F2",
+        "A14"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DXKU",
+      "zhName": "低音量行动派",
+      "enName": "The Quiet Spark Plug",
+      "head": {
+        "skinMard": "G18",
+        "expression": "open_laugh",
+        "eyeStyle": "round",
+        "headAngle": "slight_down",
+        "mood": [
+          "energized",
+          "efficient",
+          "spark",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "side_part",
+          "hairColorMard": "H7",
+          "accessory": "silver_studs",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "short_bob",
+          "hairColorMard": "H7",
+          "accessory": "hairclip",
+          "makeup": "soft_blush",
+          "headwear": "cap"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "spark_plug",
+        "tiny_lightning",
+        "toolbox",
+        "headphones",
+        "quiet_bubble",
+        "coffee_cup",
+        "checkmark",
+        "gear"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "B19",
+        "C19",
+        "F2",
+        "A14",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DXLC",
+      "zhName": "手上不停嘴上接球",
+      "enName": "The Multitasking Listener",
+      "head": {
+        "skinMard": "G4",
+        "expression": "focused_soft",
+        "eyeStyle": "bright",
+        "headAngle": "front",
+        "mood": [
+          "energized",
+          "efficient",
+          "listener",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "slick_back",
+          "hairColorMard": "G8",
+          "accessory": "freckles",
+          "makeup": "none",
+          "headwear": "hair_scarf"
+        },
+        "feminine": {
+          "hairStyle": "soft_waves",
+          "hairColorMard": "F11",
+          "accessory": "gold_hoops",
+          "makeup": "eyeliner",
+          "headwear": "none"
+        },
+        "faceShape": "heart",
+        "browStyle": "relaxed",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "headphones",
+        "wrench",
+        "chat_bubble",
+        "checklist",
+        "browser_tabs",
+        "mug",
+        "timeline",
+        "open_hand"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "B19",
+        "C19",
+        "E1",
+        "E12",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DXLR",
+      "zhName": "哪里缺人往哪补",
+      "enName": "The Gap-Filling Wildcard",
+      "head": {
+        "skinMard": "G12",
+        "expression": "curious_side",
+        "eyeStyle": "side_glance",
+        "headAngle": "slight_side",
+        "mood": [
+          "energized",
+          "efficient",
+          "listener",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "messy_fringe",
+          "hairColorMard": "G17",
+          "accessory": "square_glasses",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "high_bun",
+          "hairColorMard": "G17",
+          "accessory": "star_clip",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "faceShape": "soft_square",
+        "browStyle": "straight",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "puzzle_piece",
+        "toolbox",
+        "route_arrow",
+        "spare_cable",
+        "tape_roll",
+        "location_pin",
+        "shuffle_arrows",
+        "open_slot"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "B19",
+        "C19",
+        "E1",
+        "E12"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DXLU",
+      "zhName": "默默上手不抢麦",
+      "enName": "The Quiet Ground Crew",
+      "head": {
+        "skinMard": "G9",
+        "expression": "serene",
+        "eyeStyle": "almond",
+        "headAngle": "slight_down",
+        "mood": [
+          "energized",
+          "efficient",
+          "listener",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "undercut",
+          "hairColorMard": "F11",
+          "accessory": "tiny_chain",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "shoulder_wave",
+          "hairColorMard": "G8",
+          "accessory": "tiny_chain",
+          "makeup": "eyeliner",
+          "headwear": "none"
+        },
+        "faceShape": "oval",
+        "browStyle": "soft_arch",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "toolbox",
+        "gloves",
+        "crate",
+        "water_bottle",
+        "headphones",
+        "checklist",
+        "floor_map",
+        "small_lamp"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "B19",
+        "C19",
+        "E1",
+        "E12",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DZGC",
+      "zhName": "冲刺期自动成团",
+      "enName": "The Sprint-Week Ringleader",
+      "head": {
+        "skinMard": "G1",
+        "expression": "confident_smile",
+        "eyeStyle": "smiling",
+        "headAngle": "front",
+        "mood": [
+          "energized",
+          "rhythmic",
+          "social",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "undercut",
+          "hairColorMard": "G17",
+          "accessory": "square_glasses",
+          "makeup": "none",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "short_bob",
+          "hairColorMard": "H7",
+          "accessory": "clear_frames",
+          "makeup": "soft_lip",
+          "headwear": "thin_headband"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "sprint_timer",
+        "group_chat",
+        "task_board",
+        "lightning",
+        "coffee_cup",
+        "calendar",
+        "megaphone",
+        "checkmark"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "D7",
+        "D9",
+        "A8",
+        "A18",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DZGR",
+      "zhName": "说走就走改道团",
+      "enName": "The Detour Magnet",
+      "head": {
+        "skinMard": "G3",
+        "expression": "side_grin",
+        "eyeStyle": "focused",
+        "headAngle": "slight_side",
+        "mood": [
+          "energized",
+          "rhythmic",
+          "social",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "short_taper",
+          "hairColorMard": "F11",
+          "accessory": "tiny_chain",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "double_bun",
+          "hairColorMard": "F11",
+          "accessory": "single_ear_cuff",
+          "makeup": "under_eye_dot",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "detour_sign",
+        "map_sheet",
+        "compass",
+        "reroute_arrows",
+        "backpack",
+        "ticket",
+        "shuffle_arrows",
+        "location_pin"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "D7",
+        "D9",
+        "A8",
+        "A18"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DZGU",
+      "zhName": "全队电量我来配",
+      "enName": "The Pace-Setting Plus-One",
+      "head": {
+        "skinMard": "G2",
+        "expression": "warm_smile",
+        "eyeStyle": "sleepy",
+        "headAngle": "slight_down",
+        "mood": [
+          "energized",
+          "rhythmic",
+          "social",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "buzz_fade",
+          "hairColorMard": "H7",
+          "accessory": "none",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "braided_side",
+          "hairColorMard": "G17",
+          "accessory": "earbuds",
+          "makeup": "soft_lip",
+          "headwear": "none"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "metronome",
+        "running_shoe",
+        "water_bottle",
+        "plus_one_ticket",
+        "clock",
+        "route_line",
+        "heart",
+        "checkmark"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "D7",
+        "D9",
+        "A8",
+        "A18",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DZKC",
+      "zhName": "卡点出现气氛王",
+      "enName": "The Perfect-Timing Spark",
+      "head": {
+        "skinMard": "G13",
+        "expression": "bright_grin",
+        "eyeStyle": "soft",
+        "headAngle": "front",
+        "mood": [
+          "energized",
+          "rhythmic",
+          "spark",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "messy_fringe",
+          "hairColorMard": "G8",
+          "accessory": "hairclip",
+          "makeup": "peach_blush",
+          "headwear": "hair_scarf"
+        },
+        "feminine": {
+          "hairStyle": "shoulder_wave",
+          "hairColorMard": "G8",
+          "accessory": "silver_studs",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "faceShape": "heart",
+        "browStyle": "relaxed",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "clock",
+        "spark",
+        "entrance_door",
+        "lightning",
+        "notification",
+        "star",
+        "waving_hand",
+        "ticket"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "D7",
+        "D9",
+        "F2",
+        "A14",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DZKR",
+      "zhName": "临场加戏永动机",
+      "enName": "The Plot-Twist Machine",
+      "head": {
+        "skinMard": "G19",
+        "expression": "wink",
+        "eyeStyle": "wide",
+        "headAngle": "slight_side",
+        "mood": [
+          "energized",
+          "rhythmic",
+          "spark",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "undercut",
+          "hairColorMard": "G17",
+          "accessory": "star_clip",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "messy_bun",
+          "hairColorMard": "H7",
+          "accessory": "clear_frames",
+          "makeup": "peach_blush",
+          "headwear": "none"
+        },
+        "faceShape": "soft_square",
+        "browStyle": "straight",
+        "noseStyle": "two_pixel",
+        "cheekDetail": "under_eye_dot"
+      },
+      "elements": [
+        "shuffle_arrows",
+        "dice",
+        "broken_route",
+        "lightning",
+        "surprise_box",
+        "location_pin",
+        "confetti",
+        "switch_toggle"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "D7",
+        "D9",
+        "F2",
+        "A14"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DZKU",
+      "zhName": "慢启动但超长待机",
+      "enName": "The Slow-Burn Marathoner",
+      "head": {
+        "skinMard": "G18",
+        "expression": "open_laugh",
+        "eyeStyle": "round",
+        "headAngle": "slight_down",
+        "mood": [
+          "energized",
+          "rhythmic",
+          "spark",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "short_taper",
+          "hairColorMard": "F11",
+          "accessory": "earbuds",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "half_up",
+          "hairColorMard": "F11",
+          "accessory": "single_ear_cuff",
+          "makeup": "freckles",
+          "headwear": "none"
+        },
+        "faceShape": "oval",
+        "browStyle": "soft_arch",
+        "noseStyle": "soft_angle",
+        "cheekDetail": "none"
+      },
+      "elements": [
+        "marathon_shoe",
+        "slow_flame",
+        "water_bottle",
+        "timer",
+        "battery",
+        "route_line",
+        "medal",
+        "tea_cup"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "D7",
+        "D9",
+        "F2",
+        "A14",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DZLC",
+      "zhName": "接话永远正好",
+      "enName": "The Timing Whisperer",
+      "head": {
+        "skinMard": "G4",
+        "expression": "focused_soft",
+        "eyeStyle": "bright",
+        "headAngle": "front",
+        "mood": [
+          "energized",
+          "rhythmic",
+          "listener",
+          "clear"
+        ],
+        "masculine": {
+          "hairStyle": "wavy_medium",
+          "hairColorMard": "H7",
+          "accessory": "nose_stud",
+          "makeup": "none",
+          "headwear": "cap"
+        },
+        "feminine": {
+          "hairStyle": "long_straight",
+          "hairColorMard": "G17",
+          "accessory": "headphones",
+          "makeup": "under_eye_dot",
+          "headwear": "none"
+        },
+        "faceShape": "soft_oval",
+        "browStyle": "high_arch",
+        "noseStyle": "dot",
+        "cheekDetail": "soft_blush"
+      },
+      "elements": [
+        "metronome",
+        "chat_bubble",
+        "clock",
+        "ear",
+        "wave_line",
+        "calendar",
+        "pause_button",
+        "soft_bell"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "D7",
+        "D9",
+        "E1",
+        "E12",
+        "M2",
+        "B11"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DZLR",
+      "zhName": "路线变了照样陪跑",
+      "enName": "The Detour-Proof Wingmate",
+      "head": {
+        "skinMard": "G12",
+        "expression": "curious_side",
+        "eyeStyle": "side_glance",
+        "headAngle": "slight_side",
+        "mood": [
+          "energized",
+          "rhythmic",
+          "listener",
+          "adaptive"
+        ],
+        "masculine": {
+          "hairStyle": "middle_part",
+          "hairColorMard": "G8",
+          "accessory": "gold_hoops",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "pixie",
+          "hairColorMard": "G8",
+          "accessory": "round_glasses",
+          "makeup": "graphic_liner",
+          "headwear": "none"
+        },
+        "faceShape": "round",
+        "browStyle": "thick",
+        "noseStyle": "tiny_triangle",
+        "cheekDetail": "freckles"
+      },
+      "elements": [
+        "detour_sign",
+        "compass",
+        "two_people",
+        "umbrella",
+        "route_line",
+        "tool",
+        "location_pin",
+        "checkmark"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "D7",
+        "D9",
+        "E1",
+        "E12"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    },
+    {
+      "code": "DZLU",
+      "zhName": "默契型续航搭子",
+      "enName": "The Long-Haul Bestie",
+      "head": {
+        "skinMard": "G9",
+        "expression": "serene",
+        "eyeStyle": "almond",
+        "headAngle": "slight_down",
+        "mood": [
+          "energized",
+          "rhythmic",
+          "listener",
+          "steady"
+        ],
+        "masculine": {
+          "hairStyle": "curly_top",
+          "hairColorMard": "G17",
+          "accessory": "single_ear_cuff",
+          "makeup": "none",
+          "headwear": "none"
+        },
+        "feminine": {
+          "hairStyle": "low_ponytail",
+          "hairColorMard": "H7",
+          "accessory": "nose_stud",
+          "makeup": "under_eye_dot",
+          "headwear": "cap"
+        },
+        "faceShape": "angular_soft",
+        "browStyle": "short",
+        "noseStyle": "short_bridge",
+        "cheekDetail": "beauty_mark"
+      },
+      "elements": [
+        "long_route",
+        "backpack",
+        "tea_cup",
+        "battery",
+        "heart",
+        "two_seats",
+        "umbrella",
+        "sunrise"
+      ],
+      "accentMard": [
+        "A10",
+        "F13",
+        "D7",
+        "D9",
+        "E1",
+        "E12",
+        "C28",
+        "M4"
+      ],
+      "renderPriority": {
+        "hero": "center_head",
+        "surroundingOrder": [
+          "NW",
+          "N",
+          "NE",
+          "W",
+          "E",
+          "SW",
+          "S",
+          "SE"
+        ],
+        "mustPreserveExactElements": true
+      }
+    }
+  ]
+}

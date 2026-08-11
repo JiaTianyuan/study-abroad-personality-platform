@@ -1,0 +1,3740 @@
+{
+  "project": "ROAMTYPE",
+  "version": "asset-production-manifest-v2",
+  "source_spec": "roamtype-square-portrait-v2",
+  "summary": {
+    "personality_types": 81,
+    "presentations_per_type": 2,
+    "portrait_assets": 162,
+    "perler_png_assets": 162,
+    "perler_json_assets": 162
+  },
+  "entries": [
+    {
+      "code": "NWGC",
+      "name_zh": "人形留学项目经理",
+      "name_en": "The Groupchat General",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwgc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nwgc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwgc-masculine-perler.png",
+        "json_filename": "nwgc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwgc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwgc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWGC",
+      "name_zh": "人形留学项目经理",
+      "name_en": "The Groupchat General",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwgc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nwgc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwgc-feminine-perler.png",
+        "json_filename": "nwgc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwgc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwgc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWGR",
+      "name_zh": "Plan B总指挥",
+      "name_en": "The Backup Plan Dealer",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwgr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nwgr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwgr-masculine-perler.png",
+        "json_filename": "nwgr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwgr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwgr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWGR",
+      "name_zh": "Plan B总指挥",
+      "name_en": "The Backup Plan Dealer",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwgr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nwgr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwgr-feminine-perler.png",
+        "json_filename": "nwgr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwgr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwgr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWGU",
+      "name_zh": "行程表压舱石",
+      "name_en": "The Itinerary Anchor",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwgu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nwgu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwgu-masculine-perler.png",
+        "json_filename": "nwgu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwgu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwgu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWGU",
+      "name_zh": "行程表压舱石",
+      "name_en": "The Itinerary Anchor",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwgu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nwgu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwgu-feminine-perler.png",
+        "json_filename": "nwgu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwgu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwgu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWKC",
+      "name_zh": "破冰环节课代表",
+      "name_en": "The Icebreaker-in-Chief",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwkc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nwkc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwkc-masculine-perler.png",
+        "json_filename": "nwkc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwkc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwkc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWKC",
+      "name_zh": "破冰环节课代表",
+      "name_en": "The Icebreaker-in-Chief",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwkc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nwkc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwkc-feminine-perler.png",
+        "json_filename": "nwkc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwkc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwkc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWKR",
+      "name_zh": "计划崩了还能主持",
+      "name_en": "The Pivot Party Host",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwkr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nwkr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwkr-masculine-perler.png",
+        "json_filename": "nwkr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwkr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwkr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWKR",
+      "name_zh": "计划崩了还能主持",
+      "name_en": "The Pivot Party Host",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwkr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nwkr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwkr-feminine-perler.png",
+        "json_filename": "nwkr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwkr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwkr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWKU",
+      "name_zh": "冷场缓冲带",
+      "name_en": "The Awkward-Silence Whisperer",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwku-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nwku-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwku-masculine-perler.png",
+        "json_filename": "nwku-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwku-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwku-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWKU",
+      "name_zh": "冷场缓冲带",
+      "name_en": "The Awkward-Silence Whisperer",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwku-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nwku-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwku-feminine-perler.png",
+        "json_filename": "nwku-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwku-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwku-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWLC",
+      "name_zh": "群聊上下文考古王",
+      "name_en": "The Receipts Librarian",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwlc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nwlc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwlc-masculine-perler.png",
+        "json_filename": "nwlc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwlc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwlc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWLC",
+      "name_zh": "群聊上下文考古王",
+      "name_en": "The Receipts Librarian",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwlc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nwlc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwlc-feminine-perler.png",
+        "json_filename": "nwlc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwlc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwlc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWLR",
+      "name_zh": "温柔版Plan B",
+      "name_en": "The Soft-Pivot Friend",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwlr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nwlr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwlr-masculine-perler.png",
+        "json_filename": "nwlr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwlr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwlr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWLR",
+      "name_zh": "温柔版Plan B",
+      "name_en": "The Soft-Pivot Friend",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwlr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nwlr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwlr-feminine-perler.png",
+        "json_filename": "nwlr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwlr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwlr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWLU",
+      "name_zh": "大家都先别慌",
+      "name_en": "The Human Deep Breath",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwlu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nwlu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwlu-masculine-perler.png",
+        "json_filename": "nwlu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwlu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwlu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NWLU",
+      "name_zh": "大家都先别慌",
+      "name_en": "The Human Deep Breath",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nwlu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nwlu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nwlu-feminine-perler.png",
+        "json_filename": "nwlu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nwlu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nwlu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXGC",
+      "name_zh": "攻略模板批发商",
+      "name_en": "The Spreadsheet Matchmaker",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxgc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nxgc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxgc-masculine-perler.png",
+        "json_filename": "nxgc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxgc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxgc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXGC",
+      "name_zh": "攻略模板批发商",
+      "name_en": "The Spreadsheet Matchmaker",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxgc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nxgc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxgc-feminine-perler.png",
+        "json_filename": "nxgc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxgc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxgc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXGR",
+      "name_zh": "一键建群外挂",
+      "name_en": "The Shortcut Ringleader",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxgr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nxgr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxgr-masculine-perler.png",
+        "json_filename": "nxgr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxgr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxgr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXGR",
+      "name_zh": "一键建群外挂",
+      "name_en": "The Shortcut Ringleader",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxgr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nxgr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxgr-feminine-perler.png",
+        "json_filename": "nxgr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxgr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxgr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXGU",
+      "name_zh": "一条消息就成局",
+      "name_en": "The Low-Key Ringleader",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxgu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nxgu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxgu-masculine-perler.png",
+        "json_filename": "nxgu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxgu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxgu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXGU",
+      "name_zh": "一条消息就成局",
+      "name_en": "The Low-Key Ringleader",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxgu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nxgu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxgu-feminine-perler.png",
+        "json_filename": "nxgu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxgu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxgu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXKC",
+      "name_zh": "话题快捷键本键",
+      "name_en": "The Conversation Cheat Code",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxkc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nxkc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxkc-masculine-perler.png",
+        "json_filename": "nxkc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxkc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxkc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXKC",
+      "name_zh": "话题快捷键本键",
+      "name_en": "The Conversation Cheat Code",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxkc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nxkc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxkc-feminine-perler.png",
+        "json_filename": "nxkc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxkc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxkc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXKR",
+      "name_zh": "冷场刷新键",
+      "name_en": "The Vibe Reset Button",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxkr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nxkr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxkr-masculine-perler.png",
+        "json_filename": "nxkr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxkr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxkr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXKR",
+      "name_zh": "冷场刷新键",
+      "name_en": "The Vibe Reset Button",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxkr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nxkr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxkr-feminine-perler.png",
+        "json_filename": "nxkr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxkr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxkr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXKU",
+      "name_zh": "三句话破冰流",
+      "name_en": "The Soft-Launch Charmer",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxku-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nxku-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxku-masculine-perler.png",
+        "json_filename": "nxku-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxku-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxku-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXKU",
+      "name_zh": "三句话破冰流",
+      "name_en": "The Soft-Launch Charmer",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxku-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nxku-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxku-feminine-perler.png",
+        "json_filename": "nxku-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxku-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxku-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXLC",
+      "name_zh": "人际信号说明书",
+      "name_en": "The Social Decoder Ring",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxlc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nxlc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxlc-masculine-perler.png",
+        "json_filename": "nxlc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxlc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxlc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXLC",
+      "name_zh": "人际信号说明书",
+      "name_en": "The Social Decoder Ring",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxlc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nxlc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxlc-feminine-perler.png",
+        "json_filename": "nxlc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxlc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxlc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXLR",
+      "name_zh": "聊不动就换频道",
+      "name_en": "The Quiet Pivot",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxlr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nxlr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxlr-masculine-perler.png",
+        "json_filename": "nxlr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxlr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxlr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXLR",
+      "name_zh": "聊不动就换频道",
+      "name_en": "The Quiet Pivot",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxlr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nxlr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxlr-feminine-perler.png",
+        "json_filename": "nxlr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxlr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxlr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXLU",
+      "name_zh": "社交省电常驻户",
+      "name_en": "The Social Battery Saver",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxlu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nxlu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxlu-masculine-perler.png",
+        "json_filename": "nxlu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxlu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxlu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NXLU",
+      "name_zh": "社交省电常驻户",
+      "name_en": "The Social Battery Saver",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nxlu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nxlu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nxlu-feminine-perler.png",
+        "json_filename": "nxlu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nxlu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nxlu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZGC",
+      "name_zh": "DDL饭局双开王",
+      "name_en": "The Deadline Dinner Diplomat",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzgc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nzgc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzgc-masculine-perler.png",
+        "json_filename": "nzgc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzgc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzgc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZGC",
+      "name_zh": "DDL饭局双开王",
+      "name_en": "The Deadline Dinner Diplomat",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzgc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nzgc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzgc-feminine-perler.png",
+        "json_filename": "nzgc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzgc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzgc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZGR",
+      "name_zh": "说改期就改期的局长",
+      "name_en": "The Rain-Check Ringleader",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzgr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nzgr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzgr-masculine-perler.png",
+        "json_filename": "nzgr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzgr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzgr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZGR",
+      "name_zh": "说改期就改期的局长",
+      "name_en": "The Rain-Check Ringleader",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzgr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nzgr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzgr-feminine-perler.png",
+        "json_filename": "nzgr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzgr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzgr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZGU",
+      "name_zh": "行程松但人不散",
+      "name_en": "The Loose-Plan Anchor",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzgu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nzgu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzgu-masculine-perler.png",
+        "json_filename": "nzgu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzgu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzgu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZGU",
+      "name_zh": "行程松但人不散",
+      "name_en": "The Loose-Plan Anchor",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzgu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nzgu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzgu-feminine-perler.png",
+        "json_filename": "nzgu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzgu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzgu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZKC",
+      "name_zh": "卡点出现显眼包",
+      "name_en": "The Perfect-Timing Menace",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzkc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nzkc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzkc-masculine-perler.png",
+        "json_filename": "nzkc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzkc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzkc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZKC",
+      "name_zh": "卡点出现显眼包",
+      "name_en": "The Perfect-Timing Menace",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzkc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nzkc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzkc-feminine-perler.png",
+        "json_filename": "nzkc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzkc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzkc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZKR",
+      "name_zh": "转场比翻书还快",
+      "name_en": "The Plot-Twist Host",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzkr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nzkr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzkr-masculine-perler.png",
+        "json_filename": "nzkr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzkr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzkr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZKR",
+      "name_zh": "转场比翻书还快",
+      "name_en": "The Plot-Twist Host",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzkr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nzkr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzkr-feminine-perler.png",
+        "json_filename": "nzkr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzkr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzkr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZKU",
+      "name_zh": "慢热但负责热场",
+      "name_en": "The Slow-Burn Hype Friend",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzku-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nzku-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzku-masculine-perler.png",
+        "json_filename": "nzku-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzku-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzku-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZKU",
+      "name_zh": "慢热但负责热场",
+      "name_en": "The Slow-Burn Hype Friend",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzku-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nzku-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzku-feminine-perler.png",
+        "json_filename": "nzku-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzku-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzku-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZLC",
+      "name_zh": "回消息自带节拍器",
+      "name_en": "The Perfect-Timing Texter",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzlc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nzlc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzlc-masculine-perler.png",
+        "json_filename": "nzlc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzlc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzlc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZLC",
+      "name_zh": "回消息自带节拍器",
+      "name_en": "The Perfect-Timing Texter",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzlc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nzlc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzlc-feminine-perler.png",
+        "json_filename": "nzlc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzlc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzlc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZLR",
+      "name_zh": "计划变了我都在",
+      "name_en": "The Go-With-It Wingmate",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzlr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nzlr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzlr-masculine-perler.png",
+        "json_filename": "nzlr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzlr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzlr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZLR",
+      "name_zh": "计划变了我都在",
+      "name_en": "The Go-With-It Wingmate",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzlr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nzlr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzlr-feminine-perler.png",
+        "json_filename": "nzlr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzlr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzlr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZLU",
+      "name_zh": "人群里的软着陆",
+      "name_en": "The Soft-Landing Plus-One",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzlu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/nzlu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzlu-masculine-perler.png",
+        "json_filename": "nzlu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzlu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzlu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "NZLU",
+      "name_zh": "人群里的软着陆",
+      "name_en": "The Soft-Landing Plus-One",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "nzlu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/nzlu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "nzlu-feminine-perler.png",
+        "json_filename": "nzlu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/nzlu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/nzlu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWGC",
+      "name_zh": "选项表格建群王",
+      "name_en": "The Poll-and-Plan Captain",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwgc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bwgc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwgc-masculine-perler.png",
+        "json_filename": "bwgc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwgc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwgc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWGC",
+      "name_zh": "选项表格建群王",
+      "name_en": "The Poll-and-Plan Captain",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwgc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bwgc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwgc-feminine-perler.png",
+        "json_filename": "bwgc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwgc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwgc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWGR",
+      "name_zh": "试完三家立刻开团",
+      "name_en": "The Taste-Test Ringleader",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwgr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bwgr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwgr-masculine-perler.png",
+        "json_filename": "bwgr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwgr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwgr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWGR",
+      "name_zh": "试完三家立刻开团",
+      "name_en": "The Taste-Test Ringleader",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwgr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bwgr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwgr-feminine-perler.png",
+        "json_filename": "bwgr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwgr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwgr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWGU",
+      "name_zh": "大家慢慢选别急",
+      "name_en": "The No-Rush Organizer",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwgu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bwgu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwgu-masculine-perler.png",
+        "json_filename": "bwgu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwgu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwgu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWGU",
+      "name_zh": "大家慢慢选别急",
+      "name_en": "The No-Rush Organizer",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwgu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bwgu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwgu-feminine-perler.png",
+        "json_filename": "bwgu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwgu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwgu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWKC",
+      "name_zh": "好玩的都要试一圈",
+      "name_en": "The Vibe Scout",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwkc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bwkc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwkc-masculine-perler.png",
+        "json_filename": "bwkc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwkc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwkc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWKC",
+      "name_zh": "好玩的都要试一圈",
+      "name_en": "The Vibe Scout",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwkc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bwkc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwkc-feminine-perler.png",
+        "json_filename": "bwkc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwkc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwkc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWKR",
+      "name_zh": "哪里好玩往哪拐",
+      "name_en": "The Good-Time Scout",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwkr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bwkr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwkr-masculine-perler.png",
+        "json_filename": "bwkr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwkr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwkr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWKR",
+      "name_zh": "哪里好玩往哪拐",
+      "name_en": "The Good-Time Scout",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwkr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bwkr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwkr-feminine-perler.png",
+        "json_filename": "bwkr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwkr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwkr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWKU",
+      "name_zh": "先逛熟了再开麦",
+      "name_en": "The Warm-Up Wanderer",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwku-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bwku-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwku-masculine-perler.png",
+        "json_filename": "bwku-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwku-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwku-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWKU",
+      "name_zh": "先逛熟了再开麦",
+      "name_en": "The Warm-Up Wanderer",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwku-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bwku-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwku-feminine-perler.png",
+        "json_filename": "bwku-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwku-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwku-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWLC",
+      "name_zh": "全群意见拼图王",
+      "name_en": "The Groupchat Anthropologist",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwlc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bwlc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwlc-masculine-perler.png",
+        "json_filename": "bwlc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwlc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwlc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWLC",
+      "name_zh": "全群意见拼图王",
+      "name_en": "The Groupchat Anthropologist",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwlc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bwlc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwlc-feminine-perler.png",
+        "json_filename": "bwlc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwlc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwlc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWLR",
+      "name_zh": "看完反馈再换台",
+      "name_en": "The Read-the-Room Reroute",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwlr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bwlr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwlr-masculine-perler.png",
+        "json_filename": "bwlr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwlr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwlr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWLR",
+      "name_zh": "看完反馈再换台",
+      "name_en": "The Read-the-Room Reroute",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwlr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bwlr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwlr-feminine-perler.png",
+        "json_filename": "bwlr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwlr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwlr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWLU",
+      "name_zh": "角落观察常驻嘉宾",
+      "name_en": "The Quiet Corner Regular",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwlu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bwlu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwlu-masculine-perler.png",
+        "json_filename": "bwlu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwlu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwlu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BWLU",
+      "name_zh": "角落观察常驻嘉宾",
+      "name_en": "The Quiet Corner Regular",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bwlu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bwlu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bwlu-feminine-perler.png",
+        "json_filename": "bwlu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bwlu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bwlu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXGC",
+      "name_zh": "攻略看十篇群建三个",
+      "name_en": "The Tab-Hoarding Host",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxgc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bxgc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxgc-masculine-perler.png",
+        "json_filename": "bxgc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxgc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxgc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXGC",
+      "name_zh": "攻略看十篇群建三个",
+      "name_en": "The Tab-Hoarding Host",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxgc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bxgc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxgc-feminine-perler.png",
+        "json_filename": "bxgc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxgc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxgc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXGR",
+      "name_zh": "好用就拉群本群",
+      "name_en": "The Find-It-Share-It Friend",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxgr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bxgr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxgr-masculine-perler.png",
+        "json_filename": "bxgr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxgr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxgr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXGR",
+      "name_zh": "好用就拉群本群",
+      "name_en": "The Find-It-Share-It Friend",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxgr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bxgr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxgr-feminine-perler.png",
+        "json_filename": "bxgr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxgr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxgr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXGU",
+      "name_zh": "随缘搭子匹配成功",
+      "name_en": "The Zero-Pressure Plus-One",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxgu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bxgu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxgu-masculine-perler.png",
+        "json_filename": "bxgu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxgu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxgu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXGU",
+      "name_zh": "随缘搭子匹配成功",
+      "name_en": "The Zero-Pressure Plus-One",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxgu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bxgu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxgu-feminine-perler.png",
+        "json_filename": "bxgu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxgu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxgu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXKC",
+      "name_zh": "新鲜事自动播报",
+      "name_en": "The “You Have to See This” Friend",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxkc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bxkc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxkc-masculine-perler.png",
+        "json_filename": "bxkc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxkc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxkc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXKC",
+      "name_zh": "新鲜事自动播报",
+      "name_en": "The “You Have to See This” Friend",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxkc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bxkc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxkc-feminine-perler.png",
+        "json_filename": "bxkc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxkc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxkc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXKR",
+      "name_zh": "话题热哪儿往哪儿",
+      "name_en": "The Topic-Hopping Gremlin",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxkr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bxkr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxkr-masculine-perler.png",
+        "json_filename": "bxkr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxkr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxkr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXKR",
+      "name_zh": "话题热哪儿往哪儿",
+      "name_en": "The Topic-Hopping Gremlin",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxkr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bxkr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxkr-feminine-perler.png",
+        "json_filename": "bxkr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxkr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxkr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXKU",
+      "name_zh": "小声试麦大成功",
+      "name_en": "The Low-Key Icebreaker",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxku-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bxku-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxku-masculine-perler.png",
+        "json_filename": "bxku-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxku-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxku-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXKU",
+      "name_zh": "小声试麦大成功",
+      "name_en": "The Low-Key Icebreaker",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxku-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bxku-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxku-feminine-perler.png",
+        "json_filename": "bxku-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxku-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxku-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXLC",
+      "name_zh": "人群细节收藏家",
+      "name_en": "The People-Watching Archivist",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxlc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bxlc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxlc-masculine-perler.png",
+        "json_filename": "bxlc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxlc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxlc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXLC",
+      "name_zh": "人群细节收藏家",
+      "name_en": "The People-Watching Archivist",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxlc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bxlc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxlc-feminine-perler.png",
+        "json_filename": "bxlc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxlc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxlc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXLR",
+      "name_zh": "看脸色自动换台",
+      "name_en": "The Read-the-Room Surfer",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxlr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bxlr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxlr-masculine-perler.png",
+        "json_filename": "bxlr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxlr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxlr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXLR",
+      "name_zh": "看脸色自动换台",
+      "name_en": "The Read-the-Room Surfer",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxlr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bxlr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxlr-feminine-perler.png",
+        "json_filename": "bxlr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxlr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxlr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXLU",
+      "name_zh": "角落位也能聊整晚",
+      "name_en": "The Corner-Seat Confidant",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxlu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bxlu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxlu-masculine-perler.png",
+        "json_filename": "bxlu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxlu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxlu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BXLU",
+      "name_zh": "角落位也能聊整晚",
+      "name_en": "The Corner-Seat Confidant",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bxlu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bxlu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bxlu-feminine-perler.png",
+        "json_filename": "bxlu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bxlu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bxlu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZGC",
+      "name_zh": "周末局投票发起人",
+      "name_en": "The Weekend Poll Starter",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzgc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bzgc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzgc-masculine-perler.png",
+        "json_filename": "bzgc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzgc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzgc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZGC",
+      "name_zh": "周末局投票发起人",
+      "name_en": "The Weekend Poll Starter",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzgc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bzgc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzgc-feminine-perler.png",
+        "json_filename": "bzgc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzgc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzgc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZGR",
+      "name_zh": "临时起意也能成团",
+      "name_en": "The Pop-Up Plan Magnet",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzgr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bzgr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzgr-masculine-perler.png",
+        "json_filename": "bzgr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzgr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzgr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZGR",
+      "name_zh": "临时起意也能成团",
+      "name_en": "The Pop-Up Plan Magnet",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzgr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bzgr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzgr-feminine-perler.png",
+        "json_filename": "bzgr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzgr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzgr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZGU",
+      "name_zh": "松弛感组局代表",
+      "name_en": "The Casual Hangout MVP",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzgu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bzgu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzgu-masculine-perler.png",
+        "json_filename": "bzgu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzgu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzgu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZGU",
+      "name_zh": "松弛感组局代表",
+      "name_en": "The Casual Hangout MVP",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzgu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bzgu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzgu-feminine-perler.png",
+        "json_filename": "bzgu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzgu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzgu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZKC",
+      "name_zh": "人多的地方有信号",
+      "name_en": "The Scene-Seeking Satellite",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzkc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bzkc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzkc-masculine-perler.png",
+        "json_filename": "bzkc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzkc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzkc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZKC",
+      "name_zh": "人多的地方有信号",
+      "name_en": "The Scene-Seeking Satellite",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzkc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bzkc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzkc-feminine-perler.png",
+        "json_filename": "bzkc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzkc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzkc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZKR",
+      "name_zh": "气氛一到立刻转场",
+      "name_en": "The Vibe-Chasing Wildcard",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzkr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bzkr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzkr-masculine-perler.png",
+        "json_filename": "bzkr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzkr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzkr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZKR",
+      "name_zh": "气氛一到立刻转场",
+      "name_en": "The Vibe-Chasing Wildcard",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzkr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bzkr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzkr-feminine-perler.png",
+        "json_filename": "bzkr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzkr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzkr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZKU",
+      "name_zh": "混熟之前先热机",
+      "name_en": "The Slow-Burn Plus-One",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzku-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bzku-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzku-masculine-perler.png",
+        "json_filename": "bzku-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzku-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzku-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZKU",
+      "name_zh": "混熟之前先热机",
+      "name_en": "The Slow-Burn Plus-One",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzku-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bzku-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzku-feminine-perler.png",
+        "json_filename": "bzku-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzku-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzku-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZLC",
+      "name_zh": "八个群同时接得住",
+      "name_en": "The Multi-Chat Listener",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzlc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bzlc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzlc-masculine-perler.png",
+        "json_filename": "bzlc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzlc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzlc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZLC",
+      "name_zh": "八个群同时接得住",
+      "name_en": "The Multi-Chat Listener",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzlc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bzlc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzlc-feminine-perler.png",
+        "json_filename": "bzlc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzlc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzlc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZLR",
+      "name_zh": "搭子换了也能接上",
+      "name_en": "The Social Shape-Shifter",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzlr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bzlr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzlr-masculine-perler.png",
+        "json_filename": "bzlr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzlr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzlr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZLR",
+      "name_zh": "搭子换了也能接上",
+      "name_en": "The Social Shape-Shifter",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzlr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bzlr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzlr-feminine-perler.png",
+        "json_filename": "bzlr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzlr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzlr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZLU",
+      "name_zh": "边缘位最佳陪聊",
+      "name_en": "The Side-Seat Bestie",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzlu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/bzlu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzlu-masculine-perler.png",
+        "json_filename": "bzlu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzlu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzlu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "BZLU",
+      "name_zh": "边缘位最佳陪聊",
+      "name_en": "The Side-Seat Bestie",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "bzlu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/bzlu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "bzlu-feminine-perler.png",
+        "json_filename": "bzlu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/bzlu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/bzlu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWGC",
+      "name_zh": "落地即开工总指挥",
+      "name_en": "The Day-One Ringleader",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwgc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dwgc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwgc-masculine-perler.png",
+        "json_filename": "dwgc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwgc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwgc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWGC",
+      "name_zh": "落地即开工总指挥",
+      "name_en": "The Day-One Ringleader",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwgc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dwgc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwgc-feminine-perler.png",
+        "json_filename": "dwgc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwgc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwgc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWGR",
+      "name_zh": "边走边改路线王",
+      "name_en": "The Moving-Target Captain",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwgr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dwgr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwgr-masculine-perler.png",
+        "json_filename": "dwgr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwgr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwgr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWGR",
+      "name_zh": "边走边改路线王",
+      "name_en": "The Moving-Target Captain",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwgr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dwgr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwgr-feminine-perler.png",
+        "json_filename": "dwgr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwgr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwgr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWGU",
+      "name_zh": "现场越乱我越稳",
+      "name_en": "The Chaos-Proof Captain",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwgu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dwgu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwgu-masculine-perler.png",
+        "json_filename": "dwgu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwgu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwgu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWGU",
+      "name_zh": "现场越乱我越稳",
+      "name_en": "The Chaos-Proof Captain",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwgu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dwgu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwgu-feminine-perler.png",
+        "json_filename": "dwgu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwgu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwgu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWKC",
+      "name_zh": "开场三分钟显眼包",
+      "name_en": "The Instant Main Character",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwkc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dwkc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwkc-masculine-perler.png",
+        "json_filename": "dwkc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwkc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwkc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWKC",
+      "name_zh": "开场三分钟显眼包",
+      "name_en": "The Instant Main Character",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwkc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dwkc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwkc-feminine-perler.png",
+        "json_filename": "dwkc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwkc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwkc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWKR",
+      "name_zh": "计划崩了接着嗨",
+      "name_en": "The Improv Party MVP",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwkr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dwkr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwkr-masculine-perler.png",
+        "json_filename": "dwkr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwkr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwkr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWKR",
+      "name_zh": "计划崩了接着嗨",
+      "name_en": "The Improv Party MVP",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwkr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dwkr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwkr-feminine-perler.png",
+        "json_filename": "dwkr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwkr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwkr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWKU",
+      "name_zh": "热场但绝不炸场",
+      "name_en": "The Responsible Hype Friend",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwku-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dwku-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwku-masculine-perler.png",
+        "json_filename": "dwku-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwku-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwku-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWKU",
+      "name_zh": "热场但绝不炸场",
+      "name_en": "The Responsible Hype Friend",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwku-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dwku-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwku-feminine-perler.png",
+        "json_filename": "dwku-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwku-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwku-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWLC",
+      "name_zh": "现场谁缺手我补位",
+      "name_en": "The First to Pitch In",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwlc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dwlc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwlc-masculine-perler.png",
+        "json_filename": "dwlc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwlc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwlc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWLC",
+      "name_zh": "现场谁缺手我补位",
+      "name_en": "The First to Pitch In",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwlc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dwlc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwlc-feminine-perler.png",
+        "json_filename": "dwlc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwlc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwlc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWLR",
+      "name_zh": "边接话边救场",
+      "name_en": "The Live-Fix Friend",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwlr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dwlr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwlr-masculine-perler.png",
+        "json_filename": "dwlr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwlr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwlr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWLR",
+      "name_zh": "边接话边救场",
+      "name_en": "The Live-Fix Friend",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwlr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dwlr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwlr-feminine-perler.png",
+        "json_filename": "dwlr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwlr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwlr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWLU",
+      "name_zh": "默默把全场接住",
+      "name_en": "The Human Safety Net",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwlu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dwlu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwlu-masculine-perler.png",
+        "json_filename": "dwlu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwlu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwlu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DWLU",
+      "name_zh": "默默把全场接住",
+      "name_en": "The Human Safety Net",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dwlu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dwlu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dwlu-feminine-perler.png",
+        "json_filename": "dwlu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dwlu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dwlu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXGC",
+      "name_zh": "一上手就建流程",
+      "name_en": "The “There’s an Easier Way” Friend",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxgc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dxgc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxgc-masculine-perler.png",
+        "json_filename": "dxgc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxgc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxgc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXGC",
+      "name_zh": "一上手就建流程",
+      "name_en": "The “There’s an Easier Way” Friend",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxgc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dxgc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxgc-feminine-perler.png",
+        "json_filename": "dxgc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxgc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxgc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXGR",
+      "name_zh": "现做现改还能组队",
+      "name_en": "The Live-Edit Ringleader",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxgr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dxgr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxgr-masculine-perler.png",
+        "json_filename": "dxgr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxgr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxgr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXGR",
+      "name_zh": "现做现改还能组队",
+      "name_en": "The Live-Edit Ringleader",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxgr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dxgr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxgr-feminine-perler.png",
+        "json_filename": "dxgr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxgr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxgr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXGU",
+      "name_zh": "少说两句直接搭把手",
+      "name_en": "The No-Fuss Teammate",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxgu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dxgu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxgu-masculine-perler.png",
+        "json_filename": "dxgu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxgu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxgu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXGU",
+      "name_zh": "少说两句直接搭把手",
+      "name_en": "The No-Fuss Teammate",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxgu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dxgu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxgu-feminine-perler.png",
+        "json_filename": "dxgu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxgu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxgu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXKC",
+      "name_zh": "边做边把全场聊热",
+      "name_en": "The Hands-On Hype Machine",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxkc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dxkc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxkc-masculine-perler.png",
+        "json_filename": "dxkc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxkc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxkc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXKC",
+      "name_zh": "边做边把全场聊热",
+      "name_en": "The Hands-On Hype Machine",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxkc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dxkc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxkc-feminine-perler.png",
+        "json_filename": "dxkc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxkc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxkc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXKR",
+      "name_zh": "当场换梗救场王",
+      "name_en": "The Improv Reset Button",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxkr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dxkr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxkr-masculine-perler.png",
+        "json_filename": "dxkr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxkr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxkr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXKR",
+      "name_zh": "当场换梗救场王",
+      "name_en": "The Improv Reset Button",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxkr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dxkr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxkr-feminine-perler.png",
+        "json_filename": "dxkr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxkr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxkr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXKU",
+      "name_zh": "低音量行动派",
+      "name_en": "The Quiet Spark Plug",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxku-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dxku-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxku-masculine-perler.png",
+        "json_filename": "dxku-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxku-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxku-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXKU",
+      "name_zh": "低音量行动派",
+      "name_en": "The Quiet Spark Plug",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxku-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dxku-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxku-feminine-perler.png",
+        "json_filename": "dxku-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxku-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxku-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXLC",
+      "name_zh": "手上不停嘴上接球",
+      "name_en": "The Multitasking Listener",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxlc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dxlc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxlc-masculine-perler.png",
+        "json_filename": "dxlc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxlc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxlc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXLC",
+      "name_zh": "手上不停嘴上接球",
+      "name_en": "The Multitasking Listener",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxlc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dxlc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxlc-feminine-perler.png",
+        "json_filename": "dxlc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxlc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxlc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXLR",
+      "name_zh": "哪里缺人往哪补",
+      "name_en": "The Gap-Filling Wildcard",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxlr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dxlr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxlr-masculine-perler.png",
+        "json_filename": "dxlr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxlr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxlr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXLR",
+      "name_zh": "哪里缺人往哪补",
+      "name_en": "The Gap-Filling Wildcard",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxlr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dxlr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxlr-feminine-perler.png",
+        "json_filename": "dxlr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxlr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxlr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXLU",
+      "name_zh": "默默上手不抢麦",
+      "name_en": "The Quiet Ground Crew",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxlu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dxlu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxlu-masculine-perler.png",
+        "json_filename": "dxlu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxlu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxlu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DXLU",
+      "name_zh": "默默上手不抢麦",
+      "name_en": "The Quiet Ground Crew",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dxlu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dxlu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dxlu-feminine-perler.png",
+        "json_filename": "dxlu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dxlu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dxlu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZGC",
+      "name_zh": "冲刺期自动成团",
+      "name_en": "The Sprint-Week Ringleader",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzgc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dzgc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzgc-masculine-perler.png",
+        "json_filename": "dzgc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzgc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzgc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZGC",
+      "name_zh": "冲刺期自动成团",
+      "name_en": "The Sprint-Week Ringleader",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzgc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dzgc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzgc-feminine-perler.png",
+        "json_filename": "dzgc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzgc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzgc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZGR",
+      "name_zh": "说走就走改道团",
+      "name_en": "The Detour Magnet",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzgr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dzgr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzgr-masculine-perler.png",
+        "json_filename": "dzgr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzgr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzgr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZGR",
+      "name_zh": "说走就走改道团",
+      "name_en": "The Detour Magnet",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzgr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dzgr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzgr-feminine-perler.png",
+        "json_filename": "dzgr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzgr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzgr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZGU",
+      "name_zh": "全队电量我来配",
+      "name_en": "The Pace-Setting Plus-One",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzgu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dzgu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzgu-masculine-perler.png",
+        "json_filename": "dzgu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzgu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzgu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZGU",
+      "name_zh": "全队电量我来配",
+      "name_en": "The Pace-Setting Plus-One",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzgu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dzgu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzgu-feminine-perler.png",
+        "json_filename": "dzgu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzgu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzgu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZKC",
+      "name_zh": "卡点出现气氛王",
+      "name_en": "The Perfect-Timing Spark",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzkc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dzkc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzkc-masculine-perler.png",
+        "json_filename": "dzkc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzkc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzkc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZKC",
+      "name_zh": "卡点出现气氛王",
+      "name_en": "The Perfect-Timing Spark",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzkc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dzkc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzkc-feminine-perler.png",
+        "json_filename": "dzkc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzkc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzkc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZKR",
+      "name_zh": "临场加戏永动机",
+      "name_en": "The Plot-Twist Machine",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzkr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dzkr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzkr-masculine-perler.png",
+        "json_filename": "dzkr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzkr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzkr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZKR",
+      "name_zh": "临场加戏永动机",
+      "name_en": "The Plot-Twist Machine",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzkr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dzkr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzkr-feminine-perler.png",
+        "json_filename": "dzkr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzkr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzkr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZKU",
+      "name_zh": "慢启动但超长待机",
+      "name_en": "The Slow-Burn Marathoner",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzku-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dzku-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzku-masculine-perler.png",
+        "json_filename": "dzku-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzku-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzku-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZKU",
+      "name_zh": "慢启动但超长待机",
+      "name_en": "The Slow-Burn Marathoner",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzku-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dzku-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzku-feminine-perler.png",
+        "json_filename": "dzku-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzku-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzku-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZLC",
+      "name_zh": "接话永远正好",
+      "name_en": "The Timing Whisperer",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzlc-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dzlc-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzlc-masculine-perler.png",
+        "json_filename": "dzlc-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzlc-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzlc-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZLC",
+      "name_zh": "接话永远正好",
+      "name_en": "The Timing Whisperer",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzlc-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dzlc-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzlc-feminine-perler.png",
+        "json_filename": "dzlc-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzlc-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzlc-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZLR",
+      "name_zh": "路线变了照样陪跑",
+      "name_en": "The Detour-Proof Wingmate",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzlr-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dzlr-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzlr-masculine-perler.png",
+        "json_filename": "dzlr-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzlr-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzlr-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZLR",
+      "name_zh": "路线变了照样陪跑",
+      "name_en": "The Detour-Proof Wingmate",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzlr-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dzlr-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzlr-feminine-perler.png",
+        "json_filename": "dzlr-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzlr-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzlr-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZLU",
+      "name_zh": "默契型续航搭子",
+      "name_en": "The Long-Haul Bestie",
+      "presentation": "masculine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzlu-masculine.png",
+        "repo_path": "public/assets/portraits/v2/dzlu-masculine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzlu-masculine-perler.png",
+        "json_filename": "dzlu-masculine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzlu-masculine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzlu-masculine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    },
+    {
+      "code": "DZLU",
+      "name_zh": "默契型续航搭子",
+      "name_en": "The Long-Haul Bestie",
+      "presentation": "feminine",
+      "portrait": {
+        "logical_grid": "48x48",
+        "output_size": "768x768",
+        "format": "png",
+        "background_mard_code": "H13",
+        "filename": "dzlu-feminine.png",
+        "repo_path": "public/assets/portraits/v2/dzlu-feminine.png",
+        "status": "generated-production-candidate-v2"
+      },
+      "perler": {
+        "grid": "48x48",
+        "png_filename": "dzlu-feminine-perler.png",
+        "json_filename": "dzlu-feminine-perler.json",
+        "png_repo_path": "public/assets/perler/v2/dzlu-feminine-perler.png",
+        "json_repo_path": "src/content/perler/v2/dzlu-feminine-perler.json",
+        "status": "generated-production-candidate-v2"
+      }
+    }
+  ]
+}

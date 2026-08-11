@@ -56,6 +56,26 @@ export type {
   AssetProductionManifestEntry,
 } from "./asset-production-manifest-v1";
 export {
+  ASSET_PRODUCTION_MANIFEST_V2_VERSION,
+  ASSET_PRODUCTION_V2_ENTRIES,
+  ROAMTYPE_ASSET_PRODUCTION_MANIFEST_V2,
+} from "./asset-production-manifest-v2";
+export type {
+  AssetProductionManifestV2,
+  AssetProductionManifestV2Entry,
+  AssetProductionV2Status,
+} from "./asset-production-manifest-v2";
+export {
+  ASSET_PRODUCTION_MANIFEST_V3_VERSION,
+  ASSET_PRODUCTION_V3_ENTRIES,
+  ROAMTYPE_ASSET_PRODUCTION_MANIFEST_V3,
+} from "./asset-production-manifest-v3";
+export type {
+  AssetProductionManifestV3,
+  AssetProductionManifestV3Entry,
+  AssetProductionV3Status,
+} from "./asset-production-manifest-v3";
+export {
   BWKC_RESULT,
   BWKC_RESULT_VERSION,
   BZLU_RESULT,

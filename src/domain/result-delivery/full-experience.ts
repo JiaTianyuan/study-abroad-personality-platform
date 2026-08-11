@@ -18,8 +18,8 @@ export type ResultDeliveryContext =
 
 export type ResultImageAsset = Readonly<{
   src: `/${string}`;
-  width: 512;
-  height: 768;
+  width: 512 | 640 | 768 | 960;
+  height: 640 | 768 | 960;
 }>;
 
 /**

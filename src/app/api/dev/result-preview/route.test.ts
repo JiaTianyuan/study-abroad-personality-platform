@@ -67,9 +67,9 @@ describe("development-only result preview route", () => {
       code: "NWGC",
       contentVersion: "nwgc-result-content-v1-candidate.3",
       portraitAsset: {
-        src: "/assets/portraits/v1/nwgc-feminine.png",
-        width: 512,
-        height: 768,
+        src: "/assets/portraits/v3/nwgc-feminine.png",
+        width: 960,
+        height: 960,
       },
       identity: { name: { zhCN: "人形留学项目经理", en: "The Groupchat General" } },
       statePersonalization: { status: "not-authored" },
@@ -99,16 +99,16 @@ describe("development-only result preview route", () => {
 
     expect(response.status).toBe(200);
     expect(payload.portraitAsset).toEqual({
-      src: "/assets/portraits/v1/nwgc-masculine.png",
-      width: 512,
-      height: 768,
+      src: "/assets/portraits/v3/nwgc-masculine.png",
+      width: 960,
+      height: 960,
     });
     expect(payload.perlerStatus).toEqual({
       status: "included-asset",
       asset: {
-        src: "/assets/perler/v1/nwgc-masculine-perler.png",
-        width: 512,
-        height: 768,
+        src: "/assets/perler/v3/nwgc-masculine.png",
+        width: 640,
+        height: 640,
       },
     });
   });
