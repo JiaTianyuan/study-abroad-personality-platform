@@ -19,16 +19,6 @@ function modeResponseHeaders(): HeadersInit {
 export async function proxy(request: NextRequest) {
   const mode = getSiteMode();
   const pathname = request.nextUrl.pathname;
-  console.log(
-    "ROAMTYPE_RUNTIME_DIAGNOSTIC",
-    JSON.stringify({
-      siteModePresent: process.env.SITE_MODE !== undefined,
-      siteModeValue: JSON.stringify(process.env.SITE_MODE ?? null),
-      nodeEnv: process.env.NODE_ENV ?? null,
-      resolvedMode: mode,
-      pathname,
-    }),
-  );
   const privateAuthenticated = await verifyPrivateAccessCookie(
     request.cookies.get(PRIVATE_ACCESS_COOKIE_NAME)?.value,
   );
