@@ -24,6 +24,6 @@ git diff --check
 
 ## Portfolio release status
 
-486 automated tests passing at the portfolio release.
+487 automated tests passing at the portfolio release.
 
 No coverage badge is published unless it can be verified as accurate and relevant.

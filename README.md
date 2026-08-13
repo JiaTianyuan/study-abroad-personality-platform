@@ -1,39 +1,98 @@
 # ROAMTYPE
 
-ROAMTYPE is a bilingual personality assessment platform with deterministic 81-type scoring, personalized pixel-art results, server-side access controls, and an automated test suite.
+ROAMTYPE is a bilingual full-stack personality assessment platform with deterministic 81-type scoring, dynamic pixel-art results, server-side access control, and extensive automated testing.
 
 ![CI](https://github.com/JiaTianyuan/study-abroad-personality-platform/actions/workflows/ci.yml/badge.svg?branch=main)
 
 ![Landing](docs/assets/landing.png)
 
+![Recruiter tour](docs/assets/recruiter.png)
+
+## Recruiter tour
+
+- Engineering tour: `/recruiter`
+- Direct sample result: `/recruiter/sample-result`
+- Try the Quick Test: `/assessment?lang=zh-CN`
+- GitHub: https://github.com/JiaTianyuan/study-abroad-personality-platform
+
 ## What it does
 
-Users complete a Quick Test, receive a deterministic 81-type personality result, and can progress through a server-enforced `FREE → Personality Reveal → Full Result` access model. Results include a personalized pixel portrait and a Favorite Eight set generated from typed content registries.
+Users complete a 24-question Quick Test and receive one of 81 deterministic personality types, a personalized Favorite Eight, and a pixel portrait. Result delivery is controlled by server-side entitlement checks rather than client-only UI.
 
-## Engineering highlights
+## Engineering at a glance
 
-- Deterministic 81-type scoring with typed question banks and no runtime LLM result generation
-- Dynamic server-side pixel portrait compositor covering 162 type/presentation combinations
-- Favorite Eight personalization backed by a typed candidate catalog
-- Privacy-conscious Result Sessions with no recoverable raw answer storage
-- Fail-closed `live / maintenance / private` site control and signed HttpOnly operator access
-- Bilingual zh-CN / English product surface
+| Metric | Value |
+|---|---|
+| Personality types | 81 |
+| Quick Test questions | 24 |
+| Portrait combinations | 162 |
+| Favorite Eight candidates | 41 |
+| Locales | 2 |
+| Entitlement states | 3 |
+| Automated tests | 487 |
+| CI | GitHub Actions |
 
-## Demo
+## What I built
 
-![Reveal](docs/assets/reveal.png)
+- Deterministic scoring architecture with typed question banks and no runtime LLM dependency
+- Typed content system for personality types, Favorite Eight, and portrait assets
+- Server-side Result Sessions with anonymous visitor binding and expiry
+- Entitlement-gated result delivery and restricted-asset routing
+- Dynamic pixel portrait compositor
+- Bilingual Chinese/English interface
+- Automated tests, lint, build, and portfolio fact verification
 
-![Full result](docs/assets/full-result.png)
+## Technical challenges
 
-![Admin](docs/assets/admin.png)
+### Deterministic 81-type scoring
 
-Local reviewer demo: `/dev/demo`
+Problem: results must be reproducible and testable.
+Decision: typed question bank plus deterministic scoring.
+Implementation: `src/domain/scoring/score.ts`.
+Result: identical input always produces the same type.
 
-Assessment: `/assessment?lang=zh-CN`
+### Server-side entitlement boundary
+
+Problem: a normal result URL previously rendered full content without entitlement.
+Decision: missing entitlement must map to FREE; dev overrides only work in development.
+Implementation: `src/server/result-entitlement-preview.ts`.
+Result: access control is enforced server-side.
+
+### Dynamic portrait compositor
+
+Problem: 162 combinations are too many to hand-author.
+Decision: compose portraits from typed assets at runtime.
+Implementation: `src/server/favorite-eight-portrait-compositor.ts`.
+Result: scalable, testable portrait generation.
+
+### Fail-closed site control
+
+Problem: operator needs an emergency control independent of database health.
+Decision: `SITE_MODE` environment authority with fail-closed defaults.
+Implementation: `src/server/site-mode.ts`.
+Result: `live / maintenance / private` behavior is central and testable.
+
+### Privacy-oriented result sessions
+
+Problem: raw answers add privacy risk without product value.
+Decision: store only derived result data and digests.
+Implementation: `src/server/result-sessions/service.ts`.
+Result: explicit privacy boundary.
+
+## Key source files
+
+- `src/domain/scoring/score.ts`
+- `src/domain/type-system/code.ts`
+- `src/content/favorite-eight/favorite-eight-generator.ts`
+- `src/server/result-sessions/service.ts`
+- `src/server/result-assets/handler.ts`
+- `src/server/favorite-eight-portrait-compositor.ts`
+- `src/server/site-mode.ts`
+- `src/server/private-access.ts`
 
 ## Architecture
 
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the full diagram and trust boundaries.
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/ENGINEERING_DECISIONS.md](docs/ENGINEERING_DECISIONS.md).
 
 ```mermaid
 flowchart LR
@@ -50,33 +109,33 @@ flowchart LR
 
 ## Tech stack
 
-- Next.js 16, React 19, TypeScript
+- Next.js 16
+- React 19
+- TypeScript
 - Tailwind CSS 4
 - Vitest
 - PostgreSQL / Supabase for optional persisted result sessions
-- No runtime LLM dependency
 
-## Testing
-
-The suite covers scoring invariants, Result Session boundaries, Favorite Eight completeness, portrait compositor invariants, entitlement gating, dev/production separation, kill switch/private access, legal/paywall behavior, and admin analytics.
+## Testing and quality
 
 ```bash
 npm ci
-npm test
 npm run verify:portfolio
+npm test
 npm run lint
 npm run build
 ```
 
-Exact test count as of the portfolio release: 486 tests passing.
+The suite covers scoring invariants, Result Session boundaries, Favorite Eight completeness, portrait compositor invariants, entitlement gating, dev/production separation, site modes, operator access, legal/paywall behavior, and admin metrics.
 
-## Security & privacy
+## Security and privacy
 
-- Server-side entitlement authority; the browser cannot grant itself access
-- Development entitlement overrides are ignored in production
-- Raw questionnaire answers are not stored as recoverable records
-- Operator access uses HMAC-signed HttpOnly cookies with 12-hour expiry
-- Site mode fails closed to maintenance when production configuration is missing or invalid
+- Server-side entitlement authority
+- Entitlement-gated result assets
+- Fail-closed site modes
+- Signed HttpOnly operator cookies
+- No recoverable raw-answer storage
+- Dev-only preview routes
 
 ## Local setup
 
@@ -88,16 +147,16 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Landing, assessment, scoring simulator, content review, and Favorite Eight asset pages run without a database. Result-session persistence and full result delivery require `DATABASE_URL` and `ROAMTYPE_VISITOR_BINDING_SECRET`; those are optional for local review.
+The landing page, assessment, scoring simulator, content review, Favorite Eight assets, and recruiter sample result run without a database.
+
+## Project status
+
+Portfolio release. Feature-frozen. No live payment integration or public production deployment is claimed.
 
 ## AI-assisted engineering
 
 AI coding tools were used selectively for code drafting, test scaffolding, and review. Architecture, product decisions, integration, debugging, validation, and final acceptance were owned by the project author; generated changes were reviewed and tested before acceptance.
 
-## Project status
+## License
 
-Portfolio release / feature frozen. No claim of live payments, public production deployment, or production traffic.
-
-## Author
-
-Tianyuan Jia
+MIT — see [LICENSE](LICENSE).
