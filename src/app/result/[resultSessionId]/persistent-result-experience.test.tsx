@@ -7,8 +7,7 @@ import {
   type PublicResultPayload,
   type ResultSessionId,
 } from "../../../domain/result-delivery/contract";
-import type { DevelopmentPreviewResultPayload } from "../../../domain/result-delivery/full-experience";
-import { personalityRevealPayloadFor } from "../../assessment/personality-reveal-payload";
+import type { FullResultExperiencePayload } from "../../../domain/result-delivery/full-experience";
 import { PersistentResultExperience } from "./persistent-result-experience";
 
 vi.mock("next/navigation", () => ({
@@ -33,17 +32,17 @@ function publicResult(): PublicResultPayload {
   };
 }
 
-function devResult(): DevelopmentPreviewResultPayload {
+function fullResult(): FullResultExperiencePayload {
   return {
     kind: "full-result-experience",
     contractVersion: RESULT_DELIVERY_CONTRACT_VERSION,
-    deliveryContext: { mode: "development-preview" },
+    deliveryContext: { mode: "portfolio-public" },
     assessmentMode: "quick",
     code: "NWGC",
     contentVersion: NWGC_GOLD_RESULT.version,
     avatarPresentation: "feminine",
     portraitAsset: {
-      src: `/api/dev/result-preview/assets/portrait?resultSessionId=${resultSessionId}`,
+      src: `/api/result-sessions/${resultSessionId}/assets/portrait`,
       width: 960,
       height: 960,
     },
@@ -55,59 +54,37 @@ function devResult(): DevelopmentPreviewResultPayload {
 }
 
 describe("persistent result experience", () => {
-  it(
-    "renders the real Quick Full Result when the development entitlement is full",
-    () => {
-      const html = renderToStaticMarkup(
-        <PersistentResultExperience
-          initialLocale="zhCN"
-          publicResult={publicResult()}
-          devResult={devResult()}
-          devEntitlement="full"
-        />,
-      );
-
-      expect(html).toContain("人形留学项目经理");
-      expect(html).toContain("NWGC · 人形留学项目经理");
-      expect(html).not.toContain("V3 像素画像");
-      expect(html).not.toContain("画像呈现");
-      expect(html).not.toContain("你的留学人格已经生成");
-      expect(html).not.toContain("DEV PREVIEW");
-      expect(html).not.toContain("开发体验模式");
-    },
-  );
-
-  it("renders only the personality reveal when the development entitlement is reveal", () => {
+  it("renders the complete result immediately without payment UI", () => {
     const html = renderToStaticMarkup(
       <PersistentResultExperience
         initialLocale="zhCN"
         publicResult={publicResult()}
-        devResult={personalityRevealPayloadFor(devResult())}
-        devEntitlement="reveal"
+        fullResult={fullResult()}
       />,
     );
 
-    expect(html).toContain("NWGC");
     expect(html).toContain("人形留学项目经理");
-    expect(html).toContain("+¥2.00 解锁完整结果");
-    expect(html).not.toContain("result-identity");
-    expect(html).not.toContain("result-section");
-    expect(html).not.toContain("favorite-eight-details");
+    expect(html).toContain("NWGC · 人形留学项目经理");
+    expect(html).toContain("result-identity");
+    expect(html).toContain("result-section");
+    expect(html).toContain("现实里的你");
+    expect(html).not.toContain("¥2.99");
+    expect(html).not.toContain("¥2.00");
+    expect(html).not.toContain("解锁");
+    expect(html).not.toContain("支付");
   });
 
-  it("keeps the locked result gate when no server-authorized development payload exists", () => {
+  it("shows a recoverable unavailable state without a payment gate", () => {
     const html = renderToStaticMarkup(
       <PersistentResultExperience
         initialLocale="zhCN"
         publicResult={publicResult()}
-        devResult={null}
-        devEntitlement="free"
+        fullResult={null}
       />,
     );
 
-    expect(html).toContain("你的留学人格已经生成");
-    expect(html).toContain("¥2.99 解锁人格名称、人格代码和专属像素画像");
-    expect(html).toContain("¥2.99 解锁我的人格");
-    expect(html).not.toContain("人形留学项目经理");
+    expect(html).toContain("结果暂时不可用");
+    expect(html).not.toContain("¥2.99");
+    expect(html).not.toContain("解锁");
   });
 });

@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { UnlockOfferId } from "../../domain/entitlements";
 import type { ResultSessionRepository, StoredResultSession } from "../result-sessions/model";
 import { hashVisitorToken } from "../result-sessions/visitor-binding";
-import { failClosedResultEntitlementRepository } from "./entitlement-repository";
+import { portfolioResultEntitlementRepository } from "./entitlement-repository";
 import { createResultAssetGetHandler } from "./handler";
 import type { ResultEntitlementRepository } from "./types";
 
@@ -176,9 +176,9 @@ describe("entitlement-gated Result Session asset delivery", () => {
     expect(serialized).not.toMatch(/DZLU|content-assets|portraits|perler|\.png/i);
   });
 
-  it("keeps the production entitlement source explicitly fail closed", async () => {
+  it("grants full portfolio access without weakening ownership checks", async () => {
     expect(
-      await failClosedResultEntitlementRepository.findActiveOfferIds(resultSessionId),
-    ).toBeNull();
+      await portfolioResultEntitlementRepository.findActiveOfferIds(resultSessionId),
+    ).toEqual(["personality-reveal", "full-result-upgrade"]);
   });
 });

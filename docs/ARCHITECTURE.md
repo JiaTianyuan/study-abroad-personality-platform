@@ -8,8 +8,8 @@ flowchart LR
   NextApp --> Assessment[Assessment Flow]
   Assessment --> Scoring[Deterministic Scoring]
   Scoring --> Session[Result Session]
-  Session --> Gate[Entitlement / Access Gate]
-  Gate --> Content[Result Content + Favorite Eight]
+  Session --> Auth[Server Authorization]
+  Auth --> Content[Full Result Content + Favorite Eight]
   Content --> Portrait[Pixel Portrait Compositor]
   Operator --> PrivateAccess[Private Access]
   PrivateAccess --> Admin[Admin / Site Mode Controls]
@@ -18,8 +18,9 @@ flowchart LR
 ## Trust boundaries
 
 - The browser is untrusted.
-- The server recomputes scores and decides entitlements.
-- Entitlement-gated assets and result content are delivered only after server-side access checks.
+- The server recomputes scores and decides result access.
+- Portfolio sessions receive full access from the server-side entitlement source after the ownership check.
+- Result assets and full content are delivered only after server-side access checks.
 - Development preview overrides are gated behind `NODE_ENV !== "production"` and an explicit flag.
 - Server secrets never enter the client bundle.
 

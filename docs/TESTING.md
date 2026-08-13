@@ -6,10 +6,10 @@
 - Result Session boundary: opaque IDs, ownership binding, expiry
 - Favorite Eight completeness: catalog uniqueness, category coverage, bilingual content
 - Portrait compositor invariants: deterministic output, confined asset paths
-- Entitlement gating: FREE cannot read protected content; reveal/upgrade transitions are correct
+- Entitlement gating: portfolio sessions receive full access; missing or foreign ownership still fails closed
 - Dev/production separation: development preview routes fail closed in production
 - Kill switch/private access: mode parsing, fail-closed defaults, signed cookies, forged/expired rejection
-- Legal/paywall behavior: consent required, legal links, refund wording, no obsolete pricing
+- Public product copy: no payment/unlock UI in the active result journey
 - Admin/analytics: exact metrics, no secrets, consent-gated optional analytics
 
 ## Commands
@@ -24,6 +24,6 @@ git diff --check
 
 ## Portfolio release status
 
-491 automated tests passing at the portfolio release.
+473 automated tests passing at the portfolio release.
 
 No coverage badge is published unless it can be verified as accurate and relevant.

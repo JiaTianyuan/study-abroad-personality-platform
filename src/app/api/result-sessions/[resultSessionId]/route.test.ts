@@ -29,9 +29,7 @@ describe("GET /api/result-sessions/[id]", () => {
     const payload = await response.json();
     expect(response.status).toBe(200);
     expect(payload).toMatchObject({ kind: "public", assessmentMode: "quick", resultGate: { identityLocked: true } });
-    expect(payload.unlockOffers).toEqual([
-      { id: "personality-reveal", amountFen: 299, currency: "CNY" },
-    ]);
+    expect(payload.unlockOffers).toEqual([]);
     expect(JSON.stringify(payload)).not.toMatch(/NWGC|typeCode|avatarPresentation|questionBankVersion/);
   });
   it("uses indistinguishable 404 responses for bad ids, missing bindings, and foreign sessions", async () => {

@@ -118,4 +118,24 @@ describe("Full result experience renderer", () => {
     expect(html).toContain(`本命水果 · ${favoriteEight.items[0].labelZh}`);
     expect(html).toContain(favoriteEight.items[0].explanationZh);
   });
+
+  it("renders authored Study Abroad State content when present", () => {
+    const html = renderToStaticMarkup(
+      <FullResultExperience
+        locale="zhCN"
+        payload={{
+          ...payload(),
+          stateResult: {
+            title: { zhCN: "留学中的你", en: "You while abroad" },
+            focusName: { zhCN: "学术与课业", en: "Academics & coursework" },
+            reveal: { zhCN: "你正在把注意力放在眼前的任务上。", en: "Your attention is on the task in front of you." },
+          },
+        }}
+      />,
+    );
+
+    expect(html).toContain("留学中的你");
+    expect(html).toContain("学术与课业");
+    expect(html).toContain("你正在把注意力放在眼前的任务上。");
+  });
 });

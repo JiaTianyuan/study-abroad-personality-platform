@@ -10,9 +10,8 @@ roadmap are cancelled. A normal HTTPS ROAMTYPE link may still be opened in the
 WeChat in-app WebView; that is Web compatibility, not a Mini Program.
 
 The current product is Quick-only. The active flow contains Landing, Quick
-Assessment, Avatar Presentation, Result Gate, legal-consent UI, Legal pages,
-and the authorized result experience. Advanced and Perler are not active
-products in the current runtime.
+Assessment, Avatar Presentation, Legal pages, and the complete result
+experience. Advanced and Perler are not active products in the current runtime.
 
 ## 2. Responsive device contract
 
@@ -47,12 +46,11 @@ semantic HTML, progressive enhancement, and feature detection.
 
 ## 4. Input and accessibility contract
 
-Landing, language control, Quick, back/edit, Avatar Presentation, Result Gate,
-legal consent, legal links, and navigation must support touch, mouse, and
-keyboard where applicable. Preserve semantic controls, logical heading and
-focus order, visible focus, touch-safe targets, reduced motion, adequate
-contrast, and state cues that do not rely on color alone. WCAG 2.2 AA remains
-the production direction.
+Landing, language control, Quick, back/edit, Avatar Presentation, legal links,
+and navigation must support touch, mouse, and keyboard where applicable.
+Preserve semantic controls, logical heading and focus order, visible focus,
+touch-safe targets, reduced motion, adequate contrast, and state cues that do
+not rely on color alone. WCAG 2.2 AA remains the production direction.
 
 ## 5. Viewport and browser fallback contract
 
@@ -88,9 +86,10 @@ Next.js, stable image dimensions, responsive images, lazy loading of heavy
 below-the-fold media, and minimal layout shift.
 
 The future 81 types × 2 Avatar Presentations contract produces 162 portraits
- and 162 matching perler patterns in the historical asset registry. Never preload or publish the complete sets to every visitor. The locked Result Gate
-must not download the real portrait. After server authorization,
-`PersonalityTypeCode + avatarPresentation` selects only the matching portrait.
+ and 162 matching perler patterns in the historical asset registry. Never preload or publish the complete sets to every visitor. The result asset route
+must not download the real portrait until server authorization confirms
+ownership and full access. After authorization, `PersonalityTypeCode +
+avatarPresentation` selects only the matching portrait.
 
 ## 9. Current compatibility audit
 
@@ -108,16 +107,16 @@ must not download the real portrait. After server authorization,
 ## 10. Final release process
 
 The manual matrix covers every listed environment and: Landing, language
-switch, Quick, back/edit, Avatar Presentation, Result Gate, legal consent,
-legal links, keyboard where applicable, and touch where applicable. Run
-automated lint, unit tests, production build, responsive overflow checks,
-console checks, and accessibility review first.
+switch, Quick, back/edit, Avatar Presentation, legal links, keyboard where
+applicable, and touch where applicable. Run automated lint, unit tests,
+production build, responsive overflow checks, console checks, and
+accessibility review first.
 
 Compatibility severity:
 
-- **BLOCKER:** cannot start/complete an assessment, select an answer, reach the
-  Result Gate, use legal consent, or reach legal pages; broken language
-  control; operation-blocking horizontal layout; serious content/security leak.
+- **BLOCKER:** cannot start/complete an assessment, select an answer, reach
+  the result experience, or reach legal pages; broken language control;
+  operation-blocking horizontal layout; serious content/security leak.
 - **MAJOR:** significant overlap or clipping, broken focus, major layout
   degradation, or an asset failure that materially harms the result experience.
 - **MINOR:** small spacing/font differences or harmless engine variation.

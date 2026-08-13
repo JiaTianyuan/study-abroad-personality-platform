@@ -1,28 +1,23 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useState } from "react";
 import { useRouter } from "next/navigation";
 
 import { BrandMark } from "../../../components/brand-mark";
 import type { PublicResultPayload } from "../../../domain/result-delivery/contract";
-import type { DevelopmentPreviewResultPayload } from "../../../domain/result-delivery/full-experience";
+import type { FullResultExperiencePayload } from "../../../domain/result-delivery/full-experience";
 import type { AssessmentLocale } from "../../../features/assessment/flow";
 import { FullResultExperience } from "../../assessment/full-result-experience";
-import { PersonalityRevealExperience } from "../../assessment/personality-reveal-experience";
-import type { PersonalityRevealPayload } from "../../assessment/personality-reveal-payload";
-import { ResultGate } from "../../assessment/result-gate";
 
 export function PersistentResultExperience({
-  initialLocale, publicResult, devResult, devEntitlement,
+  initialLocale, publicResult, fullResult,
 }: Readonly<{
   initialLocale: AssessmentLocale;
   publicResult: PublicResultPayload;
-  devResult: DevelopmentPreviewResultPayload | PersonalityRevealPayload | null;
-  devEntitlement: "free" | "reveal" | "full";
+  fullResult: FullResultExperiencePayload | null;
 }>) {
   const [locale, setLocale] = useState(initialLocale);
-  const headingRef = useRef<HTMLHeadingElement>(null);
   const router = useRouter();
   const homeLabel = locale === "en" ? "ROAMTYPE home" : "ROAMTYPE 首页";
 
@@ -45,17 +40,19 @@ export function PersistentResultExperience({
         </div>
       </header>
       <div className="assessment-workspace assessment-workspace--result">
-        {devResult && devEntitlement === "full" ? (
-          <FullResultExperience locale={locale} payload={devResult as DevelopmentPreviewResultPayload} />
-        ) : devResult && devEntitlement === "reveal" ? (
-          <PersonalityRevealExperience locale={locale} payload={devResult as PersonalityRevealPayload} />
+        {fullResult ? (
+          <FullResultExperience locale={locale} payload={fullResult} />
         ) : (
-          <ResultGate
-            locale={locale}
-            mode={publicResult.assessmentMode}
-            stateTeaser={publicResult.stateTeaser}
-            headingRef={headingRef}
-          />
+          <section className="assessment-card" aria-labelledby="result-unavailable-title">
+            <h1 id="result-unavailable-title">
+              {locale === "en" ? "Result unavailable" : "结果暂时不可用"}
+            </h1>
+            <p>
+              {locale === "en"
+                ? "Your result could not be rendered. Please retry the assessment."
+                : "结果暂时无法显示，请重新完成测试。"}
+            </p>
+          </section>
         )}
       </div>
     </main>

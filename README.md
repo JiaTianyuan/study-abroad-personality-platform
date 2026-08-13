@@ -17,7 +17,7 @@ ROAMTYPE is a bilingual full-stack personality assessment platform with determin
 
 ## What it does
 
-Users complete a 24-question Quick Test plus 4 Study Abroad State screens (28 total screens) and receive one of 81 deterministic personality types, a personalized Favorite Eight, and a pixel portrait. Result delivery is controlled by server-side entitlement checks rather than client-only UI.
+Users complete a 24-question Quick Test plus 4 Study Abroad State screens (28 total screens) and immediately receive the complete result: one of 81 deterministic personality types, a personalized Favorite Eight, and a pixel portrait. No payment or unlock step is required. Result delivery remains server-side and ownership-bound.
 
 ## Engineering at a glance
 
@@ -31,7 +31,7 @@ Users complete a 24-question Quick Test plus 4 Study Abroad State screens (28 to
 | Favorite Eight candidates | 41 |
 | Locales | 2 |
 | Entitlement states | 3 |
-| Automated tests | 491 |
+| Automated tests | 473 |
 | CI | GitHub Actions |
 
 ## What I built
@@ -39,7 +39,7 @@ Users complete a 24-question Quick Test plus 4 Study Abroad State screens (28 to
 - Deterministic scoring architecture with typed question banks and no runtime LLM dependency
 - Typed content system for personality types, Favorite Eight, and portrait assets
 - Server-side Result Sessions with anonymous visitor binding and expiry
-- Entitlement-gated result delivery and result-asset routing
+- Server-side result delivery with portfolio full access and result-asset routing
 - Dynamic pixel portrait compositor
 - Bilingual Chinese/English interface
 - Automated tests, lint, build, and portfolio fact verification
@@ -53,12 +53,12 @@ Decision: typed question bank plus deterministic scoring.
 Implementation: `src/domain/scoring/score.ts`.
 Result: identical input always produces the same type.
 
-### Server-side entitlement boundary
+### Server-side result authority
 
-Problem: a normal result URL previously rendered full content without entitlement.
-Decision: missing entitlement must map to FREE; dev overrides only work in development.
-Implementation: `src/server/result-entitlement-preview.ts`.
-Result: access control is enforced server-side.
+Problem: full results must render immediately without weakening session ownership.
+Decision: portfolio sessions receive full access from the server-side entitlement source; the visitor cookie HMAC still protects every result and asset.
+Implementation: `src/server/result-assets/entitlement-repository.ts`.
+Result: the complete experience is public, while unauthorized or foreign-owned sessions still fail closed.
 
 ### Dynamic portrait compositor
 
@@ -153,7 +153,7 @@ The landing page, assessment, scoring simulator, content review, Favorite Eight 
 
 ## Project status
 
-Portfolio release. Feature-frozen. No live payment integration or public production deployment is claimed.
+Portfolio release. Feature-frozen. The complete personality result experience is available immediately and without payment. Commerce/payment architecture exists only as labeled design exploration and is not connected.
 
 ## AI-assisted engineering
 

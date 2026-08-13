@@ -17,5 +17,6 @@ export type {
 export type {
   DevelopmentPreviewResultPayload,
   FullResultExperiencePayload,
+  PortfolioFullResultPayload,
   ResultDeliveryContext,
 } from "./full-experience";

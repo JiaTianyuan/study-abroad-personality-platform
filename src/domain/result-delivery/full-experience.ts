@@ -4,7 +4,7 @@ import type {
   GoldResultFullContent,
   GoldResultIdentityContent,
 } from "../../content/results/gold-result-contract";
-import type { PersonalityTypeCode } from "../type-system";
+import type { LocalizedText, PersonalityTypeCode } from "../type-system";
 import { RESULT_DELIVERY_CONTRACT_VERSION } from "./contract";
 import type { FavoriteEightDeliveryProfile } from "../../content/favorite-eight";
 
@@ -15,6 +15,9 @@ export type ResultDeliveryContext =
     }>
   | Readonly<{
       mode: "development-preview";
+    }>
+  | Readonly<{
+      mode: "portfolio-public";
     }>;
 
 export type ResultImageAsset = Readonly<{
@@ -40,11 +43,22 @@ export type FullResultExperiencePayload = Readonly<{
   identity: GoldResultIdentityContent;
   full: GoldResultFullContent;
   statePersonalization: Readonly<{ status: "not-authored" }>;
+  stateResult?: Readonly<{
+    title: LocalizedText;
+    focusName: LocalizedText;
+    reveal: LocalizedText;
+  }>;
   favoriteEight: FavoriteEightDeliveryProfile | null;
 }>;
 
 export type DevelopmentPreviewResultPayload = FullResultExperiencePayload &
   Readonly<{
     deliveryContext: Readonly<{ mode: "development-preview" }>;
+    code: PersonalityTypeCode;
+  }>;
+
+export type PortfolioFullResultPayload = FullResultExperiencePayload &
+  Readonly<{
+    deliveryContext: Readonly<{ mode: "portfolio-public" }>;
     code: PersonalityTypeCode;
   }>;

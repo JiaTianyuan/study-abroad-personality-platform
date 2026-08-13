@@ -25,7 +25,7 @@ const copy = {
       ["4", "留学状态题"],
       ["28", "极速测试屏幕"],
       ["162", "画像组合"],
-      ["491", "自动化测试"],
+      ["473", "自动化测试"],
     ],
     cards: [
       ["确定性评分", "无需运行时 LLM，相同输入产生相同结果。", "/src/domain/scoring/score.ts"],
@@ -51,7 +51,7 @@ const copy = {
       ["4", "Study Abroad State questions"],
       ["28", "Quick Test screens"],
       ["162", "portrait combinations"],
-      ["491", "automated tests"],
+      ["473", "automated tests"],
     ],
     cards: [
       ["Deterministic scoring", "No runtime LLM; identical input produces identical output.", "/src/domain/scoring/score.ts"],

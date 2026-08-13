@@ -3,12 +3,12 @@ import "server-only";
 import type { ResultEntitlementRepository } from "./types";
 
 /**
- * Production entitlement persistence is intentionally not configured yet.
- * Returning no grant keeps result delivery closed until verified payment
- * entitlements have a durable server-side source.
+ * Public portfolio product decision: every owned Result Session is granted
+ * full-result access immediately. No payment, order, or checkout is involved.
+ * Ownership still requires the visitor-cookie HMAC and an active session.
  */
-export const failClosedResultEntitlementRepository: ResultEntitlementRepository = {
+export const portfolioResultEntitlementRepository: ResultEntitlementRepository = {
   async findActiveOfferIds() {
-    return null;
+    return ["personality-reveal", "full-result-upgrade"];
   },
 };

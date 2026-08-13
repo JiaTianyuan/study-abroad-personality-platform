@@ -26,7 +26,7 @@ describe("recruiter sample experience", () => {
     expect(html).toContain("确定性 81 型评分");
     expect(html).toContain("24</strong>");
     expect(html).toContain("28</strong>");
-    expect(html).toContain("491</strong>");
+    expect(html).toContain("473</strong>");
     expect(html).toContain("/recruiter?lang=zh-CN");
     expect(html).toContain("/recruiter?lang=en");
     expect(html).not.toContain("486");
@@ -40,7 +40,7 @@ describe("recruiter sample experience", () => {
     expect(html).toContain("deterministic 81-type scoring");
     expect(html).toContain("24</strong>");
     expect(html).toContain("28</strong>");
-    expect(html).toContain("491</strong>");
+    expect(html).toContain("473</strong>");
     expect(html).toContain("/recruiter?lang=zh-CN");
     expect(html).toContain("/recruiter?lang=en");
     expect(html).not.toContain("486");

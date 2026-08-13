@@ -132,11 +132,9 @@ describe("server-authoritative result sessions", () => {
     await expect(findOwnedResultSession(randomUUID(), "a".repeat(64), repository)).rejects.toThrow("database unavailable");
   });
 
-  it("projects prices from the canonical entitlement contract", async () => {
+  it("keeps the public projection free of unlock offers in portfolio mode", async () => {
     const repository = new MemoryRepository();
     await createResultSession(validInput(), "a".repeat(64), repository);
-    expect(publicResultFor(repository.rows[0]).unlockOffers).toEqual([
-      { id: "personality-reveal", amountFen: 299, currency: "CNY" },
-    ]);
+    expect(publicResultFor(repository.rows[0]).unlockOffers).toEqual([]);
   });
 });

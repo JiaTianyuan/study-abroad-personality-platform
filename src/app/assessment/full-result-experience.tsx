@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-import type { DevelopmentPreviewResultPayload } from "../../domain/result-delivery/full-experience";
+import type { FullResultExperiencePayload } from "../../domain/result-delivery/full-experience";
 import type { AssessmentLocale } from "../../features/assessment/flow";
 
 const uiCopy = {
@@ -8,11 +8,13 @@ const uiCopy = {
     identityLabel: "Identity",
     lettersLabel: "How the four styles combine",
     favoriteEightTitle: "Your Favorite Eight",
+    stateTitleLabel: "Study Abroad State",
   },
   zhCN: {
     identityLabel: "人格身份",
     lettersLabel: "四种风格如何组合",
     favoriteEightTitle: "你的本命八大件",
+    stateTitleLabel: "留学状态",
   },
 } as const;
 
@@ -32,7 +34,7 @@ export function FullResultExperience({
   payload,
 }: Readonly<{
   locale: AssessmentLocale;
-  payload: DevelopmentPreviewResultPayload;
+  payload: FullResultExperiencePayload;
 }>) {
   const copy = uiCopy[locale];
   const { identity, full } = payload;
@@ -83,6 +85,20 @@ export function FullResultExperience({
           ))}
         </div>
       </section>
+
+      {payload.stateResult ? (
+        <section
+          className="result-section"
+          aria-labelledby="result-state-title"
+        >
+          <span className="result-section-kicker">{copy.stateTitleLabel}</span>
+          <h2 id="result-state-title">{payload.stateResult.title[locale]}</h2>
+          <p className="result-section__intro">
+            {payload.stateResult.focusName[locale]}
+          </p>
+          <p>{payload.stateResult.reveal[locale]}</p>
+        </section>
+      ) : null}
 
       <div className="full-result__editorial">
         {payload.favoriteEight ? (

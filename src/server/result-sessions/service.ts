@@ -8,7 +8,6 @@ import {
 } from "../../content/favorite-eight";
 import { getPublicStateTeaser } from "../../content/results/state-content/public";
 import { isAvatarPresentation } from "../../domain/avatar-presentation";
-import { UNLOCK_OFFERS } from "../../domain/entitlements";
 import {
   RESULT_DELIVERY_CONTRACT_VERSION,
   type PublicResultPayload,
@@ -106,8 +105,7 @@ export function publicResultFor(session: StoredResultSession): PublicResultPaylo
     resultSessionId: session.id as ResultSessionId, assessmentMode: session.assessmentMode,
     stateTeaser: teaser.teaserHook,
     resultGate: { portraitPlaceholder: "abstract-locked-silhouette", identityLocked: true },
-    unlockOffers: [UNLOCK_OFFERS["personality-reveal"]]
-      .map(({ id, amountFen }) => ({ id, amountFen, currency: "CNY" as const })),
+    unlockOffers: [],
   };
 }
 

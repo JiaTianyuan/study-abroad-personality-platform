@@ -12,7 +12,7 @@ const copy = {
     hero: "Quick! See which type you are!",
     supporting: "Before you go, while you're abroad, or after you come back.",
     benefit:
-      "Unlock your personality reveal, then upgrade for the complete result and real-life state insights.",
+      "Complete the Quick Test and see your full personality result immediately.",
     hooks: [
       "Still comparing futures in 17 tabs?",
       "Deadlines, group chats, and “what’s next” all running at once?",
@@ -30,7 +30,7 @@ const copy = {
     homeLabel: "ROAMTYPE 首页",
     hero: "快！来看看你属于哪种！",
     supporting: "还没出发、正在海外，或者已经回来。",
-    benefit: "先解锁人格揭晓，再升级查看完整结果、本命八大件和真实的一天……！",
+    benefit: "完成极速测试，立即查看完整人格结果、本命八大件和真实的一天……！",
     hooks: [
       "还在十几个标签页里比较不同版本的未来？",
       "DDL、群聊和“下一步怎么办”同时后台运行？",

@@ -24,13 +24,16 @@
 - Trade-off: Requires a deterministic compositor and asset tests.
 - Result: Portraits are generated from approved source material with regression coverage.
 
-## D. Server-side entitlement checks instead of client-only paywalls
+## D. Server-side result authority instead of client-only gating
 
-- Decision: Entitlement-gated result content and assets are checked server-side.
+- Decision: Result content and assets are authorized server-side; portfolio
+  sessions receive full access automatically, while ownership remains bound to
+  the anonymous visitor cookie.
 - Why: Client state cannot be trusted.
 - Alternative: Hide content with React state only.
 - Trade-off: More server code and session plumbing.
-- Result: A normal result URL without entitlement renders FREE and cannot read protected content.
+- Result: The complete result renders immediately for an owned session, and
+  missing, expired, or foreign-owned sessions still fail closed.
 
 ## E. Fail-closed site mode and signed operator access
 
