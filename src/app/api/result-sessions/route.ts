@@ -1,5 +1,9 @@
 import { NextResponse } from "next/server";
 
+import {
+  assertCommercialOperationsAllowed,
+  SiteModeCommercialOperationsError,
+} from "../../../server/site-mode";
 import { postgresResultSessionRepository } from "../../../server/result-sessions/postgres-repository";
 import { createResultSession, InvalidAssessmentEvidenceError } from "../../../server/result-sessions/service";
 import {
@@ -15,6 +19,7 @@ export async function POST(request: Request): Promise<NextResponse> {
     return NextResponse.json({ error: { code: "INVALID_ASSESSMENT", message: "Invalid assessment evidence." } }, { status: 400 });
   }
   try {
+    assertCommercialOperationsAllowed();
     const existingToken = visitorTokenFromCookie(request.headers.get("cookie"));
     const visitorToken = existingToken ?? createVisitorToken();
     const result = await createResultSession(
@@ -29,6 +34,17 @@ export async function POST(request: Request): Promise<NextResponse> {
     }
     return response;
   } catch (error) {
+    if (error instanceof SiteModeCommercialOperationsError) {
+      return NextResponse.json(
+        {
+          error: {
+            code: "SERVICE_UNAVAILABLE",
+            message: "Service is temporarily paused.",
+          },
+        },
+        { status: 503 },
+      );
+    }
     if (error instanceof InvalidAssessmentEvidenceError) {
       return NextResponse.json({ error: { code: "INVALID_ASSESSMENT", message: "Invalid assessment evidence." } }, { status: 400 });
     }

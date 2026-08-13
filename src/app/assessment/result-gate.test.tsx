@@ -9,9 +9,6 @@ import { getPublicStateTeaser } from "../../content/results/state-content/public
 import { getLockedStateReveal } from "../../content/results/state-content/restricted-index";
 import { createStudyAbroadStateSnapshot } from "../../domain/study-abroad-state";
 import { ResultGate } from "./result-gate";
-import type { ResultSessionId } from "../../domain/result-delivery/contract";
-
-const resultSessionId = "018f47a2-91ab-7abc-8def-1234567890ab" as ResultSessionId;
 
 const state = createStudyAbroadStateSnapshot({
   stage: "pre-abroad",
@@ -26,7 +23,6 @@ function render(locale: "en" | "zhCN" = "zhCN"): string {
       locale={locale}
       mode="quick"
       state={state}
-      avatarPresentation="masculine"
       headingRef={createRef()}
     />,
   );
@@ -39,7 +35,7 @@ describe("Result Gate V1", () => {
 
     expect(html).toContain("你此刻的留学生活");
     expect(html).toContain(teaser.teaserHook.zhCN);
-    expect(html).toContain("人格结果已生成，快去解锁吧！");
+    expect(html).toContain("你的留学人格已经生成");
     expect(html).not.toContain("测完了。你的结果已经准备好了。");
     expect(html).not.toContain("先给你看一点。");
     expect(html).not.toContain("这份密封结果里有什么");
@@ -56,7 +52,7 @@ describe("Result Gate V1", () => {
     expect(english).toContain("81 TYPES");
     expect(english).toContain("Your life right now");
     expect(english).toContain(
-      "Your personality result is ready — unlock it to see more.",
+      "Your study-abroad personality is ready.",
     );
     expect(chinese).toContain('aria-label="结果页导航"');
     expect(english).toContain('aria-label="Result navigation"');
@@ -85,11 +81,21 @@ describe("Result Gate V1", () => {
     expect(html).not.toContain(restricted.lockedReveal.en);
   });
 
-  it("contains no identity, actual avatar, or active payment integration", () => {
+  it("contains no actual identity, avatar, full result, or payment integration", () => {
     const html = render();
 
-    expect(html).not.toMatch(/typeCode|personality code|人格代码/i);
+    expect(html).not.toMatch(/\b[NBD][WXZ][GKL][CRU]\b/);
+    expect(html).not.toContain("NWGC");
+    expect(html).not.toContain("人形留学项目经理");
+    expect(html).not.toContain("The Groupchat General");
     expect(html).not.toMatch(/<img|<picture|<canvas/);
+    expect(html).not.toContain("你的本命八大件");
+    expect(html).not.toContain("现实生活里的你");
+    expect(html).not.toContain("你的超能力");
+    expect(html).not.toContain("你的一天");
+    expect(html).not.toContain("+¥2.00");
+    expect(html).not.toContain("解锁完整结果");
+    expect(html).toContain("¥2.99");
     expect(html).not.toMatch(/支付成功|payment successful|payment complete/i);
     expect(html).not.toMatch(/data-payment|立即支付|buy now|checkout/i);
   });
@@ -114,50 +120,14 @@ describe("Result Gate V1", () => {
     expect(source).not.toMatch(/getResultByCode|ResultIdentity|publicAvatarAssetReference/);
   });
 
-  it("keeps the development control absent by default", () => {
+  it("contains no obsolete development-preview intermediate control", () => {
     const html = render();
 
     expect(html).not.toContain("开发体验模式");
     expect(html).not.toContain("DEV Preview — Unlock Full Result");
+    expect(html).not.toContain("开发模式：免费体验完整结果");
     expect(html).not.toContain("人形留学项目经理");
     expect(html).not.toContain("The Groupchat General");
-  });
-
-  it("shows a clearly separated development control only when server-enabled", () => {
-    const chinese = renderToStaticMarkup(
-      <ResultGate
-        locale="zhCN"
-        mode="quick"
-        state={state}
-        avatarPresentation="feminine"
-        resultSessionId={resultSessionId}
-        devResultPreviewEnabled
-        headingRef={createRef()}
-      />,
-    );
-    const english = renderToStaticMarkup(
-      <ResultGate
-        locale="en"
-        mode="advanced"
-        state={state}
-        avatarPresentation="masculine"
-        resultSessionId={resultSessionId}
-        devResultPreviewEnabled
-        headingRef={createRef()}
-      />,
-    );
-
-    expect(chinese).toContain("开发体验模式");
-    expect(chinese).toContain("开发模式：免费体验完整结果");
-    expect(chinese).toContain(
-      "当前开发预览固定展示 NWGC，不代表本次测试的真实评分结果。",
-    );
-    expect(english).toContain("DEV Preview — Unlock Full Result");
-    expect(english).toContain(
-      "This development preview is fixed to NWGC and does not represent the actual scored result of this assessment.",
-    );
-    expect(chinese).not.toContain("人形留学项目经理");
-    expect(english).not.toContain("The Groupchat General");
   });
 
   it("is reached only through an opaque persistent result route", () => {
@@ -168,7 +138,7 @@ describe("Result Gate V1", () => {
     );
 
     expect(experience).toContain('fetch("/api/result-sessions"');
-    expect(experience).toContain("window.location.assign(`/result/${payload.resultSessionId}");
+    expect(experience).toContain("router.push(`/result/${payload.resultSessionId}");
     expect(experience).not.toContain("<ResultGate");
     expect(experience).not.toMatch(/scoreAssessment|typeCode|completion[.]personality/);
   });

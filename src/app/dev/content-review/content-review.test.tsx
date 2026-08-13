@@ -5,7 +5,7 @@ import { describe, expect, it, vi } from "vitest";
 
 import { isContentReviewEnabled } from "./availability";
 
-vi.mock("server-only", () => ({}), { virtual: true });
+vi.mock("server-only", () => ({}));
 
 describe("development-only content review gallery", () => {
   it("is enabled only for an explicit development runtime", () => {

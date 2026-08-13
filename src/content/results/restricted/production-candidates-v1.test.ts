@@ -66,6 +66,25 @@ describe("ROAMTYPE 80-record production-candidate import", () => {
     expect(Object.keys(PRODUCTION_CANDIDATE_BY_CODE)).toHaveLength(80);
   });
 
+  it("keeps all 81 identity summaries concise, unique, and free of old boilerplate", () => {
+    const summaries = [
+      NWGC_GOLD_RESULT.identity.shortSummary.zhCN,
+      ...ROAMTYPE_PRODUCTION_CANDIDATES.map(
+        ({ identity }) => identity.description_zh,
+      ),
+    ];
+    expect(summaries).toHaveLength(81);
+    expect(new Set(summaries)).toHaveLength(81);
+    for (const summary of summaries) {
+      expect(summary.length).toBeGreaterThanOrEqual(70);
+      expect(summary.length).toBeLessThanOrEqual(180);
+      expect(summary).not.toMatch(
+        /你的留学人格不是靠一句|它更像一套|默认设置|真正好笑的地方|你只是顺手/,
+      );
+      expect((summary.match(/[。！？]/g) ?? []).length).toBeLessThanOrEqual(3);
+    }
+  });
+
   it("represents all canonical 81 codes when combined with existing NWGC", () => {
     expect([
       NWGC_GOLD_RESULT.code,
@@ -75,7 +94,10 @@ describe("ROAMTYPE 80-record production-candidate import", () => {
 
   it("matches every canonical frozen Chinese name exactly", () => {
     const identities = Object.fromEntries(
-      PERSONALITY_IDENTITY_CANDIDATES.map((identity) => [identity.code, identity]),
+      PERSONALITY_IDENTITY_CANDIDATES.map((identity) => [
+        identity.code,
+        identity,
+      ]),
     );
     for (const record of ROAMTYPE_PRODUCTION_CANDIDATES) {
       expect(record.name_zh).toBe(identities[record.code].name.zhCN);
@@ -84,7 +106,10 @@ describe("ROAMTYPE 80-record production-candidate import", () => {
 
   it("matches every canonical frozen English name exactly", () => {
     const identities = Object.fromEntries(
-      PERSONALITY_IDENTITY_CANDIDATES.map((identity) => [identity.code, identity]),
+      PERSONALITY_IDENTITY_CANDIDATES.map((identity) => [
+        identity.code,
+        identity,
+      ]),
     );
     for (const record of ROAMTYPE_PRODUCTION_CANDIDATES) {
       expect(record.name_en).toBe(identities[record.code].name.en);
@@ -109,7 +134,12 @@ describe("ROAMTYPE 80-record production-candidate import", () => {
         ...record.four_style_interaction,
         ...record.four_familiar_scenes,
       ]) {
-        expectComplete(item.title_zh, item.title_en, item.body_zh, item.body_en);
+        expectComplete(
+          item.title_zh,
+          item.title_en,
+          item.body_zh,
+          item.body_en,
+        );
       }
       for (const item of record.superpowers) {
         expectComplete(
@@ -126,7 +156,12 @@ describe("ROAMTYPE 80-record production-candidate import", () => {
         record.day_in_life.daytime,
         record.day_in_life.evening,
       ]) {
-        expectComplete(item.title_zh, item.title_en, item.body_zh, item.body_en);
+        expectComplete(
+          item.title_zh,
+          item.title_en,
+          item.body_zh,
+          item.body_en,
+        );
       }
     }
   });
@@ -134,8 +169,9 @@ describe("ROAMTYPE 80-record production-candidate import", () => {
   it("contains exactly four code-aligned style interactions per record", () => {
     for (const record of ROAMTYPE_PRODUCTION_CANDIDATES) {
       expect(record.four_style_interaction).toHaveLength(4);
-      expect(record.four_style_interaction.map(({ letter }) => letter).join(""))
-        .toBe(record.code);
+      expect(
+        record.four_style_interaction.map(({ letter }) => letter).join(""),
+      ).toBe(record.code);
     }
   });
 
@@ -143,10 +179,7 @@ describe("ROAMTYPE 80-record production-candidate import", () => {
     for (const record of ROAMTYPE_PRODUCTION_CANDIDATES) {
       expect(record.four_familiar_scenes).toHaveLength(4);
       expect(record.four_familiar_scenes.map(({ index }) => index)).toEqual([
-        1,
-        2,
-        3,
-        4,
+        1, 2, 3, 4,
       ]);
     }
   });
@@ -154,8 +187,9 @@ describe("ROAMTYPE 80-record production-candidate import", () => {
   it("contains exactly four Superpower/Fine Print entries per record", () => {
     for (const record of ROAMTYPE_PRODUCTION_CANDIDATES) {
       expect(record.superpowers).toHaveLength(4);
-      expect(record.superpowers.map(({ dimension }) => dimension).join(""))
-        .toBe(record.code);
+      expect(
+        record.superpowers.map(({ dimension }) => dimension).join(""),
+      ).toBe(record.code);
       for (const item of record.superpowers) {
         expectComplete(item.fine_print_zh, item.fine_print_en);
       }
@@ -204,22 +238,29 @@ describe("ROAMTYPE 80-record production-candidate import", () => {
   it("keeps all deleted legacy modules explicitly absent", () => {
     for (const record of ROAMTYPE_PRODUCTION_CANDIDATES) {
       expect(record.legacy_modules_absent).toEqual(legacyModules);
-      for (const moduleName of legacyModules) expect(record).not.toHaveProperty(moduleName);
+      for (const moduleName of legacyModules)
+        expect(record).not.toHaveProperty(moduleName);
     }
   });
 
-  it("leaves the approved NWGC source byte-for-byte unchanged", () => {
+  it("keeps the polished NWGC source byte-for-byte stable", () => {
     const source = readFileSync(join(directory, "nwgc-gold-result.ts"));
     expect(createHash("sha256").update(source).digest("hex")).toBe(
-      "392d51af3b9390580625060f1a38579ae179f25d89920705ad86460d4ffd185d",
+      "576fcf54e45c31a464a579cd77dc47dc64d733e1d78a35f44db32479d5389b98",
     );
   });
 
   it("keeps imported content outside the public/client result boundary", () => {
     const sources = [
       readFileSync(join(directory, "../index.ts"), "utf8"),
-      readFileSync(join(directory, "../../../app/assessment/result-gate.tsx"), "utf8"),
-      readFileSync(join(directory, "../../../server/result-sessions/service.ts"), "utf8"),
+      readFileSync(
+        join(directory, "../../../app/assessment/result-gate.tsx"),
+        "utf8",
+      ),
+      readFileSync(
+        join(directory, "../../../server/result-sessions/service.ts"),
+        "utf8",
+      ),
     ];
     for (const source of sources) {
       expect(source).not.toMatch(
@@ -228,15 +269,25 @@ describe("ROAMTYPE 80-record production-candidate import", () => {
     }
   });
 
-  it("leaves the development preview fixed to existing NWGC gold content", () => {
-    const source = readFileSync(
+  it("keeps all real-type development-preview content behind the server-only payload builder", () => {
+    const routeSource = readFileSync(
       join(directory, "../../../app/api/dev/result-preview/route.ts"),
       "utf8",
     );
-    expect(source).toContain('code: "NWGC"');
-    expect(source).toContain("NWGC_GOLD_RESULT.identity");
-    expect(source).toContain("NWGC_GOLD_RESULT.full");
-    expect(source).not.toMatch(/ROAMTYPE_PRODUCTION_CANDIDATES|PRODUCTION_CANDIDATE_BY_CODE/);
+    const payloadSource = readFileSync(
+      join(directory, "../../../server/dev-result-preview-payload.ts"),
+      "utf8",
+    );
+    expect(routeSource).toContain(
+      "developmentPreviewPayloadForSession(session)",
+    );
+    expect(payloadSource).toContain("code: session.typeCode");
+    expect(payloadSource).toContain(
+      "developmentPreviewResultFor(session.typeCode)",
+    );
+    expect(`${routeSource}\n${payloadSource}`).not.toMatch(
+      /code:\s*[\"']NWGC[\"']/,
+    );
   });
 
   it("keeps the development preview impossible to enable in production", () => {

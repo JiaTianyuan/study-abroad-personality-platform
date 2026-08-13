@@ -1,28 +1,26 @@
 export const ENTITLEMENT_CONTRACT_VERSION =
-  "roamtype-entitlement-paywall-v1" as const;
+  "roamtype-entitlement-paywall-v2" as const;
 
 export const ENTITLEMENT_CURRENCY = "CNY" as const;
-export type EntitlementAssessmentMode = "quick" | "advanced";
+export type EntitlementAssessmentMode = "quick";
+
+export const ENTITLEMENT_STATES = [
+  "FREE",
+  "PERSONALITY_REVEAL",
+  "FULL_RESULT",
+] as const;
+export type EntitlementState = (typeof ENTITLEMENT_STATES)[number];
 
 export const ENTITLEMENT_CAPABILITIES = [
-  "personality-identity",
-  "full-personality-avatar",
-  "full-entertainment-result",
-  "perler-pattern",
+  "personality-reveal",
+  "full-result",
 ] as const;
-
-export type EntitlementCapability =
-  (typeof ENTITLEMENT_CAPABILITIES)[number];
+export type EntitlementCapability = (typeof ENTITLEMENT_CAPABILITIES)[number];
 
 export const FREE_ENTITLEMENT_CAPABILITIES =
   [] as const satisfies readonly EntitlementCapability[];
 
-export type UnlockOfferId =
-  | "quick-base"
-  | "quick-full"
-  | "quick-perler-addon"
-  | "advanced-base"
-  | "advanced-full";
+export type UnlockOfferId = "personality-reveal" | "full-result-upgrade";
 
 export type UnlockOffer = Readonly<{
   id: UnlockOfferId;
@@ -32,81 +30,55 @@ export type UnlockOffer = Readonly<{
   requires: readonly EntitlementCapability[];
 }>;
 
-const IDENTITY_CAPABILITIES = [
-  "personality-identity",
-  "full-personality-avatar",
-] as const satisfies readonly EntitlementCapability[];
-
 export const UNLOCK_OFFERS = {
-  "quick-base": {
-    id: "quick-base",
+  "personality-reveal": {
+    id: "personality-reveal",
     assessmentMode: "quick",
     amountFen: 299,
-    grants: IDENTITY_CAPABILITIES,
+    grants: ["personality-reveal"],
     requires: [],
   },
-  "quick-full": {
-    id: "quick-full",
+  "full-result-upgrade": {
+    id: "full-result-upgrade",
     assessmentMode: "quick",
-    amountFen: 799,
-    grants: [...IDENTITY_CAPABILITIES, "full-entertainment-result"],
-    requires: [],
-  },
-  "quick-perler-addon": {
-    id: "quick-perler-addon",
-    assessmentMode: "quick",
-    amountFen: 100,
-    grants: ["perler-pattern"],
-    requires: ["full-entertainment-result"],
-  },
-  "advanced-base": {
-    id: "advanced-base",
-    assessmentMode: "advanced",
-    amountFen: 499,
-    grants: IDENTITY_CAPABILITIES,
-    requires: [],
-  },
-  "advanced-full": {
-    id: "advanced-full",
-    assessmentMode: "advanced",
-    amountFen: 899,
-    grants: [
-      ...IDENTITY_CAPABILITIES,
-      "full-entertainment-result",
-      "perler-pattern",
-    ],
-    requires: [],
+    amountFen: 200,
+    grants: ["full-result"],
+    requires: ["personality-reveal"],
   },
 } as const satisfies Readonly<Record<UnlockOfferId, UnlockOffer>>;
 
-export const QUICK_FULL_WITH_PERLER_TOTAL_FEN =
-  UNLOCK_OFFERS["quick-full"].amountFen +
-  UNLOCK_OFFERS["quick-perler-addon"].amountFen;
+export const PERSONALITY_REVEAL_PRICE_FEN =
+  UNLOCK_OFFERS["personality-reveal"].amountFen;
+export const FULL_RESULT_UPGRADE_PRICE_FEN =
+  UNLOCK_OFFERS["full-result-upgrade"].amountFen;
+export const FULL_RESULT_TOTAL_PRICE_FEN =
+  PERSONALITY_REVEAL_PRICE_FEN + FULL_RESULT_UPGRADE_PRICE_FEN;
 
 export function capabilitiesForOffers(
   offerIds: readonly UnlockOfferId[],
 ): ReadonlySet<EntitlementCapability> {
-  const offers = offerIds.map((offerId) => UNLOCK_OFFERS[offerId]);
-  const modes = new Set(offers.map(({ assessmentMode }) => assessmentMode));
-
-  if (modes.size > 1) {
-    throw new Error("Entitlement offers must belong to one assessment mode.");
-  }
-
-  const capabilities = new Set(
-    offers.flatMap(({ grants }) => grants),
-  );
-  const missingRequirement = offers
-    .flatMap(({ requires }) => requires)
-    .find((requirement) => !capabilities.has(requirement));
-
-  if (missingRequirement) {
-    throw new Error(
-      `Entitlement offer requirement is missing: ${missingRequirement}.`,
+  const capabilities = new Set<EntitlementCapability>();
+  for (const offerId of offerIds) {
+    const offer = UNLOCK_OFFERS[offerId];
+    const missingRequirement = offer.requires.find(
+      (requirement) => !capabilities.has(requirement),
     );
+    if (missingRequirement) {
+      throw new Error(
+        `Entitlement offer requirement is missing: ${missingRequirement}.`,
+      );
+    }
+    offer.grants.forEach((capability) => capabilities.add(capability));
   }
-
   return capabilities;
+}
+
+export function entitlementStateForCapabilities(
+  capabilities: ReadonlySet<EntitlementCapability>,
+): EntitlementState {
+  if (capabilities.has("full-result")) return "FULL_RESULT";
+  if (capabilities.has("personality-reveal")) return "PERSONALITY_REVEAL";
+  return "FREE";
 }
 
 export function hasEntitlementCapability(

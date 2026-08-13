@@ -13,8 +13,8 @@
       "identity": {
         "tagline_zh": "你最像自己的时候，往往不是做决定的那一刻，而是别人开始问“那现在怎么办”的那几秒。",
         "tagline_en": "You may not speak first, but your operating system becomes very visible once the room needs a next move.",
-        "description_zh": "真正认识你的人不会先说你“是什么类型”，他们会先想到：有某些场面一出现，你就会自动进入自己的工作模式。\n\n很多人遇到混乱先开会，你更像是先把桌子扶正、线接上、缺口补掉。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；统筹者让你会自然留意顺序、分工和谁还没接上；回应者决定你怎么把别人接进来；换轨者则决定事情一旦不确定，你先做哪一步。\n\n所以“边接话边救场”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太能干时，最容易被分配到那种“没人负责但总得有人做”的事情。",
-        "description_en": "People who know you well would not start with a trait word. They would start with the situations that reliably switch you into your mode.\n\nWhen things get messy, some people schedule a meeting; you are more likely to steady the table and fix the missing piece.\n\nYour Diver side makes you get into the situation and improve it while moving; your Coordinator side makes you notice sequence, ownership, and who has not been looped in; your Responder side shapes how you bring other people in; and your Rerouter side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Live-Fix Friend”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nCompetence has a tax: the jobs nobody owns start mysteriously finding you."
+        "description_zh": "很多人遇到混乱先开会，你更像是先把桌子扶正、线接上、缺口补掉。你会先上手再边做边改，也会留意谁没跟上或已经没电，于是「边接话边救场」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "People who know you well would not start with a trait word. You learns by getting hands-on and notices who is lost or out of battery, so “The Live-Fix Friend” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -172,8 +172,8 @@
       "identity": {
         "tagline_zh": "留学现场一到某个熟悉卡点，你的默认设置就会自己上线。",
         "tagline_en": "Your default settings become obvious the moment study-abroad life hits one of its familiar little bottlenecks.",
-        "description_zh": "你在留学生活里最明显的地方，不是某一种“性格标签”，而是事情靠近你以后会发生什么。\n\n很多人遇到混乱先开会，你更像是先把桌子扶正、线接上、缺口补掉。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；统筹者让你会自然留意顺序、分工和谁还没接上；回应者决定你怎么把别人接进来；缓冲者则决定事情一旦不确定，你先做哪一步。\n\n所以“默默把全场接住”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太能干时，最容易被分配到那种“没人负责但总得有人做”的事情。",
-        "description_en": "Your study-abroad personality is less about a neat label and more about what tends to happen once a situation reaches you.\n\nWhen things get messy, some people schedule a meeting; you are more likely to steady the table and fix the missing piece.\n\nYour Diver side makes you get into the situation and improve it while moving; your Coordinator side makes you notice sequence, ownership, and who has not been looped in; your Responder side shapes how you bring other people in; and your Stabilizer side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Human Safety Net”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nCompetence has a tax: the jobs nobody owns start mysteriously finding you."
+        "description_zh": "很多人遇到混乱先开会，你更像是先把桌子扶正、线接上、缺口补掉。你会先上手再边做边改，也会把顺序和缺口排明白，于是「默默把全场接住」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "Your study-abroad personality is less about a neat label and more about what tends to happen once a situation reaches you. You learns by getting hands-on and puts the steps and gaps in order, so “The Human Safety Net” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -331,8 +331,8 @@
       "identity": {
         "tagline_zh": "你不一定最先说话，但很多人遇到混乱先开会，你更像是先把桌子扶正、线接上、缺口补掉",
         "tagline_en": "You are most yourself in the few seconds after someone asks, “Okay, so what now?”",
-        "description_zh": "真正认识你的人不会先说你“是什么类型”，他们会先想到：有某些场面一出现，你就会自动进入自己的工作模式。\n\n很多人遇到混乱先开会，你更像是先把桌子扶正、线接上、缺口补掉。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；简化者让你会删掉多余步骤，找最短但靠谱的路径；组局者决定你怎么把别人接进来；理清者则决定事情一旦不确定，你先做哪一步。\n\n所以“一上手就建流程”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太能干时，最容易被分配到那种“没人负责但总得有人做”的事情。",
-        "description_en": "People who know you well would not start with a trait word. They would start with the situations that reliably switch you into your mode.\n\nWhen things get messy, some people schedule a meeting; you are more likely to steady the table and fix the missing piece.\n\nYour Diver side makes you get into the situation and improve it while moving; your Streamliner side makes you remove unnecessary steps and find the shortest reliable path; your Gatherer side shapes how you bring other people in; and your Clarifier side decides what you do first when certainty disappears.\n\nThat is the joke behind “The “There’s an Easier Way” Friend”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nCompetence has a tax: the jobs nobody owns start mysteriously finding you."
+        "description_zh": "很多人遇到混乱先开会，你更像是先把桌子扶正、线接上、缺口补掉。你会先上手再边做边改，也会把散着的人拉到一起，于是「一上手就建流程」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "People who know you well would not start with a trait word. You learns by getting hands-on and gets scattered people together, so “The “There’s an Easier Way” Friend” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -490,8 +490,8 @@
       "identity": {
         "tagline_zh": "你最像自己的时候，往往不是做决定的那一刻，而是别人开始问“那现在怎么办”的那几秒。",
         "tagline_en": "You may not speak first, but your operating system becomes very visible once the room needs a next move.",
-        "description_zh": "你的留学人格不是靠一句“外向/内向”就能解释，它更像一套处理陌生环境的默认动作。\n\n很多人负责说“有空一起”，你更擅长让那句话真的长出时间、地点和人。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；简化者让你会删掉多余步骤，找最短但靠谱的路径；组局者决定你怎么把别人接进来；换轨者则决定事情一旦不确定，你先做哪一步。\n\n所以“现做现改还能组队”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太会让局成立时，常常顺手承担了别人本来应该分担的组织成本。",
-        "description_en": "A single introvert/extrovert label misses the point. You operate more like a default system for handling unfamiliar situations.\n\nA lot of people say “we should hang out sometime.” You are unusually good at making that sentence acquire a date and a location.\n\nYour Diver side makes you get into the situation and improve it while moving; your Streamliner side makes you remove unnecessary steps and find the shortest reliable path; your Gatherer side shapes how you bring other people in; and your Rerouter side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Live-Edit Ringleader”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nIf you are too good at making plans real, you can quietly absorb everyone else’s share of the organizing work."
+        "description_zh": "很多人负责说“有空一起”，你更擅长让那句话真的长出时间、地点和人。你会先上手再边做边改，也会砍掉多余步骤，于是「现做现改还能组队」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "A single introvert/extrovert label misses the point. You learns by getting hands-on and cuts away unnecessary steps, so “The Live-Edit Ringleader” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -649,8 +649,8 @@
       "identity": {
         "tagline_zh": "你最像自己的时候，往往不是做决定的那一刻，而是别人开始问“那现在怎么办”的那几秒。",
         "tagline_en": "You may not speak first, but your operating system becomes very visible once the room needs a next move.",
-        "description_zh": "你在留学生活里最明显的地方，不是某一种“性格标签”，而是事情靠近你以后会发生什么。\n\n很多人遇到混乱先开会，你更像是先把桌子扶正、线接上、缺口补掉。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；简化者让你会删掉多余步骤，找最短但靠谱的路径；组局者决定你怎么把别人接进来；缓冲者则决定事情一旦不确定，你先做哪一步。\n\n所以“少说两句直接搭把手”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太能干时，最容易被分配到那种“没人负责但总得有人做”的事情。",
-        "description_en": "Your study-abroad personality is less about a neat label and more about what tends to happen once a situation reaches you.\n\nWhen things get messy, some people schedule a meeting; you are more likely to steady the table and fix the missing piece.\n\nYour Diver side makes you get into the situation and improve it while moving; your Streamliner side makes you remove unnecessary steps and find the shortest reliable path; your Gatherer side shapes how you bring other people in; and your Stabilizer side decides what you do first when certainty disappears.\n\nThat is the joke behind “The No-Fuss Teammate”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nCompetence has a tax: the jobs nobody owns start mysteriously finding you."
+        "description_zh": "很多人遇到混乱先开会，你更像是先把桌子扶正、线接上、缺口补掉。你会先上手再边做边改，也会砍掉多余步骤，于是「少说两句直接搭把手」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "Your study-abroad personality is less about a neat label and more about what tends to happen once a situation reaches you. You learns by getting hands-on and cuts away unnecessary steps, so “The No-Fuss Teammate” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -808,8 +808,8 @@
       "identity": {
         "tagline_zh": "你最像自己的时候，往往不是做决定的那一刻，而是别人开始问“那现在怎么办”的那几秒。",
         "tagline_en": "You may not speak first, but your operating system becomes very visible once the room needs a next move.",
-        "description_zh": "你在留学生活里最明显的地方，不是某一种“性格标签”，而是事情靠近你以后会发生什么。\n\n很多人遇到混乱先开会，你更像是先把桌子扶正、线接上、缺口补掉。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；简化者让你会删掉多余步骤，找最短但靠谱的路径；点火者决定你怎么把别人接进来；理清者则决定事情一旦不确定，你先做哪一步。\n\n所以“边做边把全场聊热”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太能干时，最容易被分配到那种“没人负责但总得有人做”的事情。",
-        "description_en": "Your study-abroad personality is less about a neat label and more about what tends to happen once a situation reaches you.\n\nWhen things get messy, some people schedule a meeting; you are more likely to steady the table and fix the missing piece.\n\nYour Diver side makes you get into the situation and improve it while moving; your Streamliner side makes you remove unnecessary steps and find the shortest reliable path; your Kindler side shapes how you bring other people in; and your Clarifier side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Hands-On Hype Machine”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nCompetence has a tax: the jobs nobody owns start mysteriously finding you."
+        "description_zh": "很多人遇到混乱先开会，你更像是先把桌子扶正、线接上、缺口补掉。你会先上手再边做边改，也会用一句话把场面点活，于是「边做边把全场聊热」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "Your study-abroad personality is less about a neat label and more about what tends to happen once a situation reaches you. You learns by getting hands-on and restarts a room with one line, so “The Hands-On Hype Machine” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -967,8 +967,8 @@
       "identity": {
         "tagline_zh": "留学现场一到某个熟悉卡点，你的默认设置就会自己上线。",
         "tagline_en": "Your default settings become obvious the moment study-abroad life hits one of its familiar little bottlenecks.",
-        "description_zh": "真正认识你的人不会先说你“是什么类型”，他们会先想到：有某些场面一出现，你就会自动进入自己的工作模式。\n\n别人看到计划崩了，你先看到“那现在还能怎么走”。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；简化者让你会删掉多余步骤，找最短但靠谱的路径；点火者决定你怎么把别人接进来；换轨者则决定事情一旦不确定，你先做哪一步。\n\n所以“当场换梗救场王”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太会接住变化时，别人会误以为任何临时改动都不需要付代价。",
-        "description_en": "People who know you well would not start with a trait word. They would start with the situations that reliably switch you into your mode.\n\nOther people see a broken plan; you see the next route that could still work.\n\nYour Diver side makes you get into the situation and improve it while moving; your Streamliner side makes you remove unnecessary steps and find the shortest reliable path; your Kindler side shapes how you bring other people in; and your Rerouter side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Improv Reset Button”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nBecause you recover so well, people can start acting as if last-minute changes are free."
+        "description_zh": "别人看到计划崩了，你先看到“那现在还能怎么走”。你会先上手再边做边改，也会砍掉多余步骤，于是「当场换梗救场王」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "People who know you well would not start with a trait word. You learns by getting hands-on and cuts away unnecessary steps, so “The Improv Reset Button” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -1126,8 +1126,8 @@
       "identity": {
         "tagline_zh": "留学现场一到某个熟悉卡点，你的默认设置就会自己上线。",
         "tagline_en": "Your default settings become obvious the moment study-abroad life hits one of its familiar little bottlenecks.",
-        "description_zh": "你的留学人格不是靠一句“外向/内向”就能解释，它更像一套处理陌生环境的默认动作。\n\n别人以为你只是安静，熟一点的人才知道你其实一直在接收现场信号。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；简化者让你会删掉多余步骤，找最短但靠谱的路径；点火者决定你怎么把别人接进来；缓冲者则决定事情一旦不确定，你先做哪一步。\n\n所以“低音量行动派”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你很会让别人舒服，所以自己的社交电量往往到最后才被人看见。",
-        "description_en": "A single introvert/extrovert label misses the point. You operate more like a default system for handling unfamiliar situations.\n\nPeople may read you as quiet; people who know you realize you are constantly taking in the room.\n\nYour Diver side makes you get into the situation and improve it while moving; your Streamliner side makes you remove unnecessary steps and find the shortest reliable path; your Kindler side shapes how you bring other people in; and your Stabilizer side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Quiet Spark Plug”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nYou are good at making others comfortable, which means your own social battery is often the last thing anyone notices."
+        "description_zh": "别人以为你只是安静，其实你只是没打算浪费动作。现场一乱，你通常先上手、顺手砍步骤，再丢一句不尴尬的话把大家接起来。等别人还在讨论“怎么办”，你已经把事情往前推了一截——副作用是，大家很容易默认你一直都很靠谱。",
+        "description_en": "A single introvert/extrovert label misses the point. You learns by getting into the real thing, cuts a messy process down to what works, and can restart a stalled room with one line. When the noise rises, you lower it before reacting—which is how “The Quiet Spark Plug” often moves the scene forward before anyone notices; useful, until everyone assumes you will do it again."
       },
       "four_style_interaction": [
         {
@@ -1285,8 +1285,8 @@
       "identity": {
         "tagline_zh": "留学现场一到某个熟悉卡点，你的默认设置就会自己上线。",
         "tagline_en": "Your default settings become obvious the moment study-abroad life hits one of its familiar little bottlenecks.",
-        "description_zh": "真正认识你的人不会先说你“是什么类型”，他们会先想到：有某些场面一出现，你就会自动进入自己的工作模式。\n\n别人以为你只是安静，熟一点的人才知道你其实一直在接收现场信号。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；简化者让你会删掉多余步骤，找最短但靠谱的路径；回应者决定你怎么把别人接进来；理清者则决定事情一旦不确定，你先做哪一步。\n\n所以“手上不停嘴上接球”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你很会让别人舒服，所以自己的社交电量往往到最后才被人看见。",
-        "description_en": "People who know you well would not start with a trait word. They would start with the situations that reliably switch you into your mode.\n\nPeople may read you as quiet; people who know you realize you are constantly taking in the room.\n\nYour Diver side makes you get into the situation and improve it while moving; your Streamliner side makes you remove unnecessary steps and find the shortest reliable path; your Responder side shapes how you bring other people in; and your Clarifier side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Multitasking Listener”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nYou are good at making others comfortable, which means your own social battery is often the last thing anyone notices."
+        "description_zh": "别人以为你只是安静，熟一点的人才知道你其实一直在接收现场信号。你会先上手再边做边改，也会先把事实和版本理清，于是「手上不停嘴上接球」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "People who know you well would not start with a trait word. You learns by getting hands-on and clarifies the facts and versions, so “The Multitasking Listener” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -1444,8 +1444,8 @@
       "identity": {
         "tagline_zh": "你不一定最先说话，但别人看到计划崩了，你先看到“那现在还能怎么走”",
         "tagline_en": "You are most yourself in the few seconds after someone asks, “Okay, so what now?”",
-        "description_zh": "真正认识你的人不会先说你“是什么类型”，他们会先想到：有某些场面一出现，你就会自动进入自己的工作模式。\n\n别人看到计划崩了，你先看到“那现在还能怎么走”。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；简化者让你会删掉多余步骤，找最短但靠谱的路径；回应者决定你怎么把别人接进来；换轨者则决定事情一旦不确定，你先做哪一步。\n\n所以“哪里缺人往哪补”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太会接住变化时，别人会误以为任何临时改动都不需要付代价。",
-        "description_en": "People who know you well would not start with a trait word. They would start with the situations that reliably switch you into your mode.\n\nOther people see a broken plan; you see the next route that could still work.\n\nYour Diver side makes you get into the situation and improve it while moving; your Streamliner side makes you remove unnecessary steps and find the shortest reliable path; your Responder side shapes how you bring other people in; and your Rerouter side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Gap-Filling Wildcard”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nBecause you recover so well, people can start acting as if last-minute changes are free."
+        "description_zh": "别人看到计划崩了，你先看到“那现在还能怎么走”。你会先上手再边做边改，也会留意谁没跟上或已经没电，于是「哪里缺人往哪补」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "People who know you well would not start with a trait word. You learns by getting hands-on and notices who is lost or out of battery, so “The Gap-Filling Wildcard” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -1603,8 +1603,8 @@
       "identity": {
         "tagline_zh": "你不一定最先说话，但别人以为你只是安静，熟一点的人才知道你其实一直在接收现场信号",
         "tagline_en": "You are most yourself in the few seconds after someone asks, “Okay, so what now?”",
-        "description_zh": "你在留学生活里最明显的地方，不是某一种“性格标签”，而是事情靠近你以后会发生什么。\n\n别人以为你只是安静，熟一点的人才知道你其实一直在接收现场信号。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；简化者让你会删掉多余步骤，找最短但靠谱的路径；回应者决定你怎么把别人接进来；缓冲者则决定事情一旦不确定，你先做哪一步。\n\n所以“默默上手不抢麦”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你很会让别人舒服，所以自己的社交电量往往到最后才被人看见。",
-        "description_en": "Your study-abroad personality is less about a neat label and more about what tends to happen once a situation reaches you.\n\nPeople may read you as quiet; people who know you realize you are constantly taking in the room.\n\nYour Diver side makes you get into the situation and improve it while moving; your Streamliner side makes you remove unnecessary steps and find the shortest reliable path; your Responder side shapes how you bring other people in; and your Stabilizer side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Quiet Ground Crew”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nYou are good at making others comfortable, which means your own social battery is often the last thing anyone notices."
+        "description_zh": "别人以为你只是安静，熟一点的人才知道你其实一直在接收现场信号。你会先上手再边做边改，也会砍掉多余步骤，于是「默默上手不抢麦」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "Your study-abroad personality is less about a neat label and more about what tends to happen once a situation reaches you. You learns by getting hands-on and cuts away unnecessary steps, so “The Quiet Ground Crew” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -1762,8 +1762,8 @@
       "identity": {
         "tagline_zh": "你最像自己的时候，往往不是做决定的那一刻，而是别人开始问“那现在怎么办”的那几秒。",
         "tagline_en": "You may not speak first, but your operating system becomes very visible once the room needs a next move.",
-        "description_zh": "你在留学生活里最明显的地方，不是某一种“性格标签”，而是事情靠近你以后会发生什么。\n\n你对时间的感觉不是“准点强迫症”，而是很会判断现在到底该冲、该等还是该撤。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；节奏调配者让你更在意人和事情能不能以可持续的速度往前走；组局者决定你怎么把别人接进来；理清者则决定事情一旦不确定，你先做哪一步。\n\n所以“冲刺期自动成团”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太会接管节奏时，别人会忘记自己也应该看时间。\n\n校准注记（已纳入本版方向）：DDL会把散乱焦虑压成共同节拍；你会先找那个让所有人卡住的真正阻塞点。",
-        "description_en": "Your study-abroad personality is less about a neat label and more about what tends to happen once a situation reaches you.\n\nYour sense of timing is less about punctuality and more about knowing when to sprint, wait, or call it.\n\nYour Diver side makes you get into the situation and improve it while moving; your Pacer side makes you protect a sustainable rhythm for both people and plans; your Gatherer side shapes how you bring other people in; and your Clarifier side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Sprint-Week Ringleader”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nWhen you manage the pace too well, other people can forget they were supposed to watch the clock too."
+        "description_zh": "你对时间的感觉不是“准点强迫症”，而是很会判断现在到底该冲、该等还是该撤。你会先上手再边做边改，也会把散着的人拉到一起，于是「冲刺期自动成团」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "Your study-abroad personality is less about a neat label and more about what tends to happen once a situation reaches you. You learns by getting hands-on and gets scattered people together, so “The Sprint-Week Ringleader” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -1921,8 +1921,8 @@
       "identity": {
         "tagline_zh": "留学现场一到某个熟悉卡点，你的默认设置就会自己上线。",
         "tagline_en": "Your default settings become obvious the moment study-abroad life hits one of its familiar little bottlenecks.",
-        "description_zh": "你的留学人格不是靠一句“外向/内向”就能解释，它更像一套处理陌生环境的默认动作。\n\n别人看到计划崩了，你先看到“那现在还能怎么走”。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；节奏调配者让你更在意人和事情能不能以可持续的速度往前走；组局者决定你怎么把别人接进来；换轨者则决定事情一旦不确定，你先做哪一步。\n\n所以“说走就走改道团”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太会接住变化时，别人会误以为任何临时改动都不需要付代价。",
-        "description_en": "A single introvert/extrovert label misses the point. You operate more like a default system for handling unfamiliar situations.\n\nOther people see a broken plan; you see the next route that could still work.\n\nYour Diver side makes you get into the situation and improve it while moving; your Pacer side makes you protect a sustainable rhythm for both people and plans; your Gatherer side shapes how you bring other people in; and your Rerouter side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Detour Magnet”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nBecause you recover so well, people can start acting as if last-minute changes are free."
+        "description_zh": "别人看到计划崩了，你先看到“那现在还能怎么走”。你会先上手再边做边改，也会挑准该冲、该等、该撤的时机，于是「说走就走改道团」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "A single introvert/extrovert label misses the point. You learns by getting hands-on and knows when to sprint, wait, or leave, so “The Detour Magnet” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -2080,8 +2080,8 @@
       "identity": {
         "tagline_zh": "留学现场一到某个熟悉卡点，你的默认设置就会自己上线。",
         "tagline_en": "Your default settings become obvious the moment study-abroad life hits one of its familiar little bottlenecks.",
-        "description_zh": "你的留学人格不是靠一句“外向/内向”就能解释，它更像一套处理陌生环境的默认动作。\n\n你对时间的感觉不是“准点强迫症”，而是很会判断现在到底该冲、该等还是该撤。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；节奏调配者让你更在意人和事情能不能以可持续的速度往前走；组局者决定你怎么把别人接进来；缓冲者则决定事情一旦不确定，你先做哪一步。\n\n所以“全队电量我来配”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太会接管节奏时，别人会忘记自己也应该看时间。",
-        "description_en": "A single introvert/extrovert label misses the point. You operate more like a default system for handling unfamiliar situations.\n\nYour sense of timing is less about punctuality and more about knowing when to sprint, wait, or call it.\n\nYour Diver side makes you get into the situation and improve it while moving; your Pacer side makes you protect a sustainable rhythm for both people and plans; your Gatherer side shapes how you bring other people in; and your Stabilizer side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Pace-Setting Plus-One”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nWhen you manage the pace too well, other people can forget they were supposed to watch the clock too."
+        "description_zh": "你对时间的感觉不是“准点强迫症”，而是很会判断现在到底该冲、该等还是该撤。你会先上手再边做边改，也会挑准该冲、该等、该撤的时机，于是「全队电量我来配」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "A single introvert/extrovert label misses the point. You learns by getting hands-on and knows when to sprint, wait, or leave, so “The Pace-Setting Plus-One” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -2239,8 +2239,8 @@
       "identity": {
         "tagline_zh": "你不一定最先说话，但你对时间的感觉不是“准点强迫症”，而是很会判断现在到底该冲、该等还是该撤",
         "tagline_en": "You are most yourself in the few seconds after someone asks, “Okay, so what now?”",
-        "description_zh": "你在留学生活里最明显的地方，不是某一种“性格标签”，而是事情靠近你以后会发生什么。\n\n你对时间的感觉不是“准点强迫症”，而是很会判断现在到底该冲、该等还是该撤。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；节奏调配者让你更在意人和事情能不能以可持续的速度往前走；点火者决定你怎么把别人接进来；理清者则决定事情一旦不确定，你先做哪一步。\n\n所以“卡点出现气氛王”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太会接管节奏时，别人会忘记自己也应该看时间。",
-        "description_en": "Your study-abroad personality is less about a neat label and more about what tends to happen once a situation reaches you.\n\nYour sense of timing is less about punctuality and more about knowing when to sprint, wait, or call it.\n\nYour Diver side makes you get into the situation and improve it while moving; your Pacer side makes you protect a sustainable rhythm for both people and plans; your Kindler side shapes how you bring other people in; and your Clarifier side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Perfect-Timing Spark”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nWhen you manage the pace too well, other people can forget they were supposed to watch the clock too."
+        "description_zh": "你对时间的感觉不是“准点强迫症”，而是很会判断现在到底该冲、该等还是该撤。你会先上手再边做边改，也会用一句话把场面点活，于是「卡点出现气氛王」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "Your study-abroad personality is less about a neat label and more about what tends to happen once a situation reaches you. You learns by getting hands-on and restarts a room with one line, so “The Perfect-Timing Spark” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -2398,8 +2398,8 @@
       "identity": {
         "tagline_zh": "你不一定最先说话，但别人看到计划崩了，你先看到“那现在还能怎么走”",
         "tagline_en": "You are most yourself in the few seconds after someone asks, “Okay, so what now?”",
-        "description_zh": "真正认识你的人不会先说你“是什么类型”，他们会先想到：有某些场面一出现，你就会自动进入自己的工作模式。\n\n别人看到计划崩了，你先看到“那现在还能怎么走”。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；节奏调配者让你更在意人和事情能不能以可持续的速度往前走；点火者决定你怎么把别人接进来；换轨者则决定事情一旦不确定，你先做哪一步。\n\n所以“临场加戏永动机”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太会接住变化时，别人会误以为任何临时改动都不需要付代价。",
-        "description_en": "People who know you well would not start with a trait word. They would start with the situations that reliably switch you into your mode.\n\nOther people see a broken plan; you see the next route that could still work.\n\nYour Diver side makes you get into the situation and improve it while moving; your Pacer side makes you protect a sustainable rhythm for both people and plans; your Kindler side shapes how you bring other people in; and your Rerouter side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Plot-Twist Machine”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nBecause you recover so well, people can start acting as if last-minute changes are free."
+        "description_zh": "别人看到计划崩了，你先看到“那现在还能怎么走”。你会先上手再边做边改，也会挑准该冲、该等、该撤的时机，于是「临场加戏永动机」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "People who know you well would not start with a trait word. You learns by getting hands-on and knows when to sprint, wait, or leave, so “The Plot-Twist Machine” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -2557,8 +2557,8 @@
       "identity": {
         "tagline_zh": "你最像自己的时候，往往不是做决定的那一刻，而是别人开始问“那现在怎么办”的那几秒。",
         "tagline_en": "You may not speak first, but your operating system becomes very visible once the room needs a next move.",
-        "description_zh": "你的留学人格不是靠一句“外向/内向”就能解释，它更像一套处理陌生环境的默认动作。\n\n你对时间的感觉不是“准点强迫症”，而是很会判断现在到底该冲、该等还是该撤。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；节奏调配者让你更在意人和事情能不能以可持续的速度往前走；点火者决定你怎么把别人接进来；缓冲者则决定事情一旦不确定，你先做哪一步。\n\n所以“慢启动但超长待机”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太会接管节奏时，别人会忘记自己也应该看时间。",
-        "description_en": "A single introvert/extrovert label misses the point. You operate more like a default system for handling unfamiliar situations.\n\nYour sense of timing is less about punctuality and more about knowing when to sprint, wait, or call it.\n\nYour Diver side makes you get into the situation and improve it while moving; your Pacer side makes you protect a sustainable rhythm for both people and plans; your Kindler side shapes how you bring other people in; and your Stabilizer side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Slow-Burn Marathoner”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nWhen you manage the pace too well, other people can forget they were supposed to watch the clock too."
+        "description_zh": "你对时间的感觉不是“准点强迫症”，而是很会判断现在到底该冲、该等还是该撤。你会先上手再边做边改，也会挑准该冲、该等、该撤的时机，于是「慢启动但超长待机」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "A single introvert/extrovert label misses the point. You learns by getting hands-on and knows when to sprint, wait, or leave, so “The Slow-Burn Marathoner” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -2716,8 +2716,8 @@
       "identity": {
         "tagline_zh": "你不一定最先说话，但别人以为你只是安静，熟一点的人才知道你其实一直在接收现场信号",
         "tagline_en": "You are most yourself in the few seconds after someone asks, “Okay, so what now?”",
-        "description_zh": "你的留学人格不是靠一句“外向/内向”就能解释，它更像一套处理陌生环境的默认动作。\n\n别人以为你只是安静，熟一点的人才知道你其实一直在接收现场信号。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；节奏调配者让你更在意人和事情能不能以可持续的速度往前走；回应者决定你怎么把别人接进来；理清者则决定事情一旦不确定，你先做哪一步。\n\n所以“接话永远正好”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你很会让别人舒服，所以自己的社交电量往往到最后才被人看见。",
-        "description_en": "A single introvert/extrovert label misses the point. You operate more like a default system for handling unfamiliar situations.\n\nPeople may read you as quiet; people who know you realize you are constantly taking in the room.\n\nYour Diver side makes you get into the situation and improve it while moving; your Pacer side makes you protect a sustainable rhythm for both people and plans; your Responder side shapes how you bring other people in; and your Clarifier side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Timing Whisperer”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nYou are good at making others comfortable, which means your own social battery is often the last thing anyone notices."
+        "description_zh": "别人以为你只是安静，熟一点的人才知道你其实一直在接收现场信号。你会先上手再边做边改，也会先把事实和版本理清，于是「接话永远正好」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "A single introvert/extrovert label misses the point. You learns by getting hands-on and clarifies the facts and versions, so “The Timing Whisperer” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -2875,8 +2875,8 @@
       "identity": {
         "tagline_zh": "留学现场一到某个熟悉卡点，你的默认设置就会自己上线。",
         "tagline_en": "Your default settings become obvious the moment study-abroad life hits one of its familiar little bottlenecks.",
-        "description_zh": "你的留学人格不是靠一句“外向/内向”就能解释，它更像一套处理陌生环境的默认动作。\n\n别人看到计划崩了，你先看到“那现在还能怎么走”。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；节奏调配者让你更在意人和事情能不能以可持续的速度往前走；回应者决定你怎么把别人接进来；换轨者则决定事情一旦不确定，你先做哪一步。\n\n所以“路线变了照样陪跑”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你太会接住变化时，别人会误以为任何临时改动都不需要付代价。",
-        "description_en": "A single introvert/extrovert label misses the point. You operate more like a default system for handling unfamiliar situations.\n\nOther people see a broken plan; you see the next route that could still work.\n\nYour Diver side makes you get into the situation and improve it while moving; your Pacer side makes you protect a sustainable rhythm for both people and plans; your Responder side shapes how you bring other people in; and your Rerouter side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Detour-Proof Wingmate”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nBecause you recover so well, people can start acting as if last-minute changes are free."
+        "description_zh": "别人看到计划崩了，你先看到“那现在还能怎么走”。你会先上手再边做边改，也会留意谁没跟上或已经没电，于是「路线变了照样陪跑」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "A single introvert/extrovert label misses the point. You learns by getting hands-on and notices who is lost or out of battery, so “The Detour-Proof Wingmate” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {
@@ -3034,8 +3034,8 @@
       "identity": {
         "tagline_zh": "你最像自己的时候，往往不是做决定的那一刻，而是别人开始问“那现在怎么办”的那几秒。",
         "tagline_en": "You may not speak first, but your operating system becomes very visible once the room needs a next move.",
-        "description_zh": "真正认识你的人不会先说你“是什么类型”，他们会先想到：有某些场面一出现，你就会自动进入自己的工作模式。\n\n别人以为你只是安静，熟一点的人才知道你其实一直在接收现场信号。\n\n入场者让你先上手再优化，真实场面比脑内推演更有信息量；节奏调配者让你更在意人和事情能不能以可持续的速度往前走；回应者决定你怎么把别人接进来；缓冲者则决定事情一旦不确定，你先做哪一步。\n\n所以“默契型续航搭子”真正好笑的地方，是你自己未必觉得这些动作特别。你只是顺手确认、顺手试一下、顺手接一句、顺手把事情往前推；等回过神，别人已经开始把这套动作当成你的固定功能。\n\n你很会让别人舒服，所以自己的社交电量往往到最后才被人看见。",
-        "description_en": "People who know you well would not start with a trait word. They would start with the situations that reliably switch you into your mode.\n\nPeople may read you as quiet; people who know you realize you are constantly taking in the room.\n\nYour Diver side makes you get into the situation and improve it while moving; your Pacer side makes you protect a sustainable rhythm for both people and plans; your Responder side shapes how you bring other people in; and your Stabilizer side decides what you do first when certainty disappears.\n\nThat is the joke behind “The Long-Haul Bestie”: none of this necessarily feels dramatic from the inside. You verify, sample, respond, or move the thing forward almost automatically—then look up and realize everyone has started treating that behavior like a built-in feature.\n\nYou are good at making others comfortable, which means your own social battery is often the last thing anyone notices."
+        "description_zh": "别人以为你只是安静，熟一点的人才知道你其实一直在接收现场信号。你会先上手再边做边改，也会挑准该冲、该等、该撤的时机，于是「默契型续航搭子」经常在别人还没切到状况时就把现场往前推了一格。好用归好用，副作用是别人很容易把这套本事当成免费常驻功能。",
+        "description_en": "People who know you well would not start with a trait word. You learns by getting hands-on and knows when to sprint, wait, or leave, so “The Long-Haul Bestie” often moves the scene forward before everyone catches up. Useful, until people mistake that skill for free permanent infrastructure."
       },
       "four_style_interaction": [
         {

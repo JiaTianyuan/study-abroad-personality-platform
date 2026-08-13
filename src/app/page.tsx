@@ -9,11 +9,10 @@ import { BrandMark } from "../components/brand-mark";
 const copy = {
   en: {
     homeLabel: "ROAMTYPE home",
-    hero: "You changed countries. What changed in you?",
-    supporting:
-      "Before you go, while you're there, or after you come back — see how you actually operate through it.",
+    hero: "Quick! See which type you are!",
+    supporting: "Before you go, while you're abroad, or after you come back.",
     benefit:
-      "Unlock a personality pixel portrait, perler-bead pattern, and a playful read of your real-life study-abroad state.",
+      "Unlock your personality reveal, then upgrade for the complete result and real-life state insights.",
     hooks: [
       "Still comparing futures in 17 tabs?",
       "Deadlines, group chats, and “what’s next” all running at once?",
@@ -21,16 +20,17 @@ const copy = {
     ],
     stageLabels: ["BEFORE", "ABROAD", "AFTER"],
     stageListLabel: "Study-abroad stages",
-    portraitLabel: "Pixel portrait preview",
+    portraitLabel: "Example 1",
+    portraitCaption: "A personality portrait? Just like this!",
+    portraitTypeCount: "All 81 types!!!",
     portraitAlt:
-      "Illustrative full-body pixel portrait of a traveler with a backpack, headphones, notebook, and red sneakers",
+      "Promotional example of a square pixel-art personality portrait with one large head and eight detached objects",
   },
   zhCN: {
     homeLabel: "ROAMTYPE 首页",
-    hero: "留学这件事，到底把你的哪套“默认设置”改了？",
-    supporting:
-      "还没出发、正在海外，或者已经回来——看看这段经历里的你到底是怎么运行的。",
-    benefit: "可解锁人格像素画（含拼豆图纸）和真实生活状态解析。",
+    hero: "快！来看看你属于哪种！",
+    supporting: "还没出发、正在海外，或者已经回来。",
+    benefit: "先解锁人格揭晓，再升级查看完整结果、本命八大件和真实的一天……！",
     hooks: [
       "还在十几个标签页里比较不同版本的未来？",
       "DDL、群聊和“下一步怎么办”同时后台运行？",
@@ -38,20 +38,17 @@ const copy = {
     ],
     stageLabels: ["出发前", "留学中", "回来后"],
     stageListLabel: "留学阶段",
-    portraitLabel: "人格像素画预览",
-    portraitAlt:
-      "全身旅行者人格像素画示意，角色带有背包、耳机、笔记本和红色运动鞋",
+    portraitLabel: "例子1",
+    portraitCaption: "人格画像？本命起床时间？本命天气？本命……就像这样！",
+    portraitTypeCount: "足足有81种!!!",
+    portraitAlt: "人格像素画像宣传示例：一个大头像与八个分离的个性物件",
   },
 } as const;
 
 type Locale = keyof typeof copy;
 
 const hookMarks = ["route", "message", "return"] as const;
-const chineseHeroLines = [
-  "留学这件事，到底",
-  "把你的哪套",
-  "“默认设置”改了？",
-] as const;
+const chineseHeroLines = ["快！来看看", "你属于哪种！"] as const;
 
 function PixelMark({ kind }: Readonly<{ kind: (typeof hookMarks)[number] }>) {
   return (
@@ -67,32 +64,33 @@ function PixelMark({ kind }: Readonly<{ kind: (typeof hookMarks)[number] }>) {
 
 function PortraitPreview({
   label,
+  caption,
+  typeCount,
   alt,
-}: Readonly<{ label: string; alt: string }>) {
+}: Readonly<{
+  label: string;
+  caption: string;
+  typeCount: string;
+  alt: string;
+}>) {
   return (
     <figure className="portrait-preview">
-      <div className="portrait-preview__rail" aria-hidden="true">
-        <span>81 TYPES</span>
-        <span>PIXEL PORTRAIT</span>
-        <span>PERLER PATTERN</span>
-      </div>
+      <figcaption className="portrait-preview__promo-copy">
+        <strong>{caption}</strong>
+        <span className="portrait-preview__type-count">{typeCount}</span>
+      </figcaption>
       <div className="portrait-preview__image-wrap">
-        <span className="registration-mark registration-mark--one" aria-hidden="true" />
-        <span className="registration-mark registration-mark--two" aria-hidden="true" />
+        <span className="portrait-preview__identifier">{label}</span>
         <Image
           className="portrait-preview__image"
-          src="/roamtype-personality-specimen.png"
-          width={1024}
-          height={1536}
+          src="/assets/landing/dxku-masculine-favorite-eight.png"
+          width={960}
+          height={960}
           sizes="(max-width: 520px) 82vw, (max-width: 900px) 55vw, 38vw"
           priority
           alt={alt}
         />
       </div>
-      <figcaption>
-        <span>{label}</span>
-        <span aria-hidden="true">01 / 81</span>
-      </figcaption>
     </figure>
   );
 }
@@ -165,7 +163,12 @@ export default function Home() {
         </div>
 
         <div className="hero__visual">
-          <PortraitPreview label={content.portraitLabel} alt={content.portraitAlt} />
+          <PortraitPreview
+            label={content.portraitLabel}
+            caption={content.portraitCaption}
+            typeCount={content.portraitTypeCount}
+            alt={content.portraitAlt}
+          />
         </div>
       </section>
     </main>

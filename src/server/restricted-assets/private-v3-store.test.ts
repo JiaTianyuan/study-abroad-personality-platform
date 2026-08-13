@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from "vitest";
 import { ASSET_PRODUCTION_V3_ENTRIES } from "../../content/results/restricted/asset-production-manifest-v3";
 import { loadPrivateV3Asset } from "./private-v3-store";
 
-vi.mock("server-only", () => ({}), { virtual: true });
+vi.mock("server-only", () => ({}));
 
 describe("private V3 asset store", () => {
   it("keeps every approved V3 PNG mapping outside the static public tree", () => {

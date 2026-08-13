@@ -2,8 +2,6 @@ import type { UnlockOfferId } from "../../domain/entitlements";
 
 export const RESTRICTED_RESULT_ASSET_KINDS = [
   "portrait",
-  "perler-preview",
-  "perler-pattern",
 ] as const;
 
 export type RestrictedResultAssetKind =
@@ -25,5 +23,5 @@ export interface ResultEntitlementRepository {
 export type RestrictedAssetFile = Readonly<{
   bytes: Uint8Array;
   contentType: "image/png";
-  downloadName: "roamtype-portrait.png" | "roamtype-perler-preview.png" | "roamtype-perler-pattern.png";
+  downloadName: string;
 }>;

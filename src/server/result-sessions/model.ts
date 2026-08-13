@@ -1,4 +1,5 @@
 import type { AvatarPresentation } from "../../domain/avatar-presentation";
+import type { FavoriteEightProfile } from "../../content/favorite-eight";
 import type { EntitlementAssessmentMode } from "../../domain/entitlements";
 import type { PersonalityTypeCode } from "../../domain/type-system";
 import type { StudyAbroadStateSnapshot } from "../../domain/study-abroad-state";
@@ -19,9 +20,13 @@ export type StoredResultSession = Readonly<{
   studyAbroadState: StudyAbroadStateSnapshot;
   stateTaxonomyVersion: string;
   avatarPresentation: AvatarPresentation;
+  favoriteEightProfile: FavoriteEightProfile | null;
 }>;
 
-export type NewResultSession = Omit<StoredResultSession, "id" | "createdAt">;
+export type NewResultSession = Omit<
+  StoredResultSession,
+  "id" | "createdAt" | "favoriteEightProfile"
+> & Readonly<{ favoriteEightProfile: FavoriteEightProfile }>;
 
 export interface ResultSessionRepository {
   create(input: NewResultSession): Promise<StoredResultSession>;

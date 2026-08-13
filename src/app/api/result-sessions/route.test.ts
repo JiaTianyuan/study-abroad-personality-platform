@@ -55,6 +55,7 @@ describe("POST /api/result-sessions", () => {
 
   it("marks newly issued ownership cookies Secure in production", async () => {
     vi.stubEnv("NODE_ENV", "production");
+    vi.stubEnv("SITE_MODE", "live");
     const response = await POST(new Request("https://roamtype.example/api/result-sessions", {
       method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(input),
     }));
@@ -77,5 +78,13 @@ describe("POST /api/result-sessions", () => {
     }));
     expect(response.status).toBe(503);
     expect(await response.text()).not.toContain("secret db detail");
+  });
+
+  it("blocks new result session creation when the site is not live", async () => {
+    vi.stubEnv("SITE_MODE", "maintenance");
+    const response = await POST(new Request("http://localhost/api/result-sessions", {
+      method: "POST", body: JSON.stringify(input), headers: { "Content-Type": "application/json" },
+    }));
+    expect(response.status).toBe(503);
   });
 });

@@ -1,5 +1,6 @@
 import { isDevResultPreviewEnabled } from "../../../../../../server/dev-result-preview";
-import { loadPrivateV3Asset } from "../../../../../../server/restricted-assets/private-v3-store";
+import { favoriteEightForAuthorizedDelivery } from "../../../../../../content/favorite-eight";
+import { renderFavoriteEightPortrait } from "../../../../../../server/favorite-eight-portrait-compositor";
 import {
   privateAssetNotFound,
   restrictedAssetResponse,
@@ -37,15 +38,17 @@ export async function GET(request: Request, context: Context): Promise<Response>
       postgresResultSessionRepository,
     );
     if (!session) return privateAssetNotFound();
-    if (assetKind !== "portrait" && session.assessmentMode !== "advanced") {
+    if (assetKind !== "portrait") {
       return privateAssetNotFound();
     }
 
-    const asset = await loadPrivateV3Asset(
-      "NWGC",
-      session.avatarPresentation,
-      assetKind,
-    );
+    const asset = session.favoriteEightProfile
+        ? await renderFavoriteEightPortrait(
+            session.typeCode,
+            session.avatarPresentation,
+            favoriteEightForAuthorizedDelivery(session.favoriteEightProfile),
+          )
+        : null;
     return asset ? restrictedAssetResponse(asset) : privateAssetNotFound();
   } catch {
     return privateAssetNotFound();

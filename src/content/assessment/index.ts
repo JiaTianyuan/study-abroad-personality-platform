@@ -1,10 +1,4 @@
 export {
-  ADVANCED_36_BANK_STATUS,
-  ADVANCED_36_BANK_VERSION,
-  ADVANCED_36_QUESTION_BANK,
-  binaryValueForAdvancedChoice,
-} from "./advanced-36";
-export {
   QUICK_24_BANK_STATUS,
   QUICK_24_BANK_VERSION,
   QUICK_24_QUESTION_BANK,
@@ -22,14 +16,10 @@ export { STUDY_ABROAD_STATE_QUESTIONS } from "./study-abroad-state";
 export type {
   AssessmentContentStatus,
   AssessmentScenarioScope,
-  AdvancedQuestionContextKey,
-  AdvancedScenarioScope,
   BilingualQuickQuestion,
   BilingualQuickQuestionBank,
   BehavioralChoice,
   BilingualBehavioralOption,
-  BilingualBehavioralAdvancedQuestion,
-  BilingualBehavioralAdvancedQuestionBank,
   BilingualBehavioralQuickQuestion,
   BilingualBehavioralQuickQuestionBank,
   QuickQuestionContextKey,
@@ -39,4 +29,16 @@ export type {
   QuickV2AssessmentScreen,
   StateQuestionKind,
   StateQuestionValue,
+} from "./types";
+export {
+  ADVANCED_36_BANK_STATUS,
+  ADVANCED_36_BANK_VERSION,
+  ADVANCED_36_QUESTION_BANK,
+  binaryValueForAdvancedChoice,
+} from "./advanced-36";
+export type {
+  AdvancedQuestionContextKey,
+  AdvancedScenarioScope,
+  BilingualBehavioralAdvancedQuestion,
+  BilingualBehavioralAdvancedQuestionBank,
 } from "./types";

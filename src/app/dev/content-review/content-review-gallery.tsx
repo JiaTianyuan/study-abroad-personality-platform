@@ -84,8 +84,8 @@ export function ContentReviewGallery({
       <header className="content-review__header">
         <div>
           <p>LOCAL DEVELOPMENT ONLY</p>
-          <h1>ROAMTYPE 内容与资产审阅</h1>
-          <span>81 型 · 仅保存本机审阅状态 · 不修改生产内容</span>
+          <h1>ROAMTYPE 内容与动态画像审阅</h1>
+          <span>81 型 · 162 种呈现 · 中心为原 V3 head · 外围为明确标注的代表性八大件 QA profile</span>
         </div>
         <strong>{visible.length} / {personalities.length}</strong>
       </header>
@@ -127,7 +127,7 @@ export function ContentReviewGallery({
                   {personality.assets.flatMap((set) => [
                     <figure key={`${set.presentation}-portrait`}>
                       <AssetImage src={set.portrait.src} alt={`${personality.code} ${set.presentation} portrait`} />
-                      <figcaption>{set.presentation === "masculine" ? "男像" : "女像"}</figcaption>
+                      <figcaption>{set.presentation === "masculine" ? "男像 + 代表八大件" : "女像 + 代表八大件"}</figcaption>
                     </figure>,
                     <figure key={`${set.presentation}-perler`}>
                       <AssetImage src={set.perlerPng.src} alt={`${personality.code} ${set.presentation} Perler`} />
@@ -167,11 +167,8 @@ export function ContentReviewGallery({
             <section><h3>Four Familiar Scenes ({selected.familiarScenes.length})</h3>{selected.familiarScenes.map((item, index) => <Bilingual key={item.heading.en} label={`0${index + 1}`} heading={item.heading} body={item.body} />)}</section>
             <section><h3>Superpower With Fine Print</h3><Bilingual heading={selected.superpower.heading} body={selected.superpower.intro} />{selected.superpower.items.map((item) => <Bilingual key={item.heading.en} heading={item.heading} body={item.body} finePrint={item.finePrint} />)}</section>
             <section><h3>Day in Life</h3><p>{selected.dayInLife.heading.zhCN} / {selected.dayInLife.heading.en}</p>{selected.dayInLife.moments.map((item) => <Bilingual key={item.daypart} label={item.daypart} heading={item.heading} body={item.body} />)}</section>
-            <section className="review-detail__elements">
-              <h3>V3 semantic elements (NW / N / NE / W / E / SW / S / SE)</h3>
-              <ol>{selected.semanticElements.map((element) => <li key={element}><code>{element}</code></li>)}</ol>
-            </section>
-            <section className="review-detail__assets"><h3>V3 Portrait / Perler Assets</h3>{selected.assets.map((set) => <article key={set.presentation}><h4>{set.presentation}</h4><div><figure><AssetImage src={set.portrait.src} alt={`${selected.code} ${set.presentation} V3 portrait`} /><figcaption>96×96 → 960×960<br />{set.portrait.repositoryPath}</figcaption></figure><figure><AssetImage src={set.perlerPrintablePng.src} alt={`${selected.code} ${set.presentation} printable V3 Perler`} /><figcaption>printable {set.perlerJson.grid}<br />{set.perlerPrintablePng.repositoryPath}</figcaption></figure></div><details><summary>MARD legend / counts</summary><p>Total {set.perlerJson.totalBeads} · H13 {set.perlerJson.backgroundBeadCount} · non-background {set.perlerJson.nonBackgroundBeadCount}</p><ul>{set.perlerJson.legend.map((item) => <li key={item.mardCode}><i style={{ backgroundColor: item.hex }} /> <code>{item.mardCode}</code> {item.beadCount}</li>)}</ul><small>{set.perlerJson.repositoryPath}</small></details></article>)}</section>
+            <section className="review-detail__elements"><h3>Representative Favorite Eight profile — gallery QA only</h3><p>每个 code 使用固定开发 seed 生成代表性外围组合；真实用户结果始终使用其 Result Session 存储的 actual profile。</p></section>
+            <section className="review-detail__assets"><h3>Unchanged V3 center + representative Favorite Eight / Historical Perler</h3>{selected.assets.map((set) => <article key={set.presentation}><h4>{set.presentation}</h4><div><figure><AssetImage src={set.portrait.src} alt={`${selected.code} ${set.presentation} V3 center with representative Favorite Eight`} /><figcaption>96×96 → 960×960<br />dynamic gallery composition</figcaption></figure><figure><AssetImage src={set.perlerPrintablePng.src} alt={`${selected.code} ${set.presentation} printable historical V3 Perler`} /><figcaption>historical printable {set.perlerJson.grid}<br />{set.perlerPrintablePng.repositoryPath}</figcaption></figure></div><details><summary>MARD legend / counts</summary><p>Total {set.perlerJson.totalBeads} · H13 {set.perlerJson.backgroundBeadCount} · non-background {set.perlerJson.nonBackgroundBeadCount}</p><ul>{set.perlerJson.legend.map((item) => <li key={item.mardCode}><i style={{ backgroundColor: item.hex }} /> <code>{item.mardCode}</code> {item.beadCount}</li>)}</ul><small>{set.perlerJson.repositoryPath}</small></details></article>)}</section>
           </article>
         </div>
       ) : null}

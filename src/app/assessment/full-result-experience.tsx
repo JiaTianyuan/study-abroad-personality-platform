@@ -5,78 +5,46 @@ import type { AssessmentLocale } from "../../features/assessment/flow";
 
 const uiCopy = {
   en: {
-    badge: "DEV PREVIEW",
-    status: "DEV Preview: Full entitlement simulated",
-    fixedResult:
-      "This development preview is fixed to NWGC and does not represent the actual scored result of this assessment.",
-    portraitTitle: "NWGC pixel portrait",
-    portraitPresentation: "Portrait presentation",
-    masculine: "Masculine",
-    feminine: "Feminine",
     identityLabel: "Identity",
     lettersLabel: "How the four styles combine",
-    quickPerlerTitle: "Perler pattern not unlocked",
-    quickPerlerBody:
-      "The +¥1 perler add-on is not simulated in this DEV Full preview.",
-    advancedPerlerTitle: "Matching perler-bead pattern",
-    advancedPerlerBody: "Included in this Advanced Full preview.",
-    reset: "Reset to locked state",
+    favoriteEightTitle: "Your Favorite Eight",
   },
   zhCN: {
-    badge: "DEV PREVIEW",
-    status: "开发体验：已模拟 Full 权益",
-    fixedResult: "当前开发预览固定展示 NWGC，不代表本次测试的真实评分结果。",
-    portraitTitle: "NWGC 像素画像",
-    portraitPresentation: "画像呈现",
-    masculine: "男性形象",
-    feminine: "女性形象",
     identityLabel: "人格身份",
     lettersLabel: "四种风格如何组合",
-    quickPerlerTitle: "拼豆图尚未解锁",
-    quickPerlerBody: "当前 DEV Full 体验不包含 +¥1 拼豆附加项。",
-    advancedPerlerTitle: "对应拼豆图纸",
-    advancedPerlerBody: "当前 Advanced Full 预览已包含。",
-    reset: "返回锁定状态",
+    favoriteEightTitle: "你的本命八大件",
   },
+} as const;
+
+const favoriteEightCategoryCopy = {
+  fruit: { en: "Signature Fruit", zhCN: "本命水果" },
+  drink: { en: "Signature Drink", zhCN: "本命饮料" },
+  punctuation: { en: "Signature Punctuation", zhCN: "本命标点符号" },
+  animal: { en: "Signature Animal", zhCN: "本命动物" },
+  flower: { en: "Signature Flower", zhCN: "本命花" },
+  wakeUpTime: { en: "Signature Wake-up Time", zhCN: "本命起床时间" },
+  weather: { en: "Signature Weather", zhCN: "本命天气" },
+  season: { en: "Signature Season", zhCN: "本命季节" },
 } as const;
 
 export function FullResultExperience({
   locale,
   payload,
-  onReset,
 }: Readonly<{
   locale: AssessmentLocale;
   payload: DevelopmentPreviewResultPayload;
-  onReset: () => void;
 }>) {
   const copy = uiCopy[locale];
   const { identity, full } = payload;
-  const presentation =
-    payload.avatarPresentation === "masculine"
-      ? copy.masculine
-      : copy.feminine;
-  const perlerTitle =
-    payload.assessmentMode === "quick"
-      ? copy.quickPerlerTitle
-      : copy.advancedPerlerTitle;
-  const perlerBody =
-    payload.assessmentMode === "quick"
-      ? copy.quickPerlerBody
-      : copy.advancedPerlerBody;
 
   return (
     <article className="full-result" aria-labelledby="full-result-title">
-      <div className="dev-preview-ribbon">
-        <strong>{copy.badge}</strong>
-        <span>{copy.status}</span>
-      </div>
-
-      <p className="full-result__warning" role="note">{copy.fixedResult}</p>
-
       <header className="result-reveal">
         <div className="result-reveal__copy">
           <span className="result-reveal__code">{payload.code}</span>
-          <h1 id="full-result-title" tabIndex={-1}>{identity.name[locale]}</h1>
+          <h1 id="full-result-title" tabIndex={-1}>
+            {identity.name[locale]}
+          </h1>
           <p>{identity.viralTagline[locale]}</p>
         </div>
         <figure className="dev-result-portrait">
@@ -84,20 +52,26 @@ export function FullResultExperience({
             src={payload.portraitAsset.src}
             width={payload.portraitAsset.width}
             height={payload.portraitAsset.height}
-            alt={`${copy.portraitTitle}. ${copy.portraitPresentation}: ${presentation}`}
+            alt={`${payload.code} · ${identity.name[locale]}`}
             unoptimized
           />
           <figcaption>
-            <strong>{copy.portraitTitle}</strong>
-            <small>{copy.portraitPresentation}: {presentation}</small>
+            <strong>
+              {payload.code} · {identity.name[locale]}
+            </strong>
           </figcaption>
         </figure>
       </header>
 
-      <section className="result-identity" aria-labelledby="result-identity-title">
+      <section
+        className="result-identity"
+        aria-labelledby="result-identity-title"
+      >
         <span className="result-section-kicker">{copy.identityLabel}</span>
         <h2 id="result-identity-title">{identity.name[locale]}</h2>
-        <p className="result-identity__summary">{identity.shortSummary[locale]}</p>
+        <p className="result-identity__summary">
+          {identity.shortSummary[locale]}
+        </p>
         <h3>{copy.lettersLabel}</h3>
         <div className="result-letter-grid">
           {identity.letterInterpretation.map((item) => (
@@ -111,6 +85,30 @@ export function FullResultExperience({
       </section>
 
       <div className="full-result__editorial">
+        {payload.favoriteEight ? (
+          <section
+            className="result-section"
+            aria-labelledby="result-favorite-eight"
+          >
+            <h2 id="result-favorite-eight">{copy.favoriteEightTitle}</h2>
+            <div className="favorite-eight-details">
+              {payload.favoriteEight.items.map((item) => (
+                <article key={item.category}>
+                  <h3>
+                    {favoriteEightCategoryCopy[item.category][locale]} ·{" "}
+                    {locale === "zhCN" ? item.labelZh : item.labelEn}
+                  </h3>
+                  <p>
+                    {locale === "zhCN"
+                      ? item.explanationZh
+                      : item.explanationEn}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
         <section className="result-section" aria-labelledby="result-real-life">
           <h2 id="result-real-life">{full.inRealLife.heading[locale]}</h2>
           <div className="result-scene-grid">
@@ -125,13 +123,19 @@ export function FullResultExperience({
         </section>
 
         <section className="result-section" aria-labelledby="result-fine-print">
-          <h2 id="result-fine-print">{full.superpowerWithFinePrint.heading[locale]}</h2>
-          <p className="result-section__intro">{full.superpowerWithFinePrint.intro[locale]}</p>
+          <h2 id="result-fine-print">
+            {full.superpowerWithFinePrint.heading[locale]}
+          </h2>
+          <p className="result-section__intro">
+            {full.superpowerWithFinePrint.intro[locale]}
+          </p>
           <div className="result-tension-grid">
             {full.superpowerWithFinePrint.tensions.map((tension) => (
               <article key={tension.heading.en}>
                 <h3>{tension.heading[locale]}</h3>
-                <p className="result-tension-grid__gift">{tension.gift[locale]}</p>
+                <p className="result-tension-grid__gift">
+                  {tension.gift[locale]}
+                </p>
                 <p>{tension.cost[locale]}</p>
               </article>
             ))}
@@ -150,28 +154,8 @@ export function FullResultExperience({
             ))}
           </div>
         </section>
-
       </div>
 
-      <section className="dev-result-perler-panel" aria-labelledby="dev-perler-title">
-        <span>{copy.badge}</span>
-        <h2 id="dev-perler-title">{perlerTitle}</h2>
-        <p>{perlerBody}</p>
-        {payload.perlerStatus.status === "included-asset" ? (
-          <Image
-            className="dev-result-perler"
-            src={payload.perlerStatus.asset.src}
-            width={payload.perlerStatus.asset.width}
-            height={payload.perlerStatus.asset.height}
-            alt={`${perlerTitle}. ${copy.portraitPresentation}: ${presentation}`}
-            unoptimized
-          />
-        ) : null}
-      </section>
-
-      <button className="dev-preview-reset" type="button" onClick={onReset}>
-        {copy.reset}
-      </button>
     </article>
   );
 }

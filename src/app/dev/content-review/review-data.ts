@@ -34,6 +34,13 @@ function reviewAssetPath(
   return `/api/dev/content-review/assets/${kind}/${code}/${presentation}`;
 }
 
+function favoriteEightPortraitPath(
+  code: PersonalityTypeCode,
+  presentation: (typeof AVATAR_PRESENTATIONS)[number],
+): string {
+  return `/api/dev/content-review/favorite-eight-portrait/${code}/${presentation}`;
+}
+
 function asset(repositoryPath: string, status: string, src = ""): ReviewAsset {
   return {
     src,
@@ -86,7 +93,7 @@ function assetsFor(code: PersonalityTypeCode): readonly ReviewPresentationAssets
       portrait: asset(
         entry.portrait.repo_path,
         entry.portrait.status,
-        reviewAssetPath(code, presentation, "portrait"),
+        favoriteEightPortraitPath(code, presentation),
       ),
       perlerPng: asset(
         entry.perler.clean_png_repo_path,

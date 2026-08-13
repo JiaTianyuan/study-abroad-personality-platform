@@ -1,9 +1,10 @@
 import { describe, expect, expectTypeOf, it } from "vitest";
 
 import { AVATAR_PRESENTATIONS, isAvatarPresentation } from "../avatar-presentation";
-import { capabilitiesForOffers } from "../entitlements";
+import { capabilitiesForOffers, UNLOCK_OFFERS } from "../entitlements";
 import type {
   IdentityResultPayload,
+  FullResultPayload,
   PublicResultPayload,
   ResultSessionCreationInput,
 } from "./contract";
@@ -24,6 +25,11 @@ describe("Rule 41 result-delivery contract", () => {
     expectTypeOf<Extract<keyof IdentityResultPayload, "perler">>().toEqualTypeOf<never>();
   });
 
+  it("reserves Favorite Eight for the authorized Full payload", () => {
+    expectTypeOf<FullResultPayload["premium"]>().toHaveProperty("favoriteEight");
+    expectTypeOf<Extract<keyof PublicResultPayload, "favoriteEight">>().toEqualTypeOf<never>();
+  });
+
   it("does not accept a claimed result or entitlement in creation input", () => {
     type ForbiddenCreationField = Extract<
       keyof ResultSessionCreationInput,
@@ -32,10 +38,23 @@ describe("Rule 41 result-delivery contract", () => {
     expectTypeOf<ForbiddenCreationField>().toEqualTypeOf<never>();
   });
 
-  it("preserves Quick and Advanced perler behavior", () => {
-    expect(capabilitiesForOffers(["quick-full"]).has("perler-pattern")).toBe(false);
-    expect(capabilitiesForOffers(["quick-full", "quick-perler-addon"]).has("perler-pattern")).toBe(true);
-    expect(capabilitiesForOffers(["advanced-full"]).has("perler-pattern")).toBe(true);
+  it("exposes no Perler or Advanced product entitlement", () => {
+    expect(Object.keys(UNLOCK_OFFERS)).toEqual([
+      "personality-reveal",
+      "full-result-upgrade",
+    ]);
+    expect([
+      ...capabilitiesForOffers(["personality-reveal"]),
+    ]).not.toContain("perler-pattern");
+    expect([
+      ...capabilitiesForOffers([
+        "personality-reveal",
+        "full-result-upgrade",
+      ]),
+    ]).not.toContain("perler-pattern");
+    expect([
+      ...capabilitiesForOffers(["personality-reveal"]),
+    ]).not.toContain("perler-preview");
   });
 
   it("accepts only the two frozen avatar presentations", () => {

@@ -7,6 +7,7 @@ import {
   type EntitlementCapability,
 } from "../../domain/entitlements";
 import type { ResultSessionRepository } from "../result-sessions/model";
+import type { FavoriteEightProfile } from "../../content/favorite-eight";
 import { findOwnedResultSession } from "../result-sessions/service";
 import {
   hashVisitorToken,
@@ -22,9 +23,7 @@ import type {
 import { isRestrictedResultAssetKind } from "./types";
 
 const REQUIRED_CAPABILITY = {
-  portrait: "full-personality-avatar",
-  "perler-preview": "perler-pattern",
-  "perler-pattern": "perler-pattern",
+  portrait: "personality-reveal",
 } as const satisfies Readonly<Record<RestrictedResultAssetKind, EntitlementCapability>>;
 
 type RestrictedAssetHandlerDependencies = Readonly<{
@@ -34,6 +33,7 @@ type RestrictedAssetHandlerDependencies = Readonly<{
     code: Parameters<ResultSessionRepository["create"]>[0]["typeCode"],
     presentation: Parameters<ResultSessionRepository["create"]>[0]["avatarPresentation"],
     kind: RestrictedResultAssetKind,
+    favoriteEightProfile: FavoriteEightProfile | null,
   ) => Promise<RestrictedAssetFile | null>;
 }>;
 
@@ -43,7 +43,7 @@ type RestrictedAssetRouteContext = Readonly<{
 
 function offersMatchSession(
   offerIds: readonly (keyof typeof UNLOCK_OFFERS)[],
-  assessmentMode: "quick" | "advanced",
+  assessmentMode: "quick",
 ): boolean {
   return offerIds.every(
     (offerId) => UNLOCK_OFFERS[offerId]?.assessmentMode === assessmentMode,
@@ -66,6 +66,7 @@ export function createRestrictedAssetGetHandler(
     if (!isRestrictedResultAssetKind(params.assetKind)) {
       return privateAssetNotFound();
     }
+    if (params.assetKind !== "portrait") return privateAssetNotFound();
 
     const visitorToken = visitorTokenFromCookie(request.headers.get("cookie"));
     if (!visitorToken) return privateAssetNotFound();
@@ -97,6 +98,7 @@ export function createRestrictedAssetGetHandler(
         session.typeCode,
         session.avatarPresentation,
         params.assetKind,
+        session.favoriteEightProfile,
       );
       return asset ? restrictedAssetResponse(asset) : privateAssetNotFound();
     } catch {

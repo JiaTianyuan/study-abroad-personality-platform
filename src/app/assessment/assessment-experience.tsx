@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
 import { BrandMark } from "../../components/brand-mark";
@@ -19,7 +20,7 @@ import {
   createAssessmentSession,
   goBack,
   selectAvatarPresentation,
-  showsAdvancedMidpoint,
+  showsMidpoint,
   stateQuestionForSequence,
   setAssessmentLocale,
   type AssessmentLocale,
@@ -261,6 +262,7 @@ export function AssessmentExperience({
   initialLocale: AssessmentLocale;
   initialMode?: AssessmentMode;
 }>) {
+  const router = useRouter();
   const [session, setSession] = useState(() =>
     createAssessmentSession(initialLocale, initialMode),
   );
@@ -302,7 +304,7 @@ export function AssessmentExperience({
       if (!response.ok) throw new Error("Result session creation failed.");
       const payload = await response.json() as ResultSessionCreationResponse;
       if (!payload.resultSessionId) throw new Error("Missing result session id.");
-      window.location.assign(`/result/${payload.resultSessionId}?lang=${session.locale === "en" ? "en" : "zh-CN"}`);
+      router.push(`/result/${payload.resultSessionId}?lang=${session.locale === "en" ? "en" : "zh-CN"}`);
     } catch {
       setSubmitting(false);
       setSubmitError(interfaceCopy[session.locale].submitError);
@@ -392,7 +394,7 @@ export function AssessmentExperience({
             <h1 id="assessment-heading" ref={headingRef} tabIndex={-1}>
               {currentPersonalityQuestion.prompt[session.locale]}
             </h1>
-            {showsAdvancedMidpoint(session) ? (
+            {showsMidpoint(session) ? (
               <p className="assessment-midpoint" role="status">
                 {content.midpoint}
               </p>

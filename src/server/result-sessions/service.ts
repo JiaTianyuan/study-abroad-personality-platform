@@ -1,6 +1,11 @@
 import { createHash } from "node:crypto";
 
-import { ADVANCED_36_QUESTION_BANK, QUICK_V2_ASSESSMENT } from "../../content/assessment";
+import { QUICK_V2_ASSESSMENT } from "../../content/assessment";
+import {
+  buildFavoriteEightSignalObservations,
+  generateFavoriteEightProfile,
+  withoutFavoriteEightDebugReasons,
+} from "../../content/favorite-eight";
 import { getPublicStateTeaser } from "../../content/results/state-content/public";
 import { isAvatarPresentation } from "../../domain/avatar-presentation";
 import { UNLOCK_OFFERS } from "../../domain/entitlements";
@@ -32,7 +37,7 @@ function validateInput(input: unknown): ResultSessionCreationInput {
   assertPlainObject(input);
   const allowed = new Set(["assessmentMode", "personalityAnswers", "studyAbroadState", "avatarPresentation"]);
   if (Object.keys(input).some((key) => !allowed.has(key))) throw new InvalidAssessmentEvidenceError();
-  if (input.assessmentMode !== "quick" && input.assessmentMode !== "advanced") throw new InvalidAssessmentEvidenceError();
+  if (input.assessmentMode !== "quick") throw new InvalidAssessmentEvidenceError();
   if (!Array.isArray(input.personalityAnswers) || !isAvatarPresentation(input.avatarPresentation)) throw new InvalidAssessmentEvidenceError();
   assertPlainObject(input.studyAbroadState);
   const state = input.studyAbroadState;
@@ -101,8 +106,7 @@ export function publicResultFor(session: StoredResultSession): PublicResultPaylo
     resultSessionId: session.id as ResultSessionId, assessmentMode: session.assessmentMode,
     stateTeaser: teaser.teaserHook,
     resultGate: { portraitPlaceholder: "abstract-locked-silhouette", identityLocked: true },
-    unlockOffers: Object.values(UNLOCK_OFFERS)
-      .filter(({ assessmentMode }) => assessmentMode === session.assessmentMode)
+    unlockOffers: [UNLOCK_OFFERS["personality-reveal"]]
       .map(({ id, amountFen }) => ({ id, amountFen, currency: "CNY" as const })),
   };
 }
@@ -113,17 +117,36 @@ export async function createResultSession(
 ): Promise<ResultSessionCreationResponse> {
   let input: ResultSessionCreationInput;
   try { input = validateInput(rawInput); } catch { throw new InvalidAssessmentEvidenceError(); }
-  const bank = input.assessmentMode === "advanced" ? ADVANCED_36_QUESTION_BANK : QUICK_V2_ASSESSMENT.personalityQuestionBank;
+  const bank = QUICK_V2_ASSESSMENT.personalityQuestionBank;
   const answers = canonicalAnswers(input, bank);
-  const score = scoreAssessment(bank, { mode: input.assessmentMode === "advanced" ? "deep" : "quick", answers });
+  const score = scoreAssessment(bank, { mode: "quick", answers });
+  const assessmentEvidenceDigest = canonicalEvidenceDigest(input, answers, bank.version);
+  const stateTags = [
+    input.studyAbroadState.stage,
+    input.studyAbroadState.primaryFocus,
+    ...(input.studyAbroadState.secondaryFocus
+      ? [input.studyAbroadState.secondaryFocus]
+      : []),
+    input.studyAbroadState.activityPhase,
+  ];
+  const favoriteEightProfile = withoutFavoriteEightDebugReasons(
+    generateFavoriteEightProfile({
+      mode: input.assessmentMode,
+      typeCode: score.typeCode,
+      stableSeed: assessmentEvidenceDigest,
+      signalObservations: buildFavoriteEightSignalObservations(bank, answers),
+      stateTags,
+    }),
+  );
   const stored = await repository.create({
     expiresAt: new Date(now.getTime() + RESULT_SESSION_TTL_MS), ownerBindingHash,
     assessmentMode: input.assessmentMode, questionBankVersion: bank.version,
     scoringVersion: SCORING_RULES_VERSION, typeSystemVersion: TYPE_SYSTEM_VERSION,
-    assessmentEvidenceDigest: canonicalEvidenceDigest(input, answers, bank.version), typeCode: score.typeCode,
+    assessmentEvidenceDigest, typeCode: score.typeCode,
     studyAbroadState: input.studyAbroadState,
     stateTaxonomyVersion: input.studyAbroadState.stateTaxonomyVersion,
     avatarPresentation: input.avatarPresentation,
+    favoriteEightProfile,
   });
   const publicResult = publicResultFor(stored);
   return { resultSessionId: publicResult.resultSessionId, publicResult };

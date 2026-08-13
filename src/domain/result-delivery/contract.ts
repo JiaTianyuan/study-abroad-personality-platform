@@ -3,6 +3,7 @@ import type { EntitlementAssessmentMode, UnlockOfferId } from "../entitlements";
 import type { AssessmentAnswer } from "../scoring";
 import type { StudyAbroadStateSnapshot } from "../study-abroad-state";
 import type { LocalizedText, PersonalityTypeCode } from "../type-system";
+import type { FavoriteEightDeliveryProfile } from "../../content/favorite-eight";
 
 export const RESULT_DELIVERY_CONTRACT_VERSION =
   "roamtype-server-result-entitlement-v1" as const;
@@ -75,6 +76,7 @@ export type FullResultPayload = Readonly<{
   identity: IdentityResultPayload;
   premium: Readonly<{
     stateInterpretation: LocalizedText;
+    favoriteEight: FavoriteEightDeliveryProfile;
     detailedSections: readonly Readonly<{
       key: string;
       title: LocalizedText;
@@ -83,30 +85,10 @@ export type FullResultPayload = Readonly<{
   }>;
 }>;
 
-export type ProtectedPerlerReference = Readonly<{
-  assetId: `perler:${string}`;
-  deliveryUrl: string;
-  expiresAt?: string;
-}>;
-
-export type PerlerResultPayload = Readonly<{
-  kind: "perler";
-  contractVersion: typeof RESULT_DELIVERY_CONTRACT_VERSION;
-  resultSessionId: ResultSessionId;
-  pattern: ProtectedPerlerReference;
-}>;
-
-export type FullWithPerlerResultPayload = Readonly<{
-  kind: "full-with-perler";
-  result: FullResultPayload;
-  perler: PerlerResultPayload;
-}>;
-
 export type AuthorizedResultPayload =
   | PublicResultPayload
   | IdentityResultPayload
-  | FullResultPayload
-  | FullWithPerlerResultPayload;
+  | FullResultPayload;
 
 export const RESULT_DELIVERY_ERROR_CODES = [
   "INVALID_ASSESSMENT",

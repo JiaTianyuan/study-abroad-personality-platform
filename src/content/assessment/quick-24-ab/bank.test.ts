@@ -135,7 +135,12 @@ describe("Quick 24 A/B behavioral-discrimination candidate", () => {
     for (const locale of ["en", "zhCN"] as const) {
       expect(new Set(questions.map(({ prompt }) => prompt[locale]))).toHaveLength(24);
       expect(new Set(questions.flatMap(({ options }) => options.map(({ text }) => text[locale])))).toHaveLength(48);
-      expect(questions.every(({ options }) => options[0].text[locale] !== options[1].text[locale])).toBe(true);
+      expect(
+        questions.every(
+          ({ options }) =>
+            String(options[0].text[locale]) !== String(options[1].text[locale]),
+        ),
+      ).toBe(true);
     }
   });
 

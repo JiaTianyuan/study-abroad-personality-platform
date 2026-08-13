@@ -6,6 +6,7 @@ import type {
 } from "../../content/results/restricted/gold-result-contract";
 import type { PersonalityTypeCode } from "../type-system";
 import { RESULT_DELIVERY_CONTRACT_VERSION } from "./contract";
+import type { FavoriteEightDeliveryProfile } from "../../content/favorite-eight";
 
 export type ResultDeliveryContext =
   | Readonly<{
@@ -39,13 +40,11 @@ export type FullResultExperiencePayload = Readonly<{
   identity: GoldResultIdentityContent;
   full: GoldResultFullContent;
   statePersonalization: Readonly<{ status: "not-authored" }>;
-  perlerStatus:
-    | Readonly<{ status: "not-simulated" }>
-    | Readonly<{ status: "included-asset"; asset: ResultImageAsset }>;
+  favoriteEight: FavoriteEightDeliveryProfile | null;
 }>;
 
 export type DevelopmentPreviewResultPayload = FullResultExperiencePayload &
   Readonly<{
     deliveryContext: Readonly<{ mode: "development-preview" }>;
-    code: "NWGC";
+    code: PersonalityTypeCode;
   }>;

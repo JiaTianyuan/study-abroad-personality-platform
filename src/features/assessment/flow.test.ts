@@ -45,19 +45,17 @@ function addRequiredState(initial: AssessmentSession): AssessmentSession {
 describe("Assessment Flow V1", () => {
   it("builds the landing route with the selected language", () => {
     expect(assessmentHref("zhCN", "quick")).toBe(
-      "/assessment?mode=quick&lang=zh-CN",
+      "/assessment?lang=zh-CN",
     );
     expect(assessmentHref("en", "quick")).toBe(
-      "/assessment?mode=quick&lang=en",
+      "/assessment?lang=en",
     );
     expect(localeFromParam("en")).toBe("en");
     expect(localeFromParam(undefined)).toBe("zhCN");
-    expect(modeFromParam("advanced")).toBe("advanced");
+    expect(modeFromParam("advanced")).toBe("quick");
     expect(modeFromParam("quick")).toBe("quick");
     expect(modeFromParam("unknown")).toBe("quick");
-    expect(assessmentHref("zhCN", "advanced")).toBe(
-      "/assessment?mode=advanced&lang=zh-CN",
-    );
+    expect(assessmentHref("zhCN", "quick")).toBe("/assessment?lang=zh-CN");
   });
 
   it("starts at Q1, records one binary answer per question, and progresses", () => {

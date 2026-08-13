@@ -1,12 +1,14 @@
 import { isContentReviewEnabled } from "../../../../../../../dev/content-review/availability";
 import { isAvatarPresentation } from "../../../../../../../../domain/avatar-presentation";
 import { isPersonalityTypeCode } from "../../../../../../../../domain/type-system";
-import { loadPrivateV3Asset } from "../../../../../../../../server/restricted-assets/private-v3-store";
+import {
+  isPrivateV3AssetKind,
+  loadPrivateV3Asset,
+} from "../../../../../../../../server/restricted-assets/private-v3-store";
 import {
   privateAssetNotFound,
   restrictedAssetResponse,
 } from "../../../../../../../../server/restricted-assets/response";
-import { isRestrictedResultAssetKind } from "../../../../../../../../server/restricted-assets/types";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -24,7 +26,7 @@ export async function GET(_request: Request, context: Context): Promise<Response
 
   const { assetKind, code, presentation } = await context.params;
   if (
-    !isRestrictedResultAssetKind(assetKind) ||
+    !isPrivateV3AssetKind(assetKind) ||
     !isPersonalityTypeCode(code) ||
     !isAvatarPresentation(presentation)
   ) {

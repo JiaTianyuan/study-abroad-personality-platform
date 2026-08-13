@@ -1,9 +1,7 @@
 import {
-  ADVANCED_36_QUESTION_BANK,
   QUICK_V2_ASSESSMENT,
   STUDY_ABROAD_STATE_QUESTIONS,
   type BehavioralChoice,
-  type BilingualBehavioralAdvancedQuestion,
   type BilingualBehavioralQuickQuestion,
   type BilingualStateQuestion,
 } from "../../content/assessment";
@@ -26,11 +24,9 @@ import {
 import type { AvatarPresentation } from "../../domain/avatar-presentation";
 
 export type AssessmentLocale = "en" | "zhCN";
-export type AssessmentMode = "quick" | "advanced";
+export type AssessmentMode = "quick";
 export type ImplementedAssessmentMode = AssessmentMode;
-export type BehavioralAssessmentQuestion =
-  | BilingualBehavioralQuickQuestion
-  | BilingualBehavioralAdvancedQuestion;
+export type BehavioralAssessmentQuestion = BilingualBehavioralQuickQuestion;
 export type AssessmentStep =
   | Readonly<{ kind: "question"; sequence: number }>
   | Readonly<{ kind: "state-transition" }>
@@ -57,14 +53,13 @@ export function localeFromParam(value: string | undefined): AssessmentLocale {
 }
 
 export function modeFromParam(value: string | undefined): AssessmentMode {
-  return value === "advanced" ? "advanced" : "quick";
+  void value;
+  return "quick";
 }
 
 export function assessmentDefinition(mode: AssessmentMode) {
-  const personalityQuestionBank =
-    mode === "advanced"
-      ? ADVANCED_36_QUESTION_BANK
-      : QUICK_V2_ASSESSMENT.personalityQuestionBank;
+  void mode;
+  const personalityQuestionBank = QUICK_V2_ASSESSMENT.personalityQuestionBank;
   const personalityQuestionCount = personalityQuestionBank.questions.length;
   return {
     personalityQuestionBank,
@@ -78,7 +73,8 @@ export function assessmentHref(
   locale: AssessmentLocale,
   mode: ImplementedAssessmentMode = "quick",
 ): string {
-  return `/assessment?mode=${mode}&lang=${locale === "en" ? "en" : "zh-CN"}`;
+  void mode;
+  return `/assessment?lang=${locale === "en" ? "en" : "zh-CN"}`;
 }
 
 export function createAssessmentSession(
@@ -156,12 +152,9 @@ export function stateQuestionForSequence(
   return STUDY_ABROAD_STATE_QUESTIONS[stateIndex];
 }
 
-export function showsAdvancedMidpoint(session: AssessmentSession): boolean {
-  return (
-    session.mode === "advanced" &&
-    session.step.kind === "question" &&
-    session.step.sequence === 19
-  );
+export function showsMidpoint(session: AssessmentSession): boolean {
+  void session;
+  return false;
 }
 
 export function answerStateQuestion(

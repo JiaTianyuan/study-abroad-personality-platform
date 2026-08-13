@@ -9,8 +9,9 @@ beforeEach(() => {
   vi.stubEnv("ROAMTYPE_VISITOR_BINDING_SECRET", "s".repeat(32));
   vi.spyOn(postgresResultSessionRepository, "findOwnedActive").mockResolvedValue({
     id, createdAt: new Date(), expiresAt: new Date(Date.now() + 60_000), ownerBindingHash: "a".repeat(64),
-    assessmentMode: "advanced", questionBankVersion: "advanced-81-v1-candidate.2", scoringVersion: "binary-scoring-81-v1",
+    assessmentMode: "quick", questionBankVersion: "quick-81-v1-rc.3", scoringVersion: "binary-scoring-81-v1",
     typeSystemVersion: "v3.0.0", assessmentEvidenceDigest: "b".repeat(64), typeCode: "NWGC",
+    favoriteEightProfile: null,
     studyAbroadState: { stateTaxonomyVersion: "study-abroad-state-v1", stage: "in-abroad", primaryFocus: "academics-coursework", secondaryFocus: null, activityPhase: "active" },
     stateTaxonomyVersion: "study-abroad-state-v1", avatarPresentation: "masculine",
   });
@@ -27,7 +28,10 @@ describe("GET /api/result-sessions/[id]", () => {
     const response = await GET(request(), context());
     const payload = await response.json();
     expect(response.status).toBe(200);
-    expect(payload).toMatchObject({ kind: "public", assessmentMode: "advanced", resultGate: { identityLocked: true } });
+    expect(payload).toMatchObject({ kind: "public", assessmentMode: "quick", resultGate: { identityLocked: true } });
+    expect(payload.unlockOffers).toEqual([
+      { id: "personality-reveal", amountFen: 299, currency: "CNY" },
+    ]);
     expect(JSON.stringify(payload)).not.toMatch(/NWGC|typeCode|avatarPresentation|questionBankVersion/);
   });
   it("uses indistinguishable 404 responses for bad ids, missing bindings, and foreign sessions", async () => {

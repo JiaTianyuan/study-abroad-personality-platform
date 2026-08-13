@@ -1,13 +1,15 @@
 import type { ResultSessionRepository, NewResultSession, StoredResultSession } from "./model";
 import { resultSessionDatabase } from "./database";
+import type { JSONValue } from "postgres";
 
 type ResultSessionRow = {
   id: string; created_at: Date; expires_at: Date; owner_binding_hash: string;
-  assessment_mode: "quick" | "advanced"; question_bank_version: string;
+  assessment_mode: "quick"; question_bank_version: string;
   scoring_version: string; type_system_version: string; assessment_evidence_digest: string;
   type_code: StoredResultSession["typeCode"];
   study_abroad_state: StoredResultSession["studyAbroadState"];
   state_taxonomy_version: string; avatar_presentation: StoredResultSession["avatarPresentation"];
+  favorite_eight_profile: StoredResultSession["favoriteEightProfile"];
 };
 
 function fromRow(row: ResultSessionRow): StoredResultSession {
@@ -19,6 +21,7 @@ function fromRow(row: ResultSessionRow): StoredResultSession {
     assessmentEvidenceDigest: row.assessment_evidence_digest, typeCode: row.type_code,
     studyAbroadState: row.study_abroad_state, stateTaxonomyVersion: row.state_taxonomy_version,
     avatarPresentation: row.avatar_presentation,
+    favoriteEightProfile: row.favorite_eight_profile,
   };
 }
 
@@ -29,13 +32,14 @@ export const postgresResultSessionRepository: ResultSessionRepository = {
       insert into roamtype_private.result_sessions (
         expires_at, owner_binding_hash, assessment_mode, question_bank_version,
         scoring_version, type_system_version, assessment_evidence_digest, type_code,
-        study_abroad_state, state_taxonomy_version, avatar_presentation
+        study_abroad_state, state_taxonomy_version, avatar_presentation,
+        favorite_eight_profile
       ) values (
         ${input.expiresAt}, ${input.ownerBindingHash}, ${input.assessmentMode},
         ${input.questionBankVersion}, ${input.scoringVersion}, ${input.typeSystemVersion},
         ${input.assessmentEvidenceDigest}, ${input.typeCode},
         ${sql.json(input.studyAbroadState)}, ${input.stateTaxonomyVersion},
-        ${input.avatarPresentation}
+        ${input.avatarPresentation}, ${sql.json(input.favoriteEightProfile as unknown as JSONValue)}
       ) returning *
     `;
     return fromRow(rows[0]);

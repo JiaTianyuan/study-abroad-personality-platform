@@ -13,4 +13,16 @@ describe("result session migration", () => {
   it("does not create payment, entitlement, or raw-answer columns", () => {
     expect(sql).not.toMatch(/raw_answers|payment_status|order_id|entitlement_id/);
   });
+
+  it("adds only a derived Favorite Eight JSONB profile without changing grants", () => {
+    const sql = readFileSync(
+      join(process.cwd(), "supabase/migrations/20260811000000_add_favorite_eight_profile.sql"),
+      "utf8",
+    );
+    expect(sql).toContain("add column favorite_eight_profile jsonb");
+    expect(sql).toContain("jsonb_typeof(favorite_eight_profile) = 'object'");
+    expect(sql).toContain("Never raw question answers");
+    expect(sql).not.toMatch(/grant\s/i);
+    expect(sql).not.toMatch(/raw_answers|answers_json|personality_answers/i);
+  });
 });

@@ -23,32 +23,8 @@ export const NWGC_GOLD_RESULT = Object.freeze({
       en: "Airport Wi-Fi connects, and you already know who needs a transit card, who cannot find residence, and who only reacts with emojis.",
     },
     shortSummary: {
-      zhCN: `别人刚落地还在机场连 Wi-Fi、问“现在到底去哪”，你已经在看地图、翻邮件、对比群公告，顺手把最靠谱的版本拎出来。再过十分钟，一个临时群、一个集合点、一个备用方案、一个“谁还没办交通卡”的提醒，可能就都齐了。
-
-你不是天生爱当负责人。
-
-你只是很难忍受一群人同时处在“好像都知道、其实谁都没说清”的状态里。
-
-所以别人嘴上还在说“改天约”“到时候看”“应该差不多”，你已经把它自动翻译成：
-
-具体哪天？
-几点？
-哪个门见？
-下雨怎么办？
-谁负责最后确认？
-
-久而久之，你会变成那种很有留学味的人：
-
-刚到一座城市三天，气质已经像在这里活了三年。
-
-迎新群乱了找你，作业局散了找你，行程崩了也找你。
-
-你一边觉得“怎么又是我”，一边还是会把最新版、负责人和 Plan B 整理好。
-
-好用，真的非常好用。
-
-代价也很真实：事情一旦被你理顺过一次，大家就会默认下一次也还是你来。`,
-      en: "You are not obsessed with being in charge. You just cannot watch six people stand on a foreign street with six maps open and nobody naming the next move. One “does anyone know?” in the orientation chat sends you digging for the official email. A friend says, “Dinner sometime?” and while you type “yes!”, your brain has already opened two time slots and a restaurant that can seat everyone. Your most revealing little habit: ten minutes after posting the meeting point, you return with “react with a 1 so I know you saw this.” Things start acquiring next steps around you. Unfortunately, people start treating you like the next step too.",
+      zhCN: "别人还在群里问“到底去哪”，你已经把官方邮件、集合点和下雨备选摆到了一起。你这位「人形行程单」不一定爱当负责人，只是看不得六个人拿着六张地图原地罚站。事情被你理顺一次，大家就很容易默认下次也找你。",
+      en: "While everyone asks where to go, you have already lined up the official email, meeting point, and rain plan. The Human Itinerary is not desperate to lead; you just cannot watch six people stand still with six maps open. Once you fix the plan, everyone assumes you will fix the next one too.",
     },
     letterInterpretation: [
       {
@@ -162,7 +138,10 @@ DDL 写周五，是本地时间还是系统时间？
   },
   full: {
     inRealLife: {
-      heading: { zhCN: "现实里的你：四个熟悉现场", en: "In Real Life: Four Familiar Scenes" },
+      heading: {
+        zhCN: "现实里的你：四个熟悉现场",
+        en: "In Real Life: Four Familiar Scenes",
+      },
       scenes: [
         {
           heading: { zhCN: "小组作业", en: "The Group Project" },
@@ -186,7 +165,10 @@ DDL 写周五，是本地时间还是系统时间？
           },
         },
         {
-          heading: { zhCN: "合租与行政迷宫", en: "Shared Life and Administrative Fog" },
+          heading: {
+            zhCN: "合租与行政迷宫",
+            en: "Shared Life and Administrative Fog",
+          },
           body: {
             zhCN: "账单没人知道怎么算、表格缺一页、房东说“晚点回复”，这些事会让你进入查询模式。你会找原邮件、问截止日期、写清需要谁确认。麻烦本身未必最累，悬着没人管才是。",
             en: "Nobody knows how the bill is split, a form is missing a page, and the landlord will reply “later.” You find the original message, check the deadline, and ask the person who can settle it. The hassle is manageable. Being left to guess is what gets you.",
@@ -195,7 +177,7 @@ DDL 写周五，是本地时间还是系统时间？
       ],
     },
     superpowerWithFinePrint: {
-      heading: { zhCN: "你的超能力（请同时阅读小字）", en: "Your Superpower, With Fine Print" },
+      heading: { zhCN: "你的超能力", en: "Your superpowers" },
       intro: {
         zhCN: "同一套能力，顺光看是救场，逆光看也会留下影子。",
         en: "Every rescue looks like magic until the group starts treating your magic like campus infrastructure.",
@@ -203,32 +185,65 @@ DDL 写周五，是本地时间还是系统时间？
       tensions: [
         {
           heading: { zhCN: "快速搭结构", en: "You build structure fast" },
-          gift: { zhCN: "迎新、组队、约饭、赶材料，到了你手里，很快就能从“大家先聊聊”变成“现在按这版走”。\n\n别人还在问 orientation 到底集合哪版，你已经把楼号、时间、迟到入口和备用方案放在一条消息里。", en: "Course registration, moving, and a group presentation collide; one convenience-store coffee later, all three have an entrance." },
-          cost: { zhCN: "你搭得太快时，别人可能还没想清楚自己到底想不想来，你这边已经像开了半场项目例会。\n\n久了，大家会默认你自带组织权限。", en: "Everyone is still saying “let’s discuss ideas,” and you have built the sheet—including a column for discussing ideas." },
+          gift: {
+            zhCN: "迎新、组队、约饭、赶材料，到了你手里，很快就能从“大家先聊聊”变成“现在按这版走”。\n\n别人还在问 orientation 到底集合哪版，你已经把楼号、时间、迟到入口和备用方案放在一条消息里。",
+            en: "Course registration, moving, and a group presentation collide; one convenience-store coffee later, all three have an entrance.",
+          },
+          cost: {
+            zhCN: "你搭得太快时，别人可能还没想清楚自己到底想不想来，你这边已经像开了半场项目例会。\n\n久了，大家会默认你自带组织权限。",
+            en: "Everyone is still saying “let’s discuss ideas,” and you have built the sheet—including a column for discussing ideas.",
+          },
         },
         {
           heading: { zhCN: "把问题问明白", en: "You clarify the fuzzy parts" },
-          gift: { zhCN: "你会把含糊的话追成可执行版本。\n\n“尽快提交”在你这里会变成：\n\n“今晚 11:59 前？本地时间？PDF？发这个邮箱？不用纸质版，对吗？”", en: "You ask whether “due Friday” means local time or Beijing time and prevent a 2 a.m. group scream." },
-          cost: { zhCN: "在松弛派耳朵里，这种精确有时会像审计。\n\n你越认真，越容易被误会成“压迫感来源”，尽管你真正想避免的，只是全员最后一刻一起爆炸。", en: "Your roommate says the utilities are “about right,” and your next question sounds like an international billing inquiry." },
+          gift: {
+            zhCN: "你会把含糊的话追成可执行版本。\n\n“尽快提交”在你这里会变成：\n\n“今晚 11:59 前？本地时间？PDF？发这个邮箱？不用纸质版，对吗？”",
+            en: "You ask whether “due Friday” means local time or Beijing time and prevent a 2 a.m. group scream.",
+          },
+          cost: {
+            zhCN: "在松弛派耳朵里，这种精确有时会像审计。\n\n你越认真，越容易被误会成“压迫感来源”，尽管你真正想避免的，只是全员最后一刻一起爆炸。",
+            en: "Your roommate says the utilities are “about right,” and your next question sounds like an international billing inquiry.",
+          },
         },
         {
-          heading: { zhCN: "把人真正组起来", en: "You turn people into a group" },
-          gift: { zhCN: "你不是那种最吵的人，但你很会让一个局真的开始运转。\n\n你会让刚来的新生知道自己怎么加入，也会让沉默的人有一个具体到能回的入口。\n\n所以很多看起来“自然成形”的局，背后其实都有你的手。", en: "You remember to pull in the newcomer who is still nervous about speaking quickly, so “welcome” becomes more than a slogan." },
-          cost: { zhCN: "问题是你太会接住场面，很容易顺手把别人的责任也接了。\n\n最后别人在吃饭，你在盯人数、看迟到消息、想下雨预案。", en: "After one successful weekend plan, every “what are we doing?” arrives in your inbox like an assigned ticket." },
+          heading: {
+            zhCN: "把人真正组起来",
+            en: "You turn people into a group",
+          },
+          gift: {
+            zhCN: "你不是那种最吵的人，但你很会让一个局真的开始运转。\n\n你会让刚来的新生知道自己怎么加入，也会让沉默的人有一个具体到能回的入口。\n\n所以很多看起来“自然成形”的局，背后其实都有你的手。",
+            en: "You remember to pull in the newcomer who is still nervous about speaking quickly, so “welcome” becomes more than a slogan.",
+          },
+          cost: {
+            zhCN: "问题是你太会接住场面，很容易顺手把别人的责任也接了。\n\n最后别人在吃饭，你在盯人数、看迟到消息、想下雨预案。",
+            en: "After one successful weekend plan, every “what are we doing?” arrives in your inbox like an assigned ticket.",
+          },
         },
         {
-          heading: { zhCN: "守住共同版本", en: "You protect the shared version" },
-          gift: { zhCN: "谁答应了什么，谁还没回，哪条通知失效了，哪版路线还有效——\n\n你脑子里像有个自动更新的置顶区。\n\n留学生活那些最烦的碎事，在你这里会被整理出秩序感。", en: "Room changed, entrance moved, filename updated—you keep the latest version alive under forty unrelated messages." },
-          cost: { zhCN: "但当所有人都开始等你提醒，你就会从“参与者”慢慢变成“群公告本体”。\n\n最危险的不是忙，而是你已经在替一整群人记事，而他们觉得这很自然。", en: "Eventually people wait for you to remember their own promises. You came abroad to study and became the groupchat’s human cloud backup." },
+          heading: {
+            zhCN: "守住共同版本",
+            en: "You protect the shared version",
+          },
+          gift: {
+            zhCN: "谁答应了什么，谁还没回，哪条通知失效了，哪版路线还有效——\n\n你脑子里像有个自动更新的置顶区。\n\n留学生活那些最烦的碎事，在你这里会被整理出秩序感。",
+            en: "Room changed, entrance moved, filename updated—you keep the latest version alive under forty unrelated messages.",
+          },
+          cost: {
+            zhCN: "但当所有人都开始等你提醒，你就会从“参与者”慢慢变成“群公告本体”。\n\n最危险的不是忙，而是你已经在替一整群人记事，而他们觉得这很自然。",
+            en: "Eventually people wait for you to remember their own promises. You came abroad to study and became the groupchat’s human cloud backup.",
+          },
         },
       ],
     },
     dayInTheLife: {
-      heading: { zhCN: "你的一天：群聊在后台持续运行", en: "A Day in Your Life: Groupchat Running in the Background" },
+      heading: { zhCN: "你的一天", en: "Your day" },
       moments: [
         {
           daypart: "morning",
-          heading: { zhCN: "早上｜先确认今天按哪一版", en: "Morning | Which version is today?" },
+          heading: {
+            zhCN: "早上｜先确认今天按哪一版",
+            en: "Morning | Which version is today?",
+          },
           body: {
             zhCN: "闹钟响后，课程群里有人问教室是不是换了。\n\n你没有转发传闻，而是先翻教学系统，再回去发一句：“B204，九点开始，别跑错。”\n\n洗漱没结束，另一边迎新群又在问办卡地点是不是改了。\n\n你顺手把最新地址和营业时间贴进去，附一句“需要交通卡的可以一起走”。\n\n早饭还没吃完，群里已经出现三条“救命谢谢”和一条“你怎么什么都知道”。",
             en: "Before breakfast, the course chat asks whether the room changed. You check the portal instead of forwarding the rumor and post, “B204, still nine o’clock.” Three grateful messages arrive before the toast is gone. Apparently room numbers count as emergency services now.",
@@ -236,7 +251,10 @@ DDL 写周五，是本地时间还是系统时间？
         },
         {
           daypart: "daytime",
-          heading: { zhCN: "白天｜作业、手续和人同时上线", en: "Daytime | Tasks, forms, and humans" },
+          heading: {
+            zhCN: "白天｜作业、手续和人同时上线",
+            en: "Daytime | Tasks, forms, and humans",
+          },
           body: {
             zhCN: "中午前要交小组提纲，下午还得搞清一封语气很模糊的邮件到底是什么意思。\n\n你一边把提纲缺的部分圈出来，一边给办公室发消息确认“this Friday”到底按哪个时区算。\n\n路上朋友说这周末想去逛超市顺便吃饭，你嘴上回“可以啊”，脑子里已经开始自动分流：\n\n谁住得近，谁要买锅，谁第一次去，走路还是坐公交。\n\n你并没有正式开机，但现实已经默认你在线。",
             en: "A group outline is due, an administrative email has a suspiciously vague deadline, and a friend suggests an exhibition this weekend. You mark the missing paragraph, ask which time zone “Friday” means, and promise your friend two possible times. Your mind is less a calendar than a row of small circles waiting to close.",
@@ -244,7 +262,10 @@ DDL 写周五，是本地时间还是系统时间？
         },
         {
           daypart: "evening",
-          heading: { zhCN: "晚上｜终于开局，然后大家看向你", en: "Evening | The plan happens" },
+          heading: {
+            zhCN: "晚上｜终于开局，然后大家看向你",
+            en: "Evening | The plan happens",
+          },
           body: {
             zhCN: "晚饭局真的成了。\n\n你确认迟到的人知道新桌号，也提醒一个刚到的新生别坐反方向地铁。\n\n坐下之后你终于把手机扣在桌上，感觉自己可以像个普通人一样吃两口饭。\n\n结果聊到一半，有人问：“下周还来吗？”\n\n整桌人下意识看向你。\n\n你笑了一下，说：“可以啊，谁来建群？”\n\n空气安静两秒。\n\n最后群还是建了。\n\n只不过这一次，不是在你手上——\n\n而是在你的注视下。",
             en: "Dinner happens. You make sure the late arrival has the new table number, then turn your phone face down. Halfway through, someone asks, “Same time next week?” The table looks at you. You smile: “Sure—who wants to make the chat?” Two seconds pass. Someone volunteers, helped along by your eye contact.",
@@ -260,8 +281,10 @@ DDL 写周五，是本地时间还是系统时间？
   },
   visualBrief: {
     status: "brief-only",
-    silhouette: "人形留学项目经理｜The Groupchat General\n\n- full-body\n- transparent background\n- no scenery\n- low-pixel\n- premium collectible look\n- strong readable silhouette\n- bead-friendly\n- masculine/feminine variants share the same NWGC visual DNA",
-    posture: "略带忙碌感，但不狼狈。\n\n不是高冷。\n\n应该是：\n\n“我已经知道下一步了。”",
+    silhouette:
+      "人形留学项目经理｜The Groupchat General\n\n- full-body\n- transparent background\n- no scenery\n- low-pixel\n- premium collectible look\n- strong readable silhouette\n- bead-friendly\n- masculine/feminine variants share the same NWGC visual DNA",
+    posture:
+      "略带忙碌感，但不狼狈。\n\n不是高冷。\n\n应该是：\n\n“我已经知道下一步了。”",
     outfit: "Optional wearable:\n背包或斜挎包。",
     props: [
       "One hand:\n手机",
@@ -269,7 +292,8 @@ DDL 写周五，是本地时间还是系统时间？
       "Other hand:\n活页夹 / 行程单 / 文件袋中的一种。",
       "At most ONE secondary small prop:\n\n- 交通卡\n- 行李牌\n- 文件夹",
     ],
-    paletteMood: "- 刚落地但已经开工\n- 可靠、清醒、能接住场面\n- 有点疲惫，但仍然在线\n- 不是班长气质\n- “事情会自己围着这个人变清楚”的气质\n\n不是“领导者”。\n\n而是：\n\n“落地第一周就开始替大家接住现实的人”。",
+    paletteMood:
+      "- 刚落地但已经开工\n- 可靠、清醒、能接住场面\n- 有点疲惫，但仍然在线\n- 不是班长气质\n- “事情会自己围着这个人变清楚”的气质\n\n不是“领导者”。\n\n而是：\n\n“落地第一周就开始替大家接住现实的人”。",
     exclusions: [
       "Do not overload the character.",
       "no scenery",
@@ -279,7 +303,8 @@ DDL 写周五，是本地时间还是系统时间？
   },
   perlerBrief: {
     status: "brief-only",
-    requirement: "人形留学项目经理｜拼豆版\n\n可爱但不能幼稚。\n\n一眼能看出“靠谱、在处理事情、刚落地就进入状态”。\n\n适合做成单人立牌感。\n\n必须保持 bead-friendly，可读性强。\n\n全身站姿。\n\n身体略微前倾，像正准备处理下一件事。\n\n表情：冷静、专注、略带“这件事我来收口吧”的无奈感。\n\n头部和身体比例略夸张，便于可爱化。\n\n手机\n\n手机必须是最清楚、最强的人格识别物。\n\nOnly ONE of:\n\n- 交通卡\n- 文件夹\n- 行李牌\n\n刚落地、还没彻底安顿好，但已经开始替全场整理版本。",
+    requirement:
+      "人形留学项目经理｜拼豆版\n\n可爱但不能幼稚。\n\n一眼能看出“靠谱、在处理事情、刚落地就进入状态”。\n\n适合做成单人立牌感。\n\n必须保持 bead-friendly，可读性强。\n\n全身站姿。\n\n身体略微前倾，像正准备处理下一件事。\n\n表情：冷静、专注、略带“这件事我来收口吧”的无奈感。\n\n头部和身体比例略夸张，便于可爱化。\n\n手机\n\n手机必须是最清楚、最强的人格识别物。\n\nOnly ONE of:\n\n- 交通卡\n- 文件夹\n- 行李牌\n\n刚落地、还没彻底安顿好，但已经开始替全场整理版本。",
     exclusions: [
       "Do NOT create a character carrying all of:\n\n- map\n- laptop\n- documents\n- suitcase\n- coffee\n- passport",
       "Do NOT overload props.",

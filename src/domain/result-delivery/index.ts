@@ -5,10 +5,7 @@ export {
 export type {
   AuthorizedResultPayload,
   FullResultPayload,
-  FullWithPerlerResultPayload,
   IdentityResultPayload,
-  PerlerResultPayload,
-  ProtectedPerlerReference,
   ProtectedPortraitReference,
   PublicResultPayload,
   PublicUnlockOffer,

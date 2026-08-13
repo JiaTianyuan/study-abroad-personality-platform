@@ -5,12 +5,9 @@ import type { ResultSessionRepository, StoredResultSession } from "../result-ses
 import { hashVisitorToken } from "../result-sessions/visitor-binding";
 import { failClosedResultEntitlementRepository } from "./entitlement-repository";
 import { createRestrictedAssetGetHandler } from "./handler";
-import type {
-  ResultEntitlementRepository,
-  RestrictedResultAssetKind,
-} from "./types";
+import type { ResultEntitlementRepository } from "./types";
 
-vi.mock("server-only", () => ({}), { virtual: true });
+vi.mock("server-only", () => ({}));
 
 const resultSessionId = "018f47a2-91ab-7abc-8def-1234567890ab";
 const visitorToken = "A".repeat(43);
@@ -30,6 +27,7 @@ function storedSession(
     scoringVersion: "binary-scoring-81-v1",
     typeSystemVersion: "v3.0.0",
     assessmentEvidenceDigest: "b".repeat(64),
+    favoriteEightProfile: null,
     typeCode: "DZLU",
     studyAbroadState: {
       stateTaxonomyVersion: "study-abroad-state-v1",
@@ -82,18 +80,10 @@ function handler(
   session: StoredResultSession,
   offerIds: readonly UnlockOfferId[] | null,
 ) {
-  const loadAsset = vi.fn(async (
-    _code: StoredResultSession["typeCode"],
-    _presentation: StoredResultSession["avatarPresentation"],
-    kind: RestrictedResultAssetKind,
-  ) => ({
+  const loadAsset = vi.fn(async () => ({
     bytes: new Uint8Array([137, 80, 78, 71]),
     contentType: "image/png" as const,
-    downloadName: kind === "portrait"
-      ? "roamtype-portrait.png" as const
-      : kind === "perler-preview"
-        ? "roamtype-perler-preview.png" as const
-        : "roamtype-perler-pattern.png" as const,
+    downloadName: "roamtype-portrait.png" as const,
   }));
   return {
     get: createRestrictedAssetGetHandler({
@@ -118,15 +108,15 @@ afterEach(() => {
 });
 
 describe("restricted Result Session asset delivery", () => {
-  it("delivers a portrait only to the correct owner with portrait entitlement", async () => {
-    const { get, loadAsset } = handler(storedSession(), ["quick-base"]);
+  it("delivers a portrait only to the correct owner with personality-reveal entitlement", async () => {
+    const { get, loadAsset } = handler(storedSession(), ["personality-reveal"]);
     const response = await get(request(), context("portrait"));
 
     expect(response.status).toBe(200);
     expect(response.headers.get("Content-Type")).toBe("image/png");
     expect(response.headers.get("Cache-Control")).toBe("private, no-store, max-age=0");
     expect(response.headers.get("Content-Disposition")).toBe('inline; filename="roamtype-portrait.png"');
-    expect(loadAsset).toHaveBeenCalledWith("DZLU", "feminine", "portrait");
+    expect(loadAsset).toHaveBeenCalledWith("DZLU", "feminine", "portrait", null);
     expect([...new Uint8Array(await response.arrayBuffer())]).toEqual([137, 80, 78, 71]);
   });
 
@@ -137,48 +127,41 @@ describe("restricted Result Session asset delivery", () => {
     expect(loadAsset).not.toHaveBeenCalled();
   });
 
-  it("delivers Perler preview and pattern with the Quick add-on", async () => {
-    const { get } = handler(storedSession(), ["quick-full", "quick-perler-addon"]);
-    expect((await get(request(), context("perler-preview"))).status).toBe(200);
-    expect((await get(request(), context("perler-pattern"))).status).toBe(200);
-  });
-
-  it("denies Perler delivery for Quick Full without the add-on", async () => {
-    const { get } = handler(storedSession(), ["quick-full"]);
+  it("rejects inactive Perler asset kinds before loading any asset", async () => {
+    const { get, loadAsset } = handler(storedSession(), ["personality-reveal"]);
     expect((await get(request(), context("perler-preview"))).status).toBe(404);
     expect((await get(request(), context("perler-pattern"))).status).toBe(404);
+    expect(loadAsset).not.toHaveBeenCalled();
   });
 
-  it("permits the Advanced Full included Perler capability", async () => {
-    const session = storedSession({ assessmentMode: "advanced" });
-    const { get } = handler(session, ["advanced-full"]);
-    expect((await get(request(), context("portrait"))).status).toBe(200);
-    expect((await get(request(), context("perler-preview"))).status).toBe(200);
-    expect((await get(request(), context("perler-pattern"))).status).toBe(200);
+  it("denies portrait bytes for full-result entitlement without personality-reveal", async () => {
+    const { get, loadAsset } = handler(storedSession(), ["full-result-upgrade"]);
+    expect((await get(request(), context("portrait"))).status).toBe(404);
+    expect(loadAsset).not.toHaveBeenCalled();
   });
 
-  it("rejects missing owners, different owners, and mismatched-mode offers identically", async () => {
-    const { get } = handler(storedSession(), ["quick-base"]);
+  it("rejects missing owners, different owners, and unusable offers identically", async () => {
+    const { get } = handler(storedSession(), ["personality-reveal"]);
     expect((await get(request(null), context("portrait"))).status).toBe(404);
     expect((await get(request("B".repeat(43)), context("portrait"))).status).toBe(404);
 
-    const mismatched = handler(storedSession(), ["advanced-full"]);
-    expect((await mismatched.get(request(), context("portrait"))).status).toBe(404);
+    const unusable = handler(storedSession(), ["full-result-upgrade"]);
+    expect((await unusable.get(request(), context("portrait"))).status).toBe(404);
   });
 
   it("rejects invalid and expired Result Sessions", async () => {
-    const valid = handler(storedSession(), ["quick-base"]);
+    const valid = handler(storedSession(), ["personality-reveal"]);
     expect((await valid.get(request(), context("portrait", "not-a-session"))).status).toBe(404);
 
     const expired = handler(
       storedSession({ expiresAt: new Date(now.getTime() - 1) }),
-      ["quick-base"],
+      ["personality-reveal"],
     );
     expect((await expired.get(request(), context("portrait"))).status).toBe(404);
   });
 
   it("rejects invalid asset kinds and traversal-shaped inputs", async () => {
-    const { get, loadAsset } = handler(storedSession(), ["quick-base"]);
+    const { get, loadAsset } = handler(storedSession(), ["personality-reveal"]);
     for (const kind of ["avatar", "../portrait", "%2e%2e", "portrait/../../secret"]) {
       expect((await get(request(), context(kind))).status).toBe(404);
     }

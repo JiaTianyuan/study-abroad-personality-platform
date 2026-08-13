@@ -1,0 +1,41 @@
+.scoring-simulator { background: #f5f2e9; color: #161815; font-family: Arial, sans-serif; min-height: 100vh; padding: 24px; }
+.scoring-simulator > header, .scoring-simulator__status, .scoring-simulator__questions, .scoring-simulator__result { margin-inline: auto; max-width: 960px; }
+.scoring-simulator > header { border-bottom: 2px solid #161815; padding-bottom: 20px; }
+.scoring-simulator > header > p:first-child { color: #b42318; font: 700 12px/1.3 monospace; letter-spacing: .12em; }
+.scoring-simulator h1 { font-size: clamp(28px, 5vw, 48px); margin: 8px 0 16px; }
+.scoring-simulator__versions { display: flex; flex-wrap: wrap; gap: 12px 28px; }
+.scoring-simulator__versions div { display: flex; gap: 8px; }
+.scoring-simulator__versions dt { font-weight: 700; }
+.scoring-simulator__versions dd { font-family: monospace; margin: 0; }
+.scoring-simulator__status { align-items: center; background: #161815; color: #fff; display: flex; flex-wrap: wrap; gap: 12px; margin-block: 20px; padding: 12px 16px; position: sticky; top: 0; z-index: 2; }
+.scoring-simulator__status span { flex: 1; font: 12px/1.4 monospace; }
+.scoring-simulator button { background: transparent; border: 1px solid currentColor; color: inherit; cursor: pointer; font-weight: 700; padding: 8px 12px; }
+.scoring-simulator__questions { list-style: none; padding: 0; }
+.scoring-simulator__questions li { border: 1px solid #888; margin-bottom: 12px; padding: 16px; }
+.scoring-simulator__questions li.is-unanswered { border-left: 6px solid #b42318; }
+.scoring-simulator__question-meta { align-items: baseline; display: flex; flex-wrap: wrap; gap: 10px; }
+.scoring-simulator__question-meta code { color: #555; font-size: 11px; }
+.scoring-simulator__questions p { margin: 10px 0; }
+.scoring-simulator__answers { display: flex; gap: 8px; }
+.scoring-simulator__answers button { align-items: flex-start; display: flex; flex: 1; flex-direction: column; gap: 5px; text-align: left; }
+.scoring-simulator__answers button span { font-size: 12px; font-weight: 400; }
+.scoring-simulator__answers button[aria-pressed="true"] { background: #176b45; color: #fff; }
+.scoring-simulator__result { border-top: 3px solid #161815; margin-top: 32px; padding-block: 24px 48px; }
+.scoring-simulator__type { align-items: baseline; display: flex; flex-wrap: wrap; gap: 16px; margin: 20px 0; }
+.scoring-simulator__type strong { font: 700 clamp(44px, 8vw, 76px)/1 monospace; }
+.scoring-simulator__dimensions { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.scoring-simulator__dimensions article { border: 1px solid #888; padding: 14px; }
+.scoring-simulator__dimensions h3 { font-family: monospace; margin-top: 0; }
+.scoring-simulator__dimensions small { display: block; margin-top: 10px; }
+.scoring-simulator pre { background: #e6e0d3; columns: 2; overflow: auto; padding: 16px; }
+.scoring-simulator__favorite-eight { border-top: 3px solid #176b45; margin-top: 32px; padding-top: 24px; }
+.scoring-simulator__signals { display: grid; gap: 6px 14px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.scoring-simulator__signals div, .scoring-simulator__favorite-grid article > dl div { display: flex; justify-content: space-between; }
+.scoring-simulator__signals dt, .scoring-simulator__favorite-grid article > dl { font: 11px/1.4 monospace; }
+.scoring-simulator__signals dd, .scoring-simulator__favorite-grid article > dl dd { margin: 0; }
+.scoring-simulator__favorite-grid { display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 20px; }
+.scoring-simulator__favorite-grid article { border: 1px solid #888; min-width: 0; padding: 14px; }
+.scoring-simulator__favorite-grid small, .scoring-simulator__favorite-grid code { font: 11px/1.4 monospace; }
+.scoring-simulator__favorite-grid h3 { margin: 8px 0; }
+.scoring-simulator__favorite-grid p { font-size: 13px; line-height: 1.5; }
+@media (max-width: 600px) { .scoring-simulator { padding: 14px; } .scoring-simulator__status { top: 0; } .scoring-simulator__answers { flex-direction: column; } .scoring-simulator pre { columns: 1; } .scoring-simulator__favorite-grid { grid-template-columns: 1fr; } }

@@ -60,9 +60,7 @@ describe("NWGC gold result candidate", () => {
   it("is the only authored gold result and preserves the approved identity", () => {
     const authoredCodes = new Set<string>([NWGC_GOLD_RESULT.code]);
 
-    expect(NWGC_GOLD_RESULT_VERSION).toBe(
-      "nwgc-result-content-v1-candidate.3",
-    );
+    expect(NWGC_GOLD_RESULT_VERSION).toBe("nwgc-result-content-v1-candidate.3");
     expect([...authoredCodes]).toEqual(["NWGC"]);
     expect(NWGC_GOLD_RESULT.identity.name).toEqual({
       zhCN: "人形留学项目经理",
@@ -86,27 +84,28 @@ describe("NWGC gold result candidate", () => {
       "你一进陌生环境，第一反应不是“我好紧张”，而是“先看哪条信息是真的”。",
     );
     expect(NWGC_GOLD_RESULT.identity.shortSummary.zhCN).toContain(
-      "具体哪天？\n几点？\n哪个门见？\n下雨怎么办？\n谁负责最后确认？",
+      "六个人拿着六张地图原地罚站",
     );
     expect(NWGC_GOLD_RESULT.identity.shortSummary.zhCN).toContain(
-      "好用，真的非常好用。",
-    );
-    expect(NWGC_GOLD_RESULT.identity.shortSummary.zhCN).toContain(
-      "事情一旦被你理顺过一次，大家就会默认下一次也还是你来。",
+      "大家就很容易默认下次也找你",
     );
     expect(
-      NWGC_GOLD_RESULT.identity.letterInterpretation.map(({ contribution }) =>
-        contribution.zhCN,
+      NWGC_GOLD_RESULT.identity.letterInterpretation.map(
+        ({ contribution }) => contribution.zhCN,
       ),
-    ).toEqual(expect.arrayContaining([
-      expect.stringContaining("不是不慌，是你连慌都要先确认参照系。"),
-      expect.stringContaining("所有人都以为会有人处理的小事。"),
-      expect.stringContaining("别人负责有想法，你负责让想法别烂在聊天记录里。"),
-      expect.stringContaining("“先这样吧”就是很多灾难的开场白。"),
-    ]));
+    ).toEqual(
+      expect.arrayContaining([
+        expect.stringContaining("不是不慌，是你连慌都要先确认参照系。"),
+        expect.stringContaining("所有人都以为会有人处理的小事。"),
+        expect.stringContaining(
+          "别人负责有想法，你负责让想法别烂在聊天记录里。",
+        ),
+        expect.stringContaining("“先这样吧”就是很多灾难的开场白。"),
+      ]),
+    );
   });
 
-  it("keeps the complete candidate.3 English copy byte-stable by value", () => {
+  it("keeps the polished candidate English copy byte-stable by value", () => {
     const englishCopy = collectEnglishCopy([
       NWGC_GOLD_RESULT.identity,
       NWGC_GOLD_RESULT.full,
@@ -114,7 +113,7 @@ describe("NWGC gold result candidate", () => {
     expect(englishCopy).toHaveLength(41);
     expect(
       createHash("sha256").update(JSON.stringify(englishCopy)).digest("hex"),
-    ).toBe("6233b6657adc58dcff7a5fb2814851d280212ae1b507a7263b4578fcef02fde1");
+    ).toBe("7a004dbefcdb865240cc50796c106c664845f5b8c06e83cd9505431921844624");
   });
 
   it("contains every approved Full-result section with no empty collections", () => {
@@ -122,14 +121,22 @@ describe("NWGC gold result candidate", () => {
       GOLD_RESULT_REQUIRED_SECTION_KEYS,
     );
     expect(NWGC_GOLD_RESULT.full.inRealLife.scenes).toHaveLength(4);
-    expect(NWGC_GOLD_RESULT.full.superpowerWithFinePrint.tensions).toHaveLength(4);
-    expect(NWGC_GOLD_RESULT.full.dayInTheLife.moments.map(({ daypart }) => daypart)).toEqual(
-      ["morning", "daytime", "evening"],
+    expect(NWGC_GOLD_RESULT.full.superpowerWithFinePrint.tensions).toHaveLength(
+      4,
     );
+    expect(
+      NWGC_GOLD_RESULT.full.dayInTheLife.moments.map(({ daypart }) => daypart),
+    ).toEqual(["morning", "daytime", "evening"]);
     expect(NWGC_GOLD_RESULT.identity).not.toHaveProperty("shareableQuote");
     for (const removed of [
-      "coldOpen", "innerOs", "secretDrains", "groupchatMode",
-      "whenThePlanBreaks", "whatOthersNotice", "plotTwist", "closing",
+      "coldOpen",
+      "innerOs",
+      "secretDrains",
+      "groupchatMode",
+      "whenThePlanBreaks",
+      "whatOthersNotice",
+      "plotTwist",
+      "closing",
     ]) {
       expect(NWGC_GOLD_RESULT.full).not.toHaveProperty(removed);
     }
@@ -142,11 +149,15 @@ describe("NWGC gold result candidate", () => {
     });
     expect(NWGC_GOLD_RESULT.visualBrief.status).toBe("brief-only");
     expect(NWGC_GOLD_RESULT.visualBrief.props.length).toBeGreaterThanOrEqual(2);
-    expect(NWGC_GOLD_RESULT.perlerBrief).toMatchObject({ status: "brief-only" });
+    expect(NWGC_GOLD_RESULT.perlerBrief).toMatchObject({
+      status: "brief-only",
+    });
     expect(NWGC_GOLD_RESULT.visualBrief.silhouette).toContain(
       "人形留学项目经理｜The Groupchat General",
     );
-    expect(NWGC_GOLD_RESULT.visualBrief.silhouette).toContain("transparent background");
+    expect(NWGC_GOLD_RESULT.visualBrief.silhouette).toContain(
+      "transparent background",
+    );
     expect(NWGC_GOLD_RESULT.visualBrief.props.join("\n")).toContain(
       "Only ONE visually dominant readable prop",
     );

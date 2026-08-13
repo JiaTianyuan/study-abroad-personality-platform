@@ -1,9 +1,7 @@
 import { NextResponse } from "next/server";
 
-import { NWGC_GOLD_RESULT } from "../../../../content/results/restricted/nwgc-gold-result";
 import { isAvatarPresentation } from "../../../../domain/avatar-presentation";
-import { RESULT_DELIVERY_CONTRACT_VERSION } from "../../../../domain/result-delivery/contract";
-import type { DevelopmentPreviewResultPayload } from "../../../../domain/result-delivery/full-experience";
+import { developmentPreviewPayloadForSession } from "../../../../server/dev-result-preview-payload";
 import { isDevResultPreviewEnabled } from "../../../../server/dev-result-preview";
 import { postgresResultSessionRepository } from "../../../../server/result-sessions/postgres-repository";
 import { findOwnedResultSession } from "../../../../server/result-sessions/service";
@@ -12,13 +10,6 @@ import { hashVisitorToken, visitorBindingSecret, visitorTokenFromCookie } from "
 type PreviewRequest = Readonly<{
   resultSessionId?: unknown;
 }>;
-
-function previewAssetPath(
-  resultSessionId: string,
-  assetKind: "portrait" | "perler-preview",
-): `/${string}` {
-  return `/api/dev/result-preview/assets/${assetKind}?resultSessionId=${encodeURIComponent(resultSessionId)}`;
-}
 
 export async function POST(request: Request): Promise<NextResponse> {
   if (!isDevResultPreviewEnabled()) {
@@ -51,35 +42,18 @@ export async function POST(request: Request): Promise<NextResponse> {
   if (!session || !isAvatarPresentation(session.avatarPresentation)) {
     return new NextResponse(null, { status: 404 });
   }
-  const portraitAsset = {
-    src: previewAssetPath(session.id, "portrait"),
-    width: 960,
-    height: 960,
-  } as const;
-  const perlerAsset = {
-    src: previewAssetPath(session.id, "perler-preview"),
-    width: 640,
-    height: 640,
-  } as const;
-
-  const payload: DevelopmentPreviewResultPayload = {
-    kind: "full-result-experience",
-    contractVersion: RESULT_DELIVERY_CONTRACT_VERSION,
-    deliveryContext: { mode: "development-preview" },
-    assessmentMode: session.assessmentMode,
-    code: "NWGC",
-    contentVersion: NWGC_GOLD_RESULT.version,
-    avatarPresentation: session.avatarPresentation,
-    portraitAsset,
-    identity: NWGC_GOLD_RESULT.identity,
-    full: NWGC_GOLD_RESULT.full,
-    statePersonalization: { status: "not-authored" },
-    perlerStatus:
-      session.assessmentMode === "quick"
-        ? { status: "not-simulated" }
-        : { status: "included-asset", asset: perlerAsset },
-  };
-
+  const payload = await developmentPreviewPayloadForSession(session);
+  if (!payload) {
+    return NextResponse.json(
+      {
+        error: {
+          code: "DEV_PREVIEW_ASSET_MISSING",
+          message: `No V3 development-preview portrait mapping exists for ${session.typeCode} · ${session.avatarPresentation}.`,
+        },
+      },
+      { status: 500, headers: { "Cache-Control": "no-store" } },
+    );
+  }
   return NextResponse.json(payload, {
     headers: { "Cache-Control": "no-store" },
   });

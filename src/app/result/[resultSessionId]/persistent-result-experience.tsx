@@ -6,15 +6,20 @@ import { useRouter } from "next/navigation";
 
 import { BrandMark } from "../../../components/brand-mark";
 import type { PublicResultPayload } from "../../../domain/result-delivery/contract";
+import type { DevelopmentPreviewResultPayload } from "../../../domain/result-delivery/full-experience";
 import type { AssessmentLocale } from "../../../features/assessment/flow";
+import { FullResultExperience } from "../../assessment/full-result-experience";
+import { PersonalityRevealExperience } from "../../assessment/personality-reveal-experience";
+import type { PersonalityRevealPayload } from "../../assessment/personality-reveal-payload";
 import { ResultGate } from "../../assessment/result-gate";
 
 export function PersistentResultExperience({
-  initialLocale, publicResult, devResultPreviewEnabled,
+  initialLocale, publicResult, devResult, devEntitlement,
 }: Readonly<{
   initialLocale: AssessmentLocale;
   publicResult: PublicResultPayload;
-  devResultPreviewEnabled: boolean;
+  devResult: DevelopmentPreviewResultPayload | PersonalityRevealPayload | null;
+  devEntitlement: "free" | "reveal" | "full";
 }>) {
   const [locale, setLocale] = useState(initialLocale);
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -40,14 +45,18 @@ export function PersistentResultExperience({
         </div>
       </header>
       <div className="assessment-workspace assessment-workspace--result">
-        <ResultGate
-          locale={locale}
-          mode={publicResult.assessmentMode}
-          stateTeaser={publicResult.stateTeaser}
-          resultSessionId={publicResult.resultSessionId}
-          devResultPreviewEnabled={devResultPreviewEnabled}
-          headingRef={headingRef}
-        />
+        {devResult && devEntitlement === "full" ? (
+          <FullResultExperience locale={locale} payload={devResult as DevelopmentPreviewResultPayload} />
+        ) : devResult && devEntitlement === "reveal" ? (
+          <PersonalityRevealExperience locale={locale} payload={devResult as PersonalityRevealPayload} />
+        ) : (
+          <ResultGate
+            locale={locale}
+            mode={publicResult.assessmentMode}
+            stateTeaser={publicResult.stateTeaser}
+            headingRef={headingRef}
+          />
+        )}
       </div>
     </main>
   );

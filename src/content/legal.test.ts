@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import {
   LEGAL_DOCUMENTS,
+  LEGAL_DOCUMENT_VERSIONS,
   LEGAL_DOCUMENT_SLUGS,
   LEGAL_OPERATOR_CONTACT,
 } from "./legal";
@@ -18,6 +19,15 @@ describe("Legal Presentation V1", () => {
       expect(document.title.en.length).toBeGreaterThan(0);
       expect(document.sections.length).toBeGreaterThan(0);
     }
+  });
+
+  it("pins stable legal document versions for order evidence", () => {
+    expect(LEGAL_DOCUMENT_VERSIONS).toEqual({
+      terms: "terms-2026-08-v1",
+      privacy: "privacy-2026-08-v1",
+      "digital-content-refund": "digital-content-refund-2026-08-v1",
+      minors: "minors-2026-08-v1",
+    });
   });
 
   it("uses the verified individual operator and contact without inventing registration details", () => {
