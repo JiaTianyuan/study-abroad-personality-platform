@@ -63,6 +63,7 @@ The suite covers scoring invariants, Result Session boundaries, Favorite Eight c
 ```bash
 npm ci
 npm test
+npm run verify:portfolio
 npm run lint
 npm run build
 ```
