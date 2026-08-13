@@ -1,5 +1,7 @@
 # ROAMTYPE Commerce Data Model
 
+> Design exploration / not connected to live production.
+
 ## Product and pricing
 
 - Quick Test only.

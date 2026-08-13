@@ -1,5 +1,7 @@
 # ROAMTYPE Admin Metrics
 
+> Design exploration / not connected to live production.
+
 ## Sources of truth
 
 - Completed tests: count of successfully created Result Sessions.

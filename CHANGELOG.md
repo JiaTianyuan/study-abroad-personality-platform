@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.1.0-portfolio
+
+- Add direct recruiter engineering tour at `/recruiter`
+- Add direct sample result at `/recruiter/sample-result`
+- Rebuild README for a 15-second recruiter scan
+- Add MIT LICENSE
+- Add recruiter screenshots
+- Rename private/restricted naming to public portfolio naming
+- 487 automated tests passing
+
 ## v1.0.0-portfolio
 
 Portfolio release for co-op recruiting.
