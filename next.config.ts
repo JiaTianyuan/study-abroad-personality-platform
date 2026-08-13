@@ -16,6 +16,7 @@ export const PRODUCTION_SECURITY_HEADERS = [
 ] as const;
 
 const nextConfig: NextConfig = {
+  agentRules: false,
   poweredByHeader: false,
   async headers() {
     return [
