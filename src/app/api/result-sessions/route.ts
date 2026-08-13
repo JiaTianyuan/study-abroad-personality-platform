@@ -48,6 +48,23 @@ export async function POST(request: Request): Promise<NextResponse> {
     if (error instanceof InvalidAssessmentEvidenceError) {
       return NextResponse.json({ error: { code: "INVALID_ASSESSMENT", message: "Invalid assessment evidence." } }, { status: 400 });
     }
+    const safeMessage = String(error instanceof Error ? error.message : error)
+      .split(process.env.DATABASE_URL ?? "\u0000ROAMTYPE_NO_DB\u0000")
+      .join("<redacted>")
+      .split(process.env.ROAMTYPE_VISITOR_BINDING_SECRET ?? "\u0000ROAMTYPE_NO_SECRET\u0000")
+      .join("<redacted>");
+    console.error(
+      "ROAMTYPE_RESULT_SESSION_DIAGNOSTIC",
+      JSON.stringify({
+        nodeEnv: process.env.NODE_ENV ?? null,
+        siteMode: process.env.SITE_MODE ?? null,
+        databaseUrlPresent: process.env.DATABASE_URL !== undefined,
+        visitorBindingSecretPresent:
+          process.env.ROAMTYPE_VISITOR_BINDING_SECRET !== undefined,
+        errorName: error instanceof Error ? error.constructor.name : typeof error,
+        errorMessage: safeMessage.slice(0, 300),
+      }),
+    );
     return NextResponse.json({ error: { code: "RESULT_CONTENT_UNAVAILABLE", message: "Result session service unavailable." } }, { status: 503 });
   }
 }

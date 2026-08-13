@@ -26,16 +26,38 @@ type Props = Readonly<{
 export default async function ResultPage({ params, searchParams }: Props) {
   const [{ resultSessionId }, { lang, devEntitlement }, cookieStore] = await Promise.all([params, searchParams, cookies()]);
   const token = cookieStore.get(VISITOR_COOKIE_NAME)?.value;
-  if (!token) notFound();
+  if (!token) {
+    console.warn("ROAMTYPE_RESULT_SESSION_DIAGNOSTIC", JSON.stringify({ missingCookie: true }));
+    notFound();
+  }
   let session: StoredResultSession | null;
   try {
     session = await findOwnedResultSession(
       resultSessionId, hashVisitorToken(token, visitorBindingSecret()), postgresResultSessionRepository,
     );
-  } catch {
+  } catch (error) {
+    const safeMessage = String(error instanceof Error ? error.message : error)
+      .split(process.env.DATABASE_URL ?? "\u0000ROAMTYPE_NO_DB\u0000")
+      .join("<redacted>")
+      .split(process.env.ROAMTYPE_VISITOR_BINDING_SECRET ?? "\u0000ROAMTYPE_NO_SECRET\u0000")
+      .join("<redacted>");
+    console.error(
+      "ROAMTYPE_RESULT_SESSION_DIAGNOSTIC",
+      JSON.stringify({
+        lookupFailed: true,
+        databaseUrlPresent: process.env.DATABASE_URL !== undefined,
+        visitorBindingSecretPresent:
+          process.env.ROAMTYPE_VISITOR_BINDING_SECRET !== undefined,
+        errorName: error instanceof Error ? error.constructor.name : typeof error,
+        errorMessage: safeMessage.slice(0, 300),
+      }),
+    );
     notFound();
   }
-  if (!session) notFound();
+  if (!session) {
+    console.warn("ROAMTYPE_RESULT_SESSION_DIAGNOSTIC", JSON.stringify({ missingSession: true }));
+    notFound();
+  }
   const devPreviewEnabled = isDevResultPreviewEnabled();
   const activeOfferIds = await failClosedResultEntitlementRepository.findActiveOfferIds(
     session.id,

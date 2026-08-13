@@ -80,6 +80,17 @@ describe("POST /api/result-sessions", () => {
     expect(await response.text()).not.toContain("secret db detail");
   });
 
+  it("fails closed with a safe 503 when production persistence is not configured", async () => {
+    vi.mocked(postgresResultSessionRepository.create).mockRestore();
+    vi.stubEnv("DATABASE_URL", "");
+    vi.stubEnv("SITE_MODE", "live");
+    const response = await POST(new Request("http://localhost/api/result-sessions", {
+      method: "POST", body: JSON.stringify(input), headers: { "Content-Type": "application/json" },
+    }));
+    expect(response.status).toBe(503);
+    expect(await response.text()).not.toContain("Result session persistence is not configured");
+  });
+
   it("blocks new result session creation when the site is not live", async () => {
     vi.stubEnv("SITE_MODE", "maintenance");
     const response = await POST(new Request("http://localhost/api/result-sessions", {
