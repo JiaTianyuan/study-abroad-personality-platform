@@ -17,19 +17,21 @@ ROAMTYPE is a bilingual full-stack personality assessment platform with determin
 
 ## What it does
 
-Users complete a 24-question Quick Test and receive one of 81 deterministic personality types, a personalized Favorite Eight, and a pixel portrait. Result delivery is controlled by server-side entitlement checks rather than client-only UI.
+Users complete a 24-question Quick Test plus 4 Study Abroad State screens (28 total screens) and receive one of 81 deterministic personality types, a personalized Favorite Eight, and a pixel portrait. Result delivery is controlled by server-side entitlement checks rather than client-only UI.
 
 ## Engineering at a glance
 
 | Metric | Value |
 |---|---|
 | Personality types | 81 |
-| Quick Test questions | 24 |
+| Personality questions | 24 |
+| Study Abroad State questions | 4 |
+| Quick Test screens | 28 |
 | Portrait combinations | 162 |
 | Favorite Eight candidates | 41 |
 | Locales | 2 |
 | Entitlement states | 3 |
-| Automated tests | 487 |
+| Automated tests | 491 |
 | CI | GitHub Actions |
 
 ## What I built
@@ -37,7 +39,7 @@ Users complete a 24-question Quick Test and receive one of 81 deterministic pers
 - Deterministic scoring architecture with typed question banks and no runtime LLM dependency
 - Typed content system for personality types, Favorite Eight, and portrait assets
 - Server-side Result Sessions with anonymous visitor binding and expiry
-- Entitlement-gated result delivery and restricted-asset routing
+- Entitlement-gated result delivery and result-asset routing
 - Dynamic pixel portrait compositor
 - Bilingual Chinese/English interface
 - Automated tests, lint, build, and portfolio fact verification

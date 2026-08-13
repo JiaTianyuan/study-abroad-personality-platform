@@ -8,7 +8,7 @@
 - Add MIT LICENSE
 - Add recruiter screenshots
 - Rename private/restricted naming to public portfolio naming
-- 487 automated tests passing
+- 491 automated tests passing
 
 ## v1.0.0-portfolio
 
@@ -20,7 +20,7 @@ Portfolio release for co-op recruiting.
 - Add legal-consent UI
 - Add commerce/analytics/admin foundation contracts
 - Add recruiter-first docs, CI, reviewer demo, and screenshots
-- 487 automated tests passing
+- 491 automated tests passing
 
 ## Prior milestones
 
