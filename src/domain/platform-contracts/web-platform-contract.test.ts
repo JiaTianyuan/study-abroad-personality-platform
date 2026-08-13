@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import { PLATFORMS, SUPPORTED_LOCALES } from "./index";
 
 const contract = readFileSync(
-  join(process.cwd(), "WEB_PLATFORM_COMPATIBILITY_V1.md"),
+  join(process.cwd(), "docs", "WEB_PLATFORM_COMPATIBILITY_V1.md"),
   "utf8",
 );
 
