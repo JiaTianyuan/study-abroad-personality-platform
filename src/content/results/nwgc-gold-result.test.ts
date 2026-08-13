@@ -178,15 +178,15 @@ describe("NWGC gold result candidate", () => {
     );
   });
 
-  it("keeps the candidate out of public exports and the Result Gate", () => {
+  it("keeps the candidate out of public exports and the client result boundary", () => {
     const directory = dirname(fileURLToPath(import.meta.url));
     const publicBarrel = readFileSync(join(directory, "index.ts"), "utf8");
-    const resultGate = readFileSync(
-      join(directory, "../../app/assessment/result-gate.tsx"),
+    const resultExperience = readFileSync(
+      join(directory, "../../app/result/[resultSessionId]/persistent-result-experience.tsx"),
       "utf8",
     );
 
     expect(publicBarrel).not.toMatch(/NWGC_GOLD_RESULT|gold-result|restricted/);
-    expect(resultGate).not.toMatch(/NWGC_GOLD_RESULT|gold-result|restricted/);
+    expect(resultExperience).not.toMatch(/NWGC_GOLD_RESULT|gold-result|restricted/);
   });
 });

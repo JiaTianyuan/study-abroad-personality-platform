@@ -254,7 +254,7 @@ describe("ROAMTYPE 80-record production-candidate import", () => {
     const sources = [
       readFileSync(join(directory, "index.ts"), "utf8"),
       readFileSync(
-        join(directory, "../../app/assessment/result-gate.tsx"),
+        join(directory, "../../app/result/[resultSessionId]/persistent-result-experience.tsx"),
         "utf8",
       ),
       readFileSync(

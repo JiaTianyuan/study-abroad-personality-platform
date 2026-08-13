@@ -57,11 +57,11 @@ describe("Personality identity naming V1 candidate", () => {
   it("keeps the complete registry out of client-reachable result exports", () => {
     const directory = dirname(fileURLToPath(import.meta.url));
     const publicBarrel = readFileSync(join(directory, "index.ts"), "utf8");
-    const resultGate = readFileSync(
-      join(directory, "../../app/assessment/result-gate.tsx"),
+    const resultExperience = readFileSync(
+      join(directory, "../../app/result/[resultSessionId]/persistent-result-experience.tsx"),
       "utf8",
     );
     expect(publicBarrel).not.toMatch(/restricted|PERSONALITY_IDENTITY_CANDIDATES/);
-    expect(resultGate).not.toMatch(/restricted|PERSONALITY_IDENTITY_CANDIDATES/);
+    expect(resultExperience).not.toMatch(/restricted|PERSONALITY_IDENTITY_CANDIDATES/);
   });
 });

@@ -149,7 +149,7 @@ describe("ROAMTYPE asset production manifest V1", () => {
   it("keeps the complete manifest outside public and client boundaries", () => {
     const publicSources = [
       readFileSync(join(directory, "index.ts"), "utf8"),
-      readFileSync(join(directory, "../../app/assessment/result-gate.tsx"), "utf8"),
+      readFileSync(join(directory, "../../app/result/[resultSessionId]/persistent-result-experience.tsx"), "utf8"),
       readFileSync(join(directory, "../../server/result-sessions/service.ts"), "utf8"),
     ];
     for (const source of publicSources) {

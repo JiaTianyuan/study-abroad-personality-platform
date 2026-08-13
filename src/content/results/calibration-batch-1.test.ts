@@ -102,12 +102,12 @@ describe("Result Content Scale V1 calibration batch 1", () => {
   it("does not expose calibration content through public or client surfaces", () => {
     const directory = dirname(fileURLToPath(import.meta.url));
     const publicBarrel = readFileSync(join(directory, "index.ts"), "utf8");
-    const resultGate = readFileSync(
-      join(directory, "../../app/assessment/result-gate.tsx"),
+    const resultExperience = readFileSync(
+      join(directory, "../../app/result/[resultSessionId]/persistent-result-experience.tsx"),
       "utf8",
     );
     const landing = readFileSync(join(directory, "../../app/page.tsx"), "utf8");
-    for (const source of [publicBarrel, resultGate, landing]) {
+    for (const source of [publicBarrel, resultExperience, landing]) {
       expect(source).not.toMatch(
         /CALIBRATION_BATCH_1_RESULTS|calibration-batch-1|NWGR_RESULT|NXLU_RESULT|BWKC_RESULT|BZLU_RESULT|DWKR_RESULT|DZGC_RESULT/,
       );

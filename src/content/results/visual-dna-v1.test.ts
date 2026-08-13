@@ -89,15 +89,15 @@ describe("ROAMTYPE Visual DNA V1", () => {
   it("keeps the complete visual registry outside public and client boundaries", () => {
     const directory = dirname(fileURLToPath(import.meta.url));
     const publicBarrel = readFileSync(join(directory, "index.ts"), "utf8");
-    const resultGate = readFileSync(
-      join(directory, "../../app/assessment/result-gate.tsx"),
+    const resultExperience = readFileSync(
+      join(directory, "../../app/result/[resultSessionId]/persistent-result-experience.tsx"),
       "utf8",
     );
     const publicResultService = readFileSync(
       join(directory, "../../server/result-sessions/service.ts"),
       "utf8",
     );
-    for (const source of [publicBarrel, resultGate, publicResultService]) {
+    for (const source of [publicBarrel, resultExperience, publicResultService]) {
       expect(source).not.toMatch(/visual-dna-v1|ROAMTYPE_VISUAL_DNA|VISUAL_DNA_BY_CODE/);
     }
   });
