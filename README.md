@@ -2,7 +2,7 @@
 
 ROAMTYPE is a bilingual personality assessment platform with deterministic 81-type scoring, personalized pixel-art results, server-side access controls, and an automated test suite.
 
-![CI](https://github.com/JiaTianyuan/study-abroad-personality-platform/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/JiaTianyuan/study-abroad-personality-platform/actions/workflows/ci.yml/badge.svg?branch=main)
 
 ![Landing](docs/assets/landing.png)
 
