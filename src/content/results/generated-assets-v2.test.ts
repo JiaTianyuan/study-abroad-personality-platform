@@ -12,7 +12,7 @@ import {
 import spec from "./square-portrait-spec-v2.json";
 
 const directory = dirname(fileURLToPath(import.meta.url));
-const repositoryRoot = join(directory, "../../../..");
+const repositoryRoot = join(directory, "../../..");
 const allowedCodes = new Set(Object.keys(spec.mardPaletteSubset));
 
 function pngSize(path: string): Readonly<{ width: number; height: number }> {
@@ -40,8 +40,8 @@ describe("square portrait and Perler assets V2", () => {
       perler.json_repo_path,
     ]).sort();
     const actual = [
-      ...readdirSync(join(repositoryRoot, "private-assets/results/v2/portraits")).map((name) => `private-assets/results/v2/portraits/${name}`),
-      ...readdirSync(join(repositoryRoot, "private-assets/results/v2/perler")).map((name) => `private-assets/results/v2/perler/${name}`),
+      ...readdirSync(join(repositoryRoot, "content-assets/results/v2/portraits")).map((name) => `content-assets/results/v2/portraits/${name}`),
+      ...readdirSync(join(repositoryRoot, "content-assets/results/v2/perler")).map((name) => `content-assets/results/v2/perler/${name}`),
       ...readdirSync(join(repositoryRoot, "src/content/perler/v2")).map((name) => `src/content/perler/v2/${name}`),
     ].sort();
     expect(expected).toHaveLength(486);

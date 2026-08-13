@@ -9,7 +9,7 @@ import registry from "./element-render-registry-v3.json";
 import spec from "./square-portrait-spec-v3.json";
 
 const directory = dirname(fileURLToPath(import.meta.url));
-const repositoryRoot = join(directory, "../../../..");
+const repositoryRoot = join(directory, "../../..");
 const allowedCodes = new Set(Object.keys(spec.palette));
 
 type Node = { semanticId: string; bounds: number[]; pixels: number[][] };
@@ -58,9 +58,9 @@ describe("ROAMTYPE V3 square portrait system", () => {
       perler_printable_png_assets: 162,
       perler_json_assets: 162,
     });
-    expect(readdirSync(join(repositoryRoot, "private-assets/results/v3/portraits"))).toHaveLength(162);
-    expect(readdirSync(join(repositoryRoot, "private-assets/results/v3/perler/preview"))).toHaveLength(162);
-    expect(readdirSync(join(repositoryRoot, "private-assets/results/v3/perler/pattern"))).toHaveLength(162);
+    expect(readdirSync(join(repositoryRoot, "content-assets/results/v3/portraits"))).toHaveLength(162);
+    expect(readdirSync(join(repositoryRoot, "content-assets/results/v3/perler/preview"))).toHaveLength(162);
+    expect(readdirSync(join(repositoryRoot, "content-assets/results/v3/perler/pattern"))).toHaveLength(162);
     expect(readdirSync(join(repositoryRoot, "src/content/portraits/v3"))).toHaveLength(162);
     expect(readdirSync(join(repositoryRoot, "src/content/perler/v3"))).toHaveLength(162);
   });

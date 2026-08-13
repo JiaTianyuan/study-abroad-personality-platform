@@ -3,7 +3,7 @@ import type {
   Payment,
   Refund,
 } from "../../domain/commerce/types";
-import { developmentPreviewResultFor } from "../../content/results/restricted/development-preview-result";
+import { developmentPreviewResultFor } from "../../content/results/development-preview-result";
 import type { PersonalityTypeCode } from "../../domain/type-system";
 import type { CommerceRepository } from "../commerce/repository";
 import type {

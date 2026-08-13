@@ -1,8 +1,8 @@
 import "server-only";
 
-import type { RestrictedAssetFile } from "./types";
+import type { ResultAssetFile } from "./types";
 
-export function restrictedAssetResponse(asset: RestrictedAssetFile): Response {
+export function resultAssetResponse(asset: ResultAssetFile): Response {
   const body = new ArrayBuffer(asset.bytes.byteLength);
   new Uint8Array(body).set(asset.bytes);
   return new Response(body, {
@@ -17,7 +17,7 @@ export function restrictedAssetResponse(asset: RestrictedAssetFile): Response {
   });
 }
 
-export function privateAssetNotFound(): Response {
+export function resultAssetNotFound(): Response {
   return new Response(null, {
     status: 404,
     headers: { "Cache-Control": "private, no-store, max-age=0" },

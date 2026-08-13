@@ -3,7 +3,7 @@ import type { EntitlementAssessmentMode } from "../entitlements";
 import type {
   GoldResultFullContent,
   GoldResultIdentityContent,
-} from "../../content/results/restricted/gold-result-contract";
+} from "../../content/results/gold-result-contract";
 import type { PersonalityTypeCode } from "../type-system";
 import { RESULT_DELIVERY_CONTRACT_VERSION } from "./contract";
 import type { FavoriteEightDeliveryProfile } from "../../content/favorite-eight";

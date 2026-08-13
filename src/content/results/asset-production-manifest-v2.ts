@@ -1,5 +1,5 @@
-import type { AvatarPresentation } from "../../../domain/avatar-presentation";
-import type { PersonalityTypeCode } from "../../../domain/type-system";
+import type { AvatarPresentation } from "../../domain/avatar-presentation";
+import type { PersonalityTypeCode } from "../../domain/type-system";
 
 import source from "./asset-production-manifest-v2.json";
 

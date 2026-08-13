@@ -5,7 +5,7 @@
 - Scoring invariants: deterministic output, tie-breaking, 81-type coverage
 - Result Session boundary: opaque IDs, ownership binding, expiry
 - Favorite Eight completeness: catalog uniqueness, category coverage, bilingual content
-- Portrait compositor invariants: deterministic output, private asset confinement
+- Portrait compositor invariants: deterministic output, confined asset paths
 - Entitlement gating: FREE cannot read protected content; reveal/upgrade transitions are correct
 - Dev/production separation: development preview routes fail closed in production
 - Kill switch/private access: mode parsing, fail-closed defaults, signed cookies, forged/expired rejection

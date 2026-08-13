@@ -26,7 +26,7 @@
 
 ## D. Server-side entitlement checks instead of client-only paywalls
 
-- Decision: Restricted result content and assets are gated by server checks.
+- Decision: Entitlement-gated result content and assets are checked server-side.
 - Why: Client state cannot be trusted.
 - Alternative: Hide content with React state only.
 - Trade-off: More server code and session plumbing.

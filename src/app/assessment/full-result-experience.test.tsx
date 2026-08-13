@@ -1,7 +1,7 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 
-import { NWGC_GOLD_RESULT } from "../../content/results/restricted/nwgc-gold-result";
+import { NWGC_GOLD_RESULT } from "../../content/results/nwgc-gold-result";
 import {
   favoriteEightForAuthorizedDelivery,
   generateFavoriteEightProfile,

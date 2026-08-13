@@ -6,13 +6,13 @@ import { describe, expect, it } from "vitest";
 import {
   generateAllPersonalityTypeCodes,
   isPersonalityTypeCode,
-} from "../../../domain/type-system";
+} from "../../domain/type-system";
 import {
   PERSONALITY_IDENTITY_CANDIDATES,
   ROAMTYPE_VISUAL_DNA,
   VISUAL_DNA_BY_CODE,
   VISUAL_DNA_VERSION,
-} from "./restricted-index";
+} from "./catalog-index";
 
 describe("ROAMTYPE Visual DNA V1", () => {
   it("imports exactly the canonical 81 unique personality records", () => {
@@ -88,13 +88,13 @@ describe("ROAMTYPE Visual DNA V1", () => {
 
   it("keeps the complete visual registry outside public and client boundaries", () => {
     const directory = dirname(fileURLToPath(import.meta.url));
-    const publicBarrel = readFileSync(join(directory, "../index.ts"), "utf8");
+    const publicBarrel = readFileSync(join(directory, "index.ts"), "utf8");
     const resultGate = readFileSync(
-      join(directory, "../../../app/assessment/result-gate.tsx"),
+      join(directory, "../../app/assessment/result-gate.tsx"),
       "utf8",
     );
     const publicResultService = readFileSync(
-      join(directory, "../../../server/result-sessions/service.ts"),
+      join(directory, "../../server/result-sessions/service.ts"),
       "utf8",
     );
     for (const source of [publicBarrel, resultGate, publicResultService]) {

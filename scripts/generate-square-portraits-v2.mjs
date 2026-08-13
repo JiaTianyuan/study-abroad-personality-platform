@@ -6,7 +6,7 @@ import { dirname, join, resolve } from "node:path";
 import sharp from "sharp";
 
 const root = resolve(import.meta.dirname, "..");
-const specPath = join(root, "src/content/results/restricted/square-portrait-spec-v2.json");
+const specPath = join(root, "src/content/results/square-portrait-spec-v2.json");
 const spec = JSON.parse(await readFile(specPath, "utf8"));
 const palette = spec.mardPaletteSubset;
 const BG = spec.beadSystem.backgroundCode;
@@ -245,8 +245,8 @@ for (const type of spec.types) {
   for (const presentation of presentations) {
     const grid = buildMatrix(type, presentation);
     const basename = `${type.code.toLowerCase()}-${presentation}`;
-    const portraitPath = `private-assets/results/v2/portraits/${basename}.png`;
-    const perlerPngPath = `private-assets/results/v2/perler/${basename}-perler.png`;
+    const portraitPath = `content-assets/results/v2/portraits/${basename}.png`;
+    const perlerPngPath = `content-assets/results/v2/perler/${basename}-perler.png`;
     const perlerJsonPath = `src/content/perler/v2/${basename}-perler.json`;
     const counts = countColors(grid);
     const legend = Object.entries(counts).map(([mardCode, beadCount]) => ({ mardCode, hex: palette[mardCode], beadCount }));
@@ -283,7 +283,7 @@ const manifest = {
   summary: { personality_types: 81, presentations_per_type: 2, portrait_assets: 162, perler_png_assets: 162, perler_json_assets: 162 },
   entries,
 };
-await writeFile(join(root, "src/content/results/restricted/asset-production-manifest-v2.json"), `${JSON.stringify(manifest, null, 2)}\n`);
+await writeFile(join(root, "src/content/results/asset-production-manifest-v2.json"), `${JSON.stringify(manifest, null, 2)}\n`);
 
 if (process.argv.includes("--contact-sheets")) {
   const reviewDir = join(tmpdir(), "roamtype-square-v2-review");
@@ -291,7 +291,7 @@ if (process.argv.includes("--contact-sheets")) {
   for (const presentation of presentations) {
     const composites = [];
     for (const [index, type] of spec.types.entries()) {
-      const image = await sharp(join(root, `private-assets/results/v2/portraits/${type.code.toLowerCase()}-${presentation}.png`)).resize(96, 96, { kernel: "nearest" }).toBuffer();
+      const image = await sharp(join(root, `content-assets/results/v2/portraits/${type.code.toLowerCase()}-${presentation}.png`)).resize(96, 96, { kernel: "nearest" }).toBuffer();
       const left = (index % 9) * 116 + 10, top = Math.floor(index / 9) * 126 + 5;
       composites.push({ input: image, left, top });
       composites.push({ input: Buffer.from(`<svg width="116" height="24"><text x="58" y="17" text-anchor="middle" font-family="monospace" font-size="13">${type.code}</text></svg>`), left: (index % 9) * 116, top: top + 98 });

@@ -21,7 +21,7 @@ describe("landing portrait specimen", () => {
     expect(rendered).not.toBeNull();
     expect(publicSpecimen).toEqual(Buffer.from(rendered!.bytes));
     expect(publicSpecimen.toString("latin1")).not.toMatch(
-      /private-assets|resultSession|src\/content|\/Users\//i,
+      /content-assets|resultSession|src\/content|\/Users\//i,
     );
     expect(
       profile.items.map(({ category, labelZh, visualKey }) => ({

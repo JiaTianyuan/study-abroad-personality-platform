@@ -7,8 +7,8 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import {
   generateAllPersonalityTypeCodes,
   isPersonalityTypeCode,
-} from "../../../domain/type-system";
-import { isDevResultPreviewEnabled } from "../../../server/dev-result-preview";
+} from "../../domain/type-system";
+import { isDevResultPreviewEnabled } from "../../server/dev-result-preview";
 import {
   NWGC_GOLD_RESULT,
   PERSONALITY_IDENTITY_CANDIDATES,
@@ -17,7 +17,7 @@ import {
   PRODUCTION_CANDIDATE_EDITORIAL_STATUS,
   ROAMTYPE_PRODUCTION_CANDIDATES,
   ROAMTYPE_PRODUCTION_CONTENT_PACKS,
-} from "./restricted-index";
+} from "./catalog-index";
 
 const directory = dirname(fileURLToPath(import.meta.url));
 const legacyModules = [
@@ -252,13 +252,13 @@ describe("ROAMTYPE 80-record production-candidate import", () => {
 
   it("keeps imported content outside the public/client result boundary", () => {
     const sources = [
-      readFileSync(join(directory, "../index.ts"), "utf8"),
+      readFileSync(join(directory, "index.ts"), "utf8"),
       readFileSync(
-        join(directory, "../../../app/assessment/result-gate.tsx"),
+        join(directory, "../../app/assessment/result-gate.tsx"),
         "utf8",
       ),
       readFileSync(
-        join(directory, "../../../server/result-sessions/service.ts"),
+        join(directory, "../../server/result-sessions/service.ts"),
         "utf8",
       ),
     ];
@@ -271,11 +271,11 @@ describe("ROAMTYPE 80-record production-candidate import", () => {
 
   it("keeps all real-type development-preview content behind the server-only payload builder", () => {
     const routeSource = readFileSync(
-      join(directory, "../../../app/api/dev/result-preview/route.ts"),
+      join(directory, "../../app/api/dev/result-preview/route.ts"),
       "utf8",
     );
     const payloadSource = readFileSync(
-      join(directory, "../../../server/dev-result-preview-payload.ts"),
+      join(directory, "../../server/dev-result-preview-payload.ts"),
       "utf8",
     );
     expect(routeSource).toContain(

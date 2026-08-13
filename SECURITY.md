@@ -5,7 +5,7 @@
 - Server-side entitlement authority: protected result content cannot be unlocked from the browser
 - Raw answer minimization: recoverable questionnaire answers are not persisted
 - Result Session ownership: opaque IDs and keyed HMAC visitor bindings
-- Restricted asset delivery: private paths, confinement checks, and fail-closed responses
+- Result asset delivery: confined asset paths, entitlement checks, and fail-closed responses
 - Site mode: `SITE_MODE` defaults to maintenance in production when missing or invalid
 - Operator access: HMAC-signed HttpOnly cookies with 12-hour expiry, `SameSite=strict`
 - Development overrides: unavailable in production

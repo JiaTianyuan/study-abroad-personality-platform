@@ -103,7 +103,7 @@ describe("Favorite Eight V3 portrait compositor", () => {
       )?.bytes,
     );
     expect(JSON.stringify(portrait)).not.toMatch(
-      /private-assets|portraits\/v3/i,
+      /content-assets|portraits\/v3/i,
     );
   });
 

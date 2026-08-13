@@ -14,7 +14,7 @@ import {
 } from "../content/favorite-eight/favorite-eight-visuals";
 import type { AvatarPresentation } from "../domain/avatar-presentation";
 import type { PersonalityTypeCode } from "../domain/type-system";
-import type { RestrictedAssetFile } from "./restricted-assets/types";
+import type { ResultAssetFile } from "./result-assets/types";
 
 export const FAVORITE_EIGHT_PORTRAIT_RENDERER_VERSION =
   `${FAVORITE_EIGHT_VISUAL_VERSION}-compositor-v1` as const;
@@ -135,7 +135,7 @@ export async function pixelMatrixPng(
 
 export async function renderFavoriteEightIcon(
   visualKey: string,
-): Promise<RestrictedAssetFile | null> {
+): Promise<ResultAssetFile | null> {
   const asset = favoriteEightVisualAsset(visualKey);
   if (!asset) return null;
   return { bytes: await pixelMatrixPng(asset.matrix, 8), contentType: "image/png", downloadName: "roamtype-favorite-eight-icon.png" };
@@ -145,7 +145,7 @@ export async function renderFavoriteEightPortrait(
   code: PersonalityTypeCode,
   presentation: AvatarPresentation,
   profile: FavoriteEightDeliveryProfile,
-): Promise<RestrictedAssetFile | null> {
+): Promise<ResultAssetFile | null> {
   const master = await v3Master(code, presentation);
   if (!master) return null;
   return {

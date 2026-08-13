@@ -28,7 +28,7 @@ describe("development-only content review gallery", () => {
     expect(library.flatMap(({ issues }) => issues)).toEqual([]);
   });
 
-  it("keeps restricted imports server-only and out of the client review component", () => {
+  it("keeps result-content imports server-only and out of the client review component", () => {
     const directory = dirname(fileURLToPath(import.meta.url));
     const loader = readFileSync(join(directory, "review-data.ts"), "utf8");
     const client = readFileSync(join(directory, "content-review-gallery.tsx"), "utf8");

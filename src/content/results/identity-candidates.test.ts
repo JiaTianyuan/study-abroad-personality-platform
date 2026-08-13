@@ -6,11 +6,11 @@ import { describe, expect, it } from "vitest";
 import {
   generateAllPersonalityTypeCodes,
   isPersonalityTypeCode,
-} from "../../../domain/type-system";
+} from "../../domain/type-system";
 import {
   PERSONALITY_IDENTITIES_VERSION,
   PERSONALITY_IDENTITY_CANDIDATES,
-} from "./restricted-index";
+} from "./catalog-index";
 
 describe("Personality identity naming V1 candidate", () => {
   it("covers every canonical 81-type code exactly once", () => {
@@ -56,9 +56,9 @@ describe("Personality identity naming V1 candidate", () => {
 
   it("keeps the complete registry out of client-reachable result exports", () => {
     const directory = dirname(fileURLToPath(import.meta.url));
-    const publicBarrel = readFileSync(join(directory, "../index.ts"), "utf8");
+    const publicBarrel = readFileSync(join(directory, "index.ts"), "utf8");
     const resultGate = readFileSync(
-      join(directory, "../../../app/assessment/result-gate.tsx"),
+      join(directory, "../../app/assessment/result-gate.tsx"),
       "utf8",
     );
     expect(publicBarrel).not.toMatch(/restricted|PERSONALITY_IDENTITY_CANDIDATES/);

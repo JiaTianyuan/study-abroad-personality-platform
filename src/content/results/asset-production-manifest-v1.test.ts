@@ -4,18 +4,18 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 
-import { AVATAR_PRESENTATIONS } from "../../../domain/avatar-presentation";
-import { generateAllPersonalityTypeCodes } from "../../../domain/type-system";
+import { AVATAR_PRESENTATIONS } from "../../domain/avatar-presentation";
+import { generateAllPersonalityTypeCodes } from "../../domain/type-system";
 import {
   ASSET_PRODUCTION_ENTRIES,
   ASSET_PRODUCTION_MANIFEST_VERSION,
   PERSONALITY_IDENTITY_CANDIDATES,
   ROAMTYPE_ASSET_PRODUCTION_MANIFEST,
   VISUAL_DNA_BY_CODE,
-} from "./restricted-index";
+} from "./catalog-index";
 
 const directory = dirname(fileURLToPath(import.meta.url));
-const repositoryRoot = join(directory, "../../../..");
+const repositoryRoot = join(directory, "../../..");
 const requiredPerlerFields = [
   "code",
   "presentation",
@@ -27,10 +27,10 @@ const requiredPerlerFields = [
 ] as const;
 
 describe("ROAMTYPE asset production manifest V1", () => {
-  it("preserves the approved manifest with generated status and private asset paths", () => {
+  it("preserves the approved manifest with generated status and content asset paths", () => {
     const source = readFileSync(join(directory, "asset-production-manifest-v1.json"));
     expect(createHash("sha256").update(source).digest("hex")).toBe(
-      "7679ac6d227dc326ed46b7f582d15ed59341408920ee6fe56f18a4eb3caeba25",
+      "83209649c0d841cad3da7d9873df41bc264776e520a6a5730af1a38f7f08c7a9",
     );
   });
 
@@ -93,7 +93,7 @@ describe("ROAMTYPE asset production manifest V1", () => {
         transparent_background: true,
         nearest_neighbor_scale: 16,
         filename: `${basename}.png`,
-        planned_repo_path: `private-assets/results/v1/portraits/${basename}.png`,
+        planned_repo_path: `content-assets/results/v1/portraits/${basename}.png`,
         status: "generated-production-candidate-v1",
       });
       paths.add(entry.portrait.planned_repo_path);
@@ -109,7 +109,7 @@ describe("ROAMTYPE asset production manifest V1", () => {
         derived_from_portrait: true,
         grid: "32x48",
         pattern_png_filename: `${basename}.png`,
-        planned_png_repo_path: `private-assets/results/v1/perler/${basename}.png`,
+        planned_png_repo_path: `content-assets/results/v1/perler/${basename}.png`,
         status: "generated-production-candidate-v1",
       });
       paths.add(entry.perler.planned_png_repo_path);
@@ -148,9 +148,9 @@ describe("ROAMTYPE asset production manifest V1", () => {
 
   it("keeps the complete manifest outside public and client boundaries", () => {
     const publicSources = [
-      readFileSync(join(directory, "../index.ts"), "utf8"),
-      readFileSync(join(directory, "../../../app/assessment/result-gate.tsx"), "utf8"),
-      readFileSync(join(directory, "../../../server/result-sessions/service.ts"), "utf8"),
+      readFileSync(join(directory, "index.ts"), "utf8"),
+      readFileSync(join(directory, "../../app/assessment/result-gate.tsx"), "utf8"),
+      readFileSync(join(directory, "../../server/result-sessions/service.ts"), "utf8"),
     ];
     for (const source of publicSources) {
       expect(source).not.toMatch(

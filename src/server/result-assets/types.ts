@@ -1,18 +1,18 @@
 import type { UnlockOfferId } from "../../domain/entitlements";
 
-export const RESTRICTED_RESULT_ASSET_KINDS = [
+export const RESULT_ASSET_KINDS = [
   "portrait",
 ] as const;
 
-export type RestrictedResultAssetKind =
-  (typeof RESTRICTED_RESULT_ASSET_KINDS)[number];
+export type ResultAssetKind =
+  (typeof RESULT_ASSET_KINDS)[number];
 
-export function isRestrictedResultAssetKind(
+export function isResultAssetKind(
   value: unknown,
-): value is RestrictedResultAssetKind {
+): value is ResultAssetKind {
   return (
     typeof value === "string" &&
-    RESTRICTED_RESULT_ASSET_KINDS.some((kind) => kind === value)
+    RESULT_ASSET_KINDS.some((kind) => kind === value)
   );
 }
 
@@ -20,7 +20,7 @@ export interface ResultEntitlementRepository {
   findActiveOfferIds(resultSessionId: string): Promise<readonly UnlockOfferId[] | null>;
 }
 
-export type RestrictedAssetFile = Readonly<{
+export type ResultAssetFile = Readonly<{
   bytes: Uint8Array;
   contentType: "image/png";
   downloadName: string;

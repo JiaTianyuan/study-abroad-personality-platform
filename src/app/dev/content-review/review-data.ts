@@ -15,7 +15,7 @@ import {
   PRODUCTION_CANDIDATE_BY_CODE,
   type GoldPersonalityResultCandidate,
   type ProductionCandidateResult,
-} from "../../../content/results/restricted/restricted-index";
+} from "../../../content/results/catalog-index";
 
 import type {
   ReviewAsset,

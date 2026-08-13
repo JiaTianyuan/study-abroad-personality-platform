@@ -41,7 +41,7 @@ describe("development-only Quick scoring simulator", () => {
     expect(client).not.toMatch(/function score|yesStyleId|noStyleId/);
   });
 
-  it("guards before loading restricted simulator data", () => {
+  it("guards before loading simulator data", () => {
     const directory = dirname(fileURLToPath(import.meta.url));
     const page = readFileSync(join(directory, "page.tsx"), "utf8");
     expect(page).toContain("notFound()");

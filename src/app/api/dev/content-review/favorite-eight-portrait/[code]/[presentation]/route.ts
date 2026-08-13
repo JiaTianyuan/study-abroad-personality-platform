@@ -3,7 +3,7 @@ import { isAvatarPresentation } from "../../../../../../../domain/avatar-present
 import { isPersonalityTypeCode } from "../../../../../../../domain/type-system";
 import { renderFavoriteEightPortrait } from "../../../../../../../server/favorite-eight-portrait-compositor";
 import { representativeFavoriteEightProfile } from "../../../../../../../server/favorite-eight-review-profile";
-import { privateAssetNotFound, restrictedAssetResponse } from "../../../../../../../server/restricted-assets/response";
+import { resultAssetNotFound, resultAssetResponse } from "../../../../../../../server/result-assets/response";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -12,13 +12,13 @@ export async function GET(
   _request: Request,
   context: Readonly<{ params: Promise<Readonly<{ code: string; presentation: string }>> }>,
 ): Promise<Response> {
-  if (!isContentReviewEnabled()) return privateAssetNotFound();
+  if (!isContentReviewEnabled()) return resultAssetNotFound();
   const { code, presentation } = await context.params;
-  if (!isPersonalityTypeCode(code) || !isAvatarPresentation(presentation)) return privateAssetNotFound();
+  if (!isPersonalityTypeCode(code) || !isAvatarPresentation(presentation)) return resultAssetNotFound();
   const asset = await renderFavoriteEightPortrait(
     code,
     presentation,
     representativeFavoriteEightProfile(code),
   );
-  return asset ? restrictedAssetResponse(asset) : privateAssetNotFound();
+  return asset ? resultAssetResponse(asset) : resultAssetNotFound();
 }

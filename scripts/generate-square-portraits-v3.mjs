@@ -6,9 +6,9 @@ import { dirname, join, resolve } from "node:path";
 import sharp from "sharp";
 
 const root = resolve(import.meta.dirname, "..");
-const restricted = join(root, "src/content/results/restricted");
-const spec = JSON.parse(await readFile(join(restricted, "square-portrait-spec-v3.json"), "utf8"));
-const registry = JSON.parse(await readFile(join(restricted, "element-render-registry-v3.json"), "utf8"));
+const resultsDir = join(root, "src/content/results");
+const spec = JSON.parse(await readFile(join(resultsDir, "square-portrait-spec-v3.json"), "utf8"));
+const registry = JSON.parse(await readFile(join(resultsDir, "element-render-registry-v3.json"), "utf8"));
 const palette = spec.palette;
 const BG = spec.beadSystem.backgroundCode;
 const INK = "H7";
@@ -427,10 +427,10 @@ for (const type of spec.types) for (const presentation of presentations) {
   const portrait = buildScene(type, presentation, "portrait");
   const perler = buildScene(type, presentation, "perler");
   const basename = `${type.code.toLowerCase()}-${presentation}`;
-  const portraitPath = `private-assets/results/v3/portraits/${basename}.png`;
+  const portraitPath = `content-assets/results/v3/portraits/${basename}.png`;
   const portraitMasterPath = `src/content/portraits/v3/${basename}.json`;
-  const perlerPath = `private-assets/results/v3/perler/preview/${basename}.png`;
-  const perlerPrintPath = `private-assets/results/v3/perler/pattern/${basename}.png`;
+  const perlerPath = `content-assets/results/v3/perler/preview/${basename}.png`;
+  const perlerPrintPath = `content-assets/results/v3/perler/pattern/${basename}.png`;
   const perlerJsonPath = `src/content/perler/v3/${basename}.json`;
   await writePng(portrait.matrix, join(root, portraitPath), geometry.portrait.previewScale);
   await writePng(perler.matrix, join(root, perlerPath), geometry.perler.previewScale);
@@ -452,7 +452,7 @@ for (const type of spec.types) for (const presentation of presentations) {
 }
 
 const manifest = { project: "ROAMTYPE", version: "asset-production-manifest-v3", source_spec: spec.version, source_registry: registry.version, summary: { personality_types: 81, presentations_per_type: 2, portrait_assets: 162, portrait_master_matrices: 162, perler_clean_png_assets: 162, perler_printable_png_assets: 162, perler_json_assets: 162 }, entries };
-await writeFile(join(restricted, "asset-production-manifest-v3.json"), `${JSON.stringify(manifest, null, 2)}\n`);
+await writeFile(join(resultsDir, "asset-production-manifest-v3.json"), `${JSON.stringify(manifest, null, 2)}\n`);
 
 function matrixHash(matrix) { return createHash("sha256").update(JSON.stringify(matrix)).digest("hex"); }
 function cropForNode(matrix, node) { const [x0, y0, x1, y1] = node.bounds; return matrix.slice(y0, y1).map((row) => row.slice(x0, x1)); }
@@ -478,7 +478,7 @@ if (process.argv.includes("--contact-sheets")) {
   for (const presentation of presentations) for (const kind of ["portrait", "perler"]) {
     const composites = [];
     for (const [index, type] of spec.types.entries()) {
-      const path = kind === "portrait" ? join(root, `private-assets/results/v3/portraits/${type.code.toLowerCase()}-${presentation}.png`) : join(root, `private-assets/results/v3/perler/preview/${type.code.toLowerCase()}-${presentation}.png`);
+      const path = kind === "portrait" ? join(root, `content-assets/results/v3/portraits/${type.code.toLowerCase()}-${presentation}.png`) : join(root, `content-assets/results/v3/perler/preview/${type.code.toLowerCase()}-${presentation}.png`);
       const image = await sharp(path).resize(112, 112, { kernel: "nearest" }).toBuffer(); const left = (index % 9) * 128 + 8, top = Math.floor(index / 9) * 138 + 4;
       composites.push({ input: image, left, top }); composites.push({ input: Buffer.from(`<svg width="128" height="24"><text x="64" y="17" text-anchor="middle" font-family="monospace" font-size="13">${type.code}</text></svg>`), left: (index % 9) * 128, top: top + 113 });
     }

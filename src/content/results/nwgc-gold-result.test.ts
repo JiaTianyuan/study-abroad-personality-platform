@@ -4,12 +4,12 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 
-import { generateAllPersonalityTypeCodes } from "../../../domain/type-system";
+import { generateAllPersonalityTypeCodes } from "../../domain/type-system";
 import {
   GOLD_RESULT_REQUIRED_SECTION_KEYS,
   NWGC_GOLD_RESULT,
   NWGC_GOLD_RESULT_VERSION,
-} from "./restricted-index";
+} from "./catalog-index";
 
 type UnknownRecord = Record<string, unknown>;
 
@@ -180,9 +180,9 @@ describe("NWGC gold result candidate", () => {
 
   it("keeps the candidate out of public exports and the Result Gate", () => {
     const directory = dirname(fileURLToPath(import.meta.url));
-    const publicBarrel = readFileSync(join(directory, "../index.ts"), "utf8");
+    const publicBarrel = readFileSync(join(directory, "index.ts"), "utf8");
     const resultGate = readFileSync(
-      join(directory, "../../../app/assessment/result-gate.tsx"),
+      join(directory, "../../app/assessment/result-gate.tsx"),
       "utf8",
     );
 

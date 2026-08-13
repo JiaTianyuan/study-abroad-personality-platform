@@ -2,10 +2,10 @@ import { isDevResultPreviewEnabled } from "../../../../../../server/dev-result-p
 import { favoriteEightForAuthorizedDelivery } from "../../../../../../content/favorite-eight";
 import { renderFavoriteEightPortrait } from "../../../../../../server/favorite-eight-portrait-compositor";
 import {
-  privateAssetNotFound,
-  restrictedAssetResponse,
-} from "../../../../../../server/restricted-assets/response";
-import { isRestrictedResultAssetKind } from "../../../../../../server/restricted-assets/types";
+  resultAssetNotFound,
+  resultAssetResponse,
+} from "../../../../../../server/result-assets/response";
+import { isResultAssetKind } from "../../../../../../server/result-assets/types";
 import { postgresResultSessionRepository } from "../../../../../../server/result-sessions/postgres-repository";
 import { findOwnedResultSession } from "../../../../../../server/result-sessions/service";
 import {
@@ -22,14 +22,14 @@ type Context = Readonly<{
 }>;
 
 export async function GET(request: Request, context: Context): Promise<Response> {
-  if (!isDevResultPreviewEnabled()) return privateAssetNotFound();
+  if (!isDevResultPreviewEnabled()) return resultAssetNotFound();
 
   const { assetKind } = await context.params;
-  if (!isRestrictedResultAssetKind(assetKind)) return privateAssetNotFound();
+  if (!isResultAssetKind(assetKind)) return resultAssetNotFound();
 
   const resultSessionId = new URL(request.url).searchParams.get("resultSessionId");
   const visitorToken = visitorTokenFromCookie(request.headers.get("cookie"));
-  if (!resultSessionId || !visitorToken) return privateAssetNotFound();
+  if (!resultSessionId || !visitorToken) return resultAssetNotFound();
 
   try {
     const session = await findOwnedResultSession(
@@ -37,9 +37,9 @@ export async function GET(request: Request, context: Context): Promise<Response>
       hashVisitorToken(visitorToken, visitorBindingSecret()),
       postgresResultSessionRepository,
     );
-    if (!session) return privateAssetNotFound();
+    if (!session) return resultAssetNotFound();
     if (assetKind !== "portrait") {
-      return privateAssetNotFound();
+      return resultAssetNotFound();
     }
 
     const asset = session.favoriteEightProfile
@@ -49,8 +49,8 @@ export async function GET(request: Request, context: Context): Promise<Response>
             favoriteEightForAuthorizedDelivery(session.favoriteEightProfile),
           )
         : null;
-    return asset ? restrictedAssetResponse(asset) : privateAssetNotFound();
+    return asset ? resultAssetResponse(asset) : resultAssetNotFound();
   } catch {
-    return privateAssetNotFound();
+    return resultAssetNotFound();
   }
 }

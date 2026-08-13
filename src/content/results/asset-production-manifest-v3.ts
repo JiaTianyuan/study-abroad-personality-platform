@@ -1,5 +1,5 @@
-import type { AvatarPresentation } from "../../../domain/avatar-presentation";
-import type { PersonalityTypeCode } from "../../../domain/type-system";
+import type { AvatarPresentation } from "../../domain/avatar-presentation";
+import type { PersonalityTypeCode } from "../../domain/type-system";
 
 import source from "./asset-production-manifest-v3.json";
 
@@ -18,7 +18,7 @@ export type AssetProductionManifestV3Entry = Readonly<{
     format: "png";
     background_mard_code: "H13";
     filename: string;
-    repo_path: `private-assets/results/v3/portraits/${string}.png`;
+    repo_path: `content-assets/results/v3/portraits/${string}.png`;
     master_repo_path: string;
     status: AssetProductionV3Status;
   }>;
@@ -27,8 +27,8 @@ export type AssetProductionManifestV3Entry = Readonly<{
     clean_png_filename: string;
     printable_png_filename: string;
     json_filename: string;
-    clean_png_repo_path: `private-assets/results/v3/perler/preview/${string}.png`;
-    printable_png_repo_path: `private-assets/results/v3/perler/pattern/${string}.png`;
+    clean_png_repo_path: `content-assets/results/v3/perler/preview/${string}.png`;
+    printable_png_repo_path: `content-assets/results/v3/perler/pattern/${string}.png`;
     json_repo_path: string;
     status: AssetProductionV3Status;
   }>;

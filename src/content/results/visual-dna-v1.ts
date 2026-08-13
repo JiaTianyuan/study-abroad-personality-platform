@@ -1,4 +1,4 @@
-import type { PersonalityTypeCode } from "../../../domain/type-system";
+import type { PersonalityTypeCode } from "../../domain/type-system";
 
 import source from "./visual-dna-v1.json";
 

@@ -7,7 +7,7 @@ import { describe, expect, it } from "vitest";
 import { ASSET_PRODUCTION_ENTRIES } from "./asset-production-manifest-v1";
 
 const directory = dirname(fileURLToPath(import.meta.url));
-const repositoryRoot = join(directory, "../../../..");
+const repositoryRoot = join(directory, "../../..");
 
 type PngMetadata = Readonly<{
   width: number;
@@ -103,8 +103,8 @@ describe("generated portrait and Perler assets V1", () => {
       entry.perler.planned_json_repo_path,
     ]).sort();
     const actual = [
-      ...filesUnder("private-assets/results/v1/portraits"),
-      ...filesUnder("private-assets/results/v1/perler"),
+      ...filesUnder("content-assets/results/v1/portraits"),
+      ...filesUnder("content-assets/results/v1/perler"),
       ...filesUnder("src/content/perler/v1"),
     ].sort();
     expect(expected).toHaveLength(486);

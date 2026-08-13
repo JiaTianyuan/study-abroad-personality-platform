@@ -1,4 +1,4 @@
-import type { LocalizedText, PersonalityTypeCode } from "../../../domain/type-system";
+import type { LocalizedText, PersonalityTypeCode } from "../../domain/type-system";
 
 export const PERSONALITY_IDENTITIES_VERSION =
   "roamtype-personality-identities-v1-candidate.3" as const;

@@ -4,7 +4,7 @@ import type { UnlockOfferId } from "../../domain/entitlements";
 import type { ResultSessionRepository, StoredResultSession } from "../result-sessions/model";
 import { hashVisitorToken } from "../result-sessions/visitor-binding";
 import { failClosedResultEntitlementRepository } from "./entitlement-repository";
-import { createRestrictedAssetGetHandler } from "./handler";
+import { createResultAssetGetHandler } from "./handler";
 import type { ResultEntitlementRepository } from "./types";
 
 vi.mock("server-only", () => ({}));
@@ -86,7 +86,7 @@ function handler(
     downloadName: "roamtype-portrait.png" as const,
   }));
   return {
-    get: createRestrictedAssetGetHandler({
+    get: createResultAssetGetHandler({
       resultSessions: resultSessionsFor(session),
       entitlements: entitlementsFor(offerIds),
       loadAsset,
@@ -107,7 +107,7 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
-describe("restricted Result Session asset delivery", () => {
+describe("entitlement-gated Result Session asset delivery", () => {
   it("delivers a portrait only to the correct owner with personality-reveal entitlement", async () => {
     const { get, loadAsset } = handler(storedSession(), ["personality-reveal"]);
     const response = await get(request(), context("portrait"));
@@ -173,7 +173,7 @@ describe("restricted Result Session asset delivery", () => {
     const response = await get(request(), context("portrait"));
     const serialized = `${await response.text()} ${JSON.stringify(Object.fromEntries(response.headers))}`;
     expect(response.status).toBe(404);
-    expect(serialized).not.toMatch(/DZLU|private-assets|portraits|perler|\.png/i);
+    expect(serialized).not.toMatch(/DZLU|content-assets|portraits|perler|\.png/i);
   });
 
   it("keeps the production entitlement source explicitly fail closed", async () => {

@@ -2,13 +2,13 @@ import { isContentReviewEnabled } from "../../../../../../../dev/content-review/
 import { isAvatarPresentation } from "../../../../../../../../domain/avatar-presentation";
 import { isPersonalityTypeCode } from "../../../../../../../../domain/type-system";
 import {
-  isPrivateV3AssetKind,
-  loadPrivateV3Asset,
-} from "../../../../../../../../server/restricted-assets/private-v3-store";
+  isV3AssetKind,
+  loadV3Asset,
+} from "../../../../../../../../server/result-assets/v3-asset-store";
 import {
-  privateAssetNotFound,
-  restrictedAssetResponse,
-} from "../../../../../../../../server/restricted-assets/response";
+  resultAssetNotFound,
+  resultAssetResponse,
+} from "../../../../../../../../server/result-assets/response";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -22,17 +22,17 @@ type Context = Readonly<{
 }>;
 
 export async function GET(_request: Request, context: Context): Promise<Response> {
-  if (!isContentReviewEnabled()) return privateAssetNotFound();
+  if (!isContentReviewEnabled()) return resultAssetNotFound();
 
   const { assetKind, code, presentation } = await context.params;
   if (
-    !isPrivateV3AssetKind(assetKind) ||
+    !isV3AssetKind(assetKind) ||
     !isPersonalityTypeCode(code) ||
     !isAvatarPresentation(presentation)
   ) {
-    return privateAssetNotFound();
+    return resultAssetNotFound();
   }
 
-  const asset = await loadPrivateV3Asset(code, presentation, assetKind);
-  return asset ? restrictedAssetResponse(asset) : privateAssetNotFound();
+  const asset = await loadV3Asset(code, presentation, assetKind);
+  return asset ? resultAssetResponse(asset) : resultAssetNotFound();
 }

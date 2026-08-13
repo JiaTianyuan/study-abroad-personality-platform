@@ -5,13 +5,13 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { POST } from "./route";
 import { postgresResultSessionRepository } from "../../../../server/result-sessions/postgres-repository";
-import { loadPrivateV3Asset } from "../../../../server/restricted-assets/private-v3-store";
+import { loadV3Asset } from "../../../../server/result-assets/v3-asset-store";
 import { generateFavoriteEightProfile } from "../../../../content/favorite-eight";
 import { renderFavoriteEightPortrait } from "../../../../server/favorite-eight-portrait-compositor";
 
 vi.mock("server-only", () => ({}));
-vi.mock("../../../../server/restricted-assets/private-v3-store", () => ({
-  loadPrivateV3Asset: vi.fn(),
+vi.mock("../../../../server/result-assets/v3-asset-store", () => ({
+  loadV3Asset: vi.fn(),
 }));
 vi.mock("../../../../server/favorite-eight-portrait-compositor", () => ({
   renderFavoriteEightPortrait: vi.fn(),
@@ -22,7 +22,7 @@ const visitorToken = "A".repeat(43);
 
 beforeEach(() => {
   vi.stubEnv("ROAMTYPE_VISITOR_BINDING_SECRET", "s".repeat(32));
-  vi.mocked(loadPrivateV3Asset).mockResolvedValue({
+  vi.mocked(loadV3Asset).mockResolvedValue({
     bytes: new Uint8Array([137, 80, 78, 71]),
     contentType: "image/png",
     downloadName: "roamtype-portrait.png",
@@ -105,7 +105,7 @@ describe("development-only result preview route", () => {
       "feminine",
       expect.objectContaining({ version: "favorite-eight-v1" }),
     );
-    expect(JSON.stringify(payload)).not.toMatch(/private-assets|results\/v3|\.png/i);
+    expect(JSON.stringify(payload)).not.toMatch(/content-assets|results\/v3|\.png/i);
   });
 
   it("returns no Perler status or asset in the development payload", async () => {
@@ -185,7 +185,7 @@ describe("development-only result preview route", () => {
         message: "No V3 development-preview portrait mapping exists for DZLU · feminine.",
       },
     });
-    expect(JSON.stringify(payload)).not.toMatch(/private-assets|results\/v3|\.png/i);
+    expect(JSON.stringify(payload)).not.toMatch(/content-assets|results\/v3|\.png/i);
   });
 
   it("contains no payment, order, transaction, or entitlement mutation path", () => {

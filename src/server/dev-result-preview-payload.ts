@@ -1,7 +1,7 @@
 import "server-only";
 
 import { favoriteEightForAuthorizedDelivery } from "../content/favorite-eight";
-import { developmentPreviewResultFor } from "../content/results/restricted/development-preview-result";
+import { developmentPreviewResultFor } from "../content/results/development-preview-result";
 import { RESULT_DELIVERY_CONTRACT_VERSION } from "../domain/result-delivery/contract";
 import type { DevelopmentPreviewResultPayload } from "../domain/result-delivery/full-experience";
 import { renderFavoriteEightPortrait } from "./favorite-eight-portrait-compositor";

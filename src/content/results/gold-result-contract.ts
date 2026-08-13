@@ -1,4 +1,4 @@
-import type { LocalizedText, PersonalityTypeCode } from "../../../domain/type-system";
+import type { LocalizedText, PersonalityTypeCode } from "../../domain/type-system";
 
 export const GOLD_RESULT_REQUIRED_SECTION_KEYS = [
   "inRealLife",

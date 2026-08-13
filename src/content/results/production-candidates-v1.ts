@@ -1,5 +1,5 @@
-import type { PersonalityTypeCode } from "../../../domain/type-system";
-import { isPersonalityTypeCode } from "../../../domain/type-system";
+import type { PersonalityTypeCode } from "../../domain/type-system";
+import { isPersonalityTypeCode } from "../../domain/type-system";
 
 import packASource from "./content-pack-a-20-types.json";
 import packBSource from "./content-pack-b-20-types.json";

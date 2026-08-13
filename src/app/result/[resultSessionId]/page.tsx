@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { localeFromParam } from "../../../features/assessment/flow";
 import { isDevResultPreviewEnabled } from "../../../server/dev-result-preview";
 import { developmentPreviewPayloadForSession } from "../../../server/dev-result-preview-payload";
-import { failClosedResultEntitlementRepository } from "../../../server/restricted-assets/entitlement-repository";
+import { failClosedResultEntitlementRepository } from "../../../server/result-assets/entitlement-repository";
 import { postgresResultSessionRepository } from "../../../server/result-sessions/postgres-repository";
 import { findOwnedResultSession, publicResultFor } from "../../../server/result-sessions/service";
 import { resolveResultEntitlementPreview } from "../../../server/result-entitlement-preview";

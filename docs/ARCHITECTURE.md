@@ -19,7 +19,7 @@ flowchart LR
 
 - The browser is untrusted.
 - The server recomputes scores and decides entitlements.
-- Restricted assets and result content are delivered only after server-side access checks.
+- Entitlement-gated assets and result content are delivered only after server-side access checks.
 - Development preview overrides are gated behind `NODE_ENV !== "production"` and an explicit flag.
 - Server secrets never enter the client bundle.
 
@@ -30,7 +30,7 @@ flowchart LR
 - `src/domain/type-system` — 81-type code model
 - `src/content/favorite-eight` — Favorite Eight catalog and selection
 - `src/server/result-sessions` — Result Session persistence boundary
-- `src/server/restricted-assets` — protected asset delivery
+- `src/server/result-assets` — protected asset delivery
 - `src/server/site-mode.ts` — fail-closed operational mode authority
 - `src/server/private-access.ts` — signed operator access
 - `src/server/admin` — admin metrics aggregation

@@ -3,34 +3,34 @@ import "server-only";
 import { readFile } from "node:fs/promises";
 import { isAbsolute, relative, resolve } from "node:path";
 
-import { ASSET_PRODUCTION_V3_ENTRIES } from "../../content/results/restricted/asset-production-manifest-v3";
+import { ASSET_PRODUCTION_V3_ENTRIES } from "../../content/results/asset-production-manifest-v3";
 import type { AvatarPresentation } from "../../domain/avatar-presentation";
 import type { PersonalityTypeCode } from "../../domain/type-system";
-import type { RestrictedAssetFile } from "./types";
+import type { ResultAssetFile } from "./types";
 
-const PRIVATE_V3_ROOT = resolve(
+const V3_ASSET_ROOT = resolve(
   /* turbopackIgnore: true */ process.cwd(),
-  "private-assets/results/v3",
+  "content-assets/results/v3",
 );
 
 /**
  * Historical Perler files remain available to dev-only asset review; they are
- * intentionally not part of the active restricted result asset contract.
+ * intentionally not part of the active result asset contract.
  */
-export const PRIVATE_V3_ASSET_KINDS = [
+export const V3_ASSET_KINDS = [
   "portrait",
   "perler-preview",
   "perler-pattern",
 ] as const;
 
-export type PrivateV3AssetKind = (typeof PRIVATE_V3_ASSET_KINDS)[number];
+export type V3AssetKind = (typeof V3_ASSET_KINDS)[number];
 
-export function isPrivateV3AssetKind(
+export function isV3AssetKind(
   value: unknown,
-): value is PrivateV3AssetKind {
+): value is V3AssetKind {
   return (
     typeof value === "string" &&
-    PRIVATE_V3_ASSET_KINDS.some((kind) => kind === value)
+    V3_ASSET_KINDS.some((kind) => kind === value)
   );
 }
 
@@ -38,25 +38,25 @@ const DOWNLOAD_NAMES = {
   portrait: "roamtype-portrait.png",
   "perler-preview": "roamtype-perler-preview.png",
   "perler-pattern": "roamtype-perler-pattern.png",
-} as const satisfies Readonly<Record<PrivateV3AssetKind, string>>;
+} as const satisfies Readonly<Record<V3AssetKind, string>>;
 
-function confinedPrivatePath(repositoryPath: string): string {
+function confinedAssetPath(repositoryPath: string): string {
   const absolutePath = resolve(
     /* turbopackIgnore: true */ process.cwd(),
     repositoryPath,
   );
-  const fromRoot = relative(PRIVATE_V3_ROOT, absolutePath);
+  const fromRoot = relative(V3_ASSET_ROOT, absolutePath);
   if (fromRoot === "" || fromRoot.startsWith("..") || isAbsolute(fromRoot)) {
-    throw new Error("Restricted asset mapping escapes the private V3 root.");
+    throw new Error("V3 asset mapping escapes the configured asset root.");
   }
   return absolutePath;
 }
 
-export async function loadPrivateV3Asset(
+export async function loadV3Asset(
   code: PersonalityTypeCode,
   presentation: AvatarPresentation,
-  kind: PrivateV3AssetKind,
-): Promise<RestrictedAssetFile | null> {
+  kind: V3AssetKind,
+): Promise<ResultAssetFile | null> {
   const entry = ASSET_PRODUCTION_V3_ENTRIES.find(
     (candidate) =>
       candidate.code === code && candidate.presentation === presentation,
@@ -71,7 +71,7 @@ export async function loadPrivateV3Asset(
         : entry.perler.printable_png_repo_path;
 
   try {
-    const bytes = await readFile(confinedPrivatePath(repositoryPath));
+    const bytes = await readFile(confinedAssetPath(repositoryPath));
     return {
       bytes: new Uint8Array(bytes),
       contentType: "image/png",

@@ -3,13 +3,13 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 
-import { generateAllPersonalityTypeCodes } from "../../../domain/type-system";
+import { generateAllPersonalityTypeCodes } from "../../domain/type-system";
 import {
   CALIBRATION_BATCH_1_RESULTS,
   CALIBRATION_RESULT_REQUIRED_SECTION_KEYS,
   NWGC_GOLD_RESULT,
   PERSONALITY_IDENTITY_CANDIDATES,
-} from "./restricted-index";
+} from "./catalog-index";
 
 const EXPECTED_CODES = ["NWGR", "NXLU", "BWKC", "BZLU", "DWKR", "DZGC"];
 
@@ -101,12 +101,12 @@ describe("Result Content Scale V1 calibration batch 1", () => {
 
   it("does not expose calibration content through public or client surfaces", () => {
     const directory = dirname(fileURLToPath(import.meta.url));
-    const publicBarrel = readFileSync(join(directory, "../index.ts"), "utf8");
+    const publicBarrel = readFileSync(join(directory, "index.ts"), "utf8");
     const resultGate = readFileSync(
-      join(directory, "../../../app/assessment/result-gate.tsx"),
+      join(directory, "../../app/assessment/result-gate.tsx"),
       "utf8",
     );
-    const landing = readFileSync(join(directory, "../../../app/page.tsx"), "utf8");
+    const landing = readFileSync(join(directory, "../../app/page.tsx"), "utf8");
     for (const source of [publicBarrel, resultGate, landing]) {
       expect(source).not.toMatch(
         /CALIBRATION_BATCH_1_RESULTS|calibration-batch-1|NWGR_RESULT|NXLU_RESULT|BWKC_RESULT|BZLU_RESULT|DWKR_RESULT|DZGC_RESULT/,

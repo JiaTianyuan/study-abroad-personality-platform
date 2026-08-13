@@ -1,6 +1,6 @@
 import "server-only";
 
-import type { PersonalityTypeCode } from "../../../domain/type-system";
+import type { PersonalityTypeCode } from "../../domain/type-system";
 import type {
   GoldResultFullContent,
   GoldResultIdentityContent,
