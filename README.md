@@ -4,16 +4,18 @@ ROAMTYPE is a bilingual full-stack personality assessment platform with determin
 
 ![CI](https://github.com/JiaTianyuan/study-abroad-personality-platform/actions/workflows/ci.yml/badge.svg?branch=main)
 
+[Live Demo](https://roamtype.vercel.app/) | [Recruiter Tour](https://roamtype.vercel.app/recruiter) | [Sample Result](https://roamtype.vercel.app/recruiter/sample-result)
+
 ![Landing](docs/assets/landing.png)
 
 ![Recruiter tour](docs/assets/recruiter.png)
 
 ## Recruiter tour
 
-- Engineering tour: `/recruiter`
-- Direct sample result: `/recruiter/sample-result`
-- Try the Quick Test: `/assessment?lang=zh-CN`
-- GitHub: https://github.com/JiaTianyuan/study-abroad-personality-platform
+- [Engineering tour](https://roamtype.vercel.app/recruiter)
+- [Direct sample result](https://roamtype.vercel.app/recruiter/sample-result)
+- [Try the Quick Test](https://roamtype.vercel.app/assessment?lang=zh-CN)
+- [GitHub](https://github.com/JiaTianyuan/study-abroad-personality-platform)
 
 ## What it does
 
@@ -32,6 +34,7 @@ Users complete a 24-question Quick Test plus 4 Study Abroad State screens (28 to
 | Locales | 2 |
 | Entitlement states | 3 |
 | Automated tests | 473 |
+| Test files | 67 |
 | CI | GitHub Actions |
 
 ## What I built
